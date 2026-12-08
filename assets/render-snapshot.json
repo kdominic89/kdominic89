@@ -67,7 +67,7 @@
     }
   ],
   "mode": "live",
-  "fetched_at": "2026-12-07T13:19:43.580171730+00:00",
+  "fetched_at": "2026-12-08T14:22:31.424211917+00:00",
   "user": {
     "login": "kdominic89",
     "display_name": "Dominic",
@@ -81,7 +81,7 @@
       "display_name": "Doka Labs",
       "profile_url": "https://github.com/doka-labs",
       "public_repositories": 7,
-      "followers": 3
+      "followers": 2
     }
   ],
   "repositories": [
@@ -97,7 +97,7 @@
       "forks": 0,
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-06T11:58:52Z"
+      "pushed_at": "2026-12-07T13:32:36Z"
     },
     {
       "owner": "doka-labs",
@@ -222,7 +222,7 @@
       "forks": 0,
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-07T13:10:34Z"
+      "pushed_at": "2026-12-08T14:13:54Z"
     },
     {
       "owner": "doka-labs",
@@ -260,7 +260,7 @@
       "forks": 0,
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-06T21:54:53Z"
+      "pushed_at": "2026-12-07T16:28:22Z"
     },
     {
       "owner": "kdominic89",
@@ -316,7 +316,7 @@
       "forks": 0,
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-06T11:51:47Z"
+      "pushed_at": "2026-12-07T13:19:58Z"
     },
     {
       "owner": "kdominic89",
@@ -403,18 +403,13 @@
     }
   ],
   "contributions": {
-    "total": 4302,
-    "commits": 593,
+    "total": 4321,
+    "commits": 599,
     "issues": 5,
-    "pull_requests": 195,
+    "pull_requests": 200,
     "reviews": 21,
-    "restricted": 3484,
+    "restricted": 3492,
     "days": [
-      {
-        "date": "2025-12-08",
-        "count": 2,
-        "level": 1
-      },
       {
         "date": "2025-12-09",
         "count": 2,
@@ -2232,7 +2227,12 @@
       },
       {
         "date": "2026-12-07",
-        "count": 17,
+        "count": 22,
+        "level": 1
+      },
+      {
+        "date": "2026-12-08",
+        "count": 16,
         "level": 1
       }
     ]
@@ -2306,7 +2306,7 @@
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.SafeMigrations",
-      "version": "10.7.3",
+      "version": "11.0.0",
       "total_downloads": 6585,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.SafeMigrations/"
@@ -2314,7 +2314,7 @@
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.SafeMigrations.MySql",
-      "version": "10.7.3",
+      "version": "11.0.0",
       "total_downloads": 5718,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.SafeMigrations.MySql/"
@@ -2322,7 +2322,7 @@
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.SafeMigrations.PostgreSql",
-      "version": "10.7.3",
+      "version": "11.0.0",
       "total_downloads": 4394,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.SafeMigrations.PostgreSql/"
@@ -2330,7 +2330,7 @@
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.SafeMigrations.SqlServer",
-      "version": "10.7.3",
+      "version": "11.0.0",
       "total_downloads": 1866,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.SafeMigrations.SqlServer/"
@@ -2338,7 +2338,7 @@
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.SafeMigrations.Sqlite",
-      "version": "10.7.3",
+      "version": "11.0.0",
       "total_downloads": 2423,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.SafeMigrations.Sqlite/"
