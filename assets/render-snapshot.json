@@ -67,7 +67,7 @@
     }
   ],
   "mode": "live",
-  "fetched_at": "2026-12-09T16:39:32.069896263+00:00",
+  "fetched_at": "2026-12-10T18:06:15.265376939+00:00",
   "user": {
     "login": "kdominic89",
     "display_name": "Dominic",
@@ -97,7 +97,7 @@
       "forks": 0,
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-08T14:30:14Z"
+      "pushed_at": "2026-12-09T16:49:57Z"
     },
     {
       "owner": "doka-labs",
@@ -161,7 +161,7 @@
       "forks": 0,
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-08T18:44:07Z"
+      "pushed_at": "2026-12-10T12:47:21Z"
     },
     {
       "owner": "doka-labs",
@@ -190,7 +190,7 @@
       "forks": 0,
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-09T15:35:47Z"
+      "pushed_at": "2026-12-10T17:01:28Z"
     },
     {
       "owner": "doka-labs",
@@ -222,7 +222,7 @@
       "forks": 0,
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-08T14:43:50Z"
+      "pushed_at": "2026-12-10T12:57:00Z"
     },
     {
       "owner": "doka-labs",
@@ -316,7 +316,7 @@
       "forks": 0,
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-08T14:22:57Z"
+      "pushed_at": "2026-12-09T16:39:55Z"
     },
     {
       "owner": "kdominic89",
@@ -403,18 +403,13 @@
     }
   ],
   "contributions": {
-    "total": 4352,
-    "commits": 602,
+    "total": 4370,
+    "commits": 605,
     "issues": 5,
-    "pull_requests": 204,
+    "pull_requests": 212,
     "reviews": 21,
-    "restricted": 3516,
+    "restricted": 3523,
     "days": [
-      {
-        "date": "2025-12-10",
-        "count": 1,
-        "level": 1
-      },
       {
         "date": "2025-12-11",
         "count": 8,
@@ -2232,7 +2227,12 @@
       },
       {
         "date": "2026-12-09",
-        "count": 19,
+        "count": 18,
+        "level": 1
+      },
+      {
+        "date": "2026-12-10",
+        "count": 20,
         "level": 1
       }
     ]
@@ -2266,7 +2266,7 @@
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.NestedSet",
-      "version": "10.4.0",
+      "version": "10.4.1",
       "total_downloads": 1587,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet/"
@@ -2274,7 +2274,7 @@
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.NestedSet.MySql",
-      "version": "10.4.0",
+      "version": "10.4.1",
       "total_downloads": 528,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet.MySql/"
@@ -2282,7 +2282,7 @@
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.NestedSet.Postgres",
-      "version": "10.4.0",
+      "version": "10.4.1",
       "total_downloads": 453,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet.Postgres/"
@@ -2290,7 +2290,7 @@
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.NestedSet.SqlServer",
-      "version": "10.4.0",
+      "version": "10.4.1",
       "total_downloads": 455,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet.SqlServer/"
@@ -2298,7 +2298,7 @@
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.NestedSet.Sqlite",
-      "version": "10.4.0",
+      "version": "10.4.1",
       "total_downloads": 450,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet.Sqlite/"
@@ -2346,7 +2346,7 @@
     {
       "owner": "doka-labs",
       "id": "Doka.NestedSet",
-      "version": "10.4.0",
+      "version": "10.4.1",
       "total_downloads": 1234,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.NestedSet/"
