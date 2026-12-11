@@ -147,8 +147,8 @@
   ],
   "schema_version": 3,
   "mode": "live",
-  "generated_at": "2026-12-10T18:06:22.703162571+00:00",
-  "semantic_hash": "4FD2C6170D982BC2",
+  "generated_at": "2026-12-11T19:29:35.187422222+00:00",
+  "semantic_hash": "891FC8D3EA097B9C",
   "canvas": {
     "show_activity_orbit": true,
     "show_state_hash": true,
@@ -176,7 +176,7 @@
     "followers": 5,
     "package_count": 14,
     "package_downloads": 46296,
-    "contribution_total": 4370,
+    "contribution_total": 4373,
     "private_repository_count": null
   },
   "nodes": [
@@ -792,7 +792,7 @@
       "summary": "Ordered hierarchies, queries, and mutations",
       "details": [
         "Family: hierarchy",
-        "Observed version: 10.4.1",
+        "Observed version: 11.0.0",
         "Downloads: 1587"
       ],
       "tags": [
@@ -821,7 +821,7 @@
       "summary": "EntityFrameworkCore.NestedSet.MySql package",
       "details": [
         "Family: doka-labs/nested-set",
-        "Observed version: 10.4.1",
+        "Observed version: 11.0.0",
         "Downloads: 528"
       ],
       "tags": [
@@ -850,7 +850,7 @@
       "summary": "EntityFrameworkCore.NestedSet.Postgres package",
       "details": [
         "Family: doka-labs/nested-set",
-        "Observed version: 10.4.1",
+        "Observed version: 11.0.0",
         "Downloads: 453"
       ],
       "tags": [
@@ -879,7 +879,7 @@
       "summary": "EntityFrameworkCore.NestedSet.SqlServer package",
       "details": [
         "Family: doka-labs/nested-set",
-        "Observed version: 10.4.1",
+        "Observed version: 11.0.0",
         "Downloads: 455"
       ],
       "tags": [
@@ -908,7 +908,7 @@
       "summary": "EntityFrameworkCore.NestedSet.Sqlite package",
       "details": [
         "Family: doka-labs/nested-set",
-        "Observed version: 10.4.1",
+        "Observed version: 11.0.0",
         "Downloads: 450"
       ],
       "tags": [
@@ -937,7 +937,7 @@
       "summary": "EF-independent node and bounds contracts",
       "details": [
         "Family: hierarchy",
-        "Observed version: 10.4.1",
+        "Observed version: 11.0.0",
         "Downloads: 1234"
       ],
       "tags": [
@@ -2640,11 +2640,6 @@
     }
   ],
   "activity": [
-    {
-      "date": "2025-12-11",
-      "count": 8,
-      "level": 1
-    },
     {
       "date": "2025-12-12",
       "count": 6,
@@ -4462,7 +4457,12 @@
     },
     {
       "date": "2026-12-10",
-      "count": 20,
+      "count": 19,
+      "level": 1
+    },
+    {
+      "date": "2026-12-11",
+      "count": 12,
       "level": 1
     }
   ],
@@ -4494,7 +4494,7 @@
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.NestedSet",
-      "version": "10.4.1",
+      "version": "11.0.0",
       "total_downloads": 1587,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet/"
@@ -4502,7 +4502,7 @@
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.NestedSet.MySql",
-      "version": "10.4.1",
+      "version": "11.0.0",
       "total_downloads": 528,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet.MySql/"
@@ -4510,7 +4510,7 @@
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.NestedSet.Postgres",
-      "version": "10.4.1",
+      "version": "11.0.0",
       "total_downloads": 453,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet.Postgres/"
@@ -4518,7 +4518,7 @@
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.NestedSet.SqlServer",
-      "version": "10.4.1",
+      "version": "11.0.0",
       "total_downloads": 455,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet.SqlServer/"
@@ -4526,7 +4526,7 @@
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.NestedSet.Sqlite",
-      "version": "10.4.1",
+      "version": "11.0.0",
       "total_downloads": 450,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet.Sqlite/"
@@ -4574,7 +4574,7 @@
     {
       "owner": "doka-labs",
       "id": "Doka.NestedSet",
-      "version": "10.4.1",
+      "version": "11.0.0",
       "total_downloads": 1234,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.NestedSet/"
