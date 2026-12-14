@@ -67,7 +67,7 @@
     }
   ],
   "mode": "live",
-  "fetched_at": "2026-12-13T17:36:08.538402555+00:00",
+  "fetched_at": "2026-12-14T19:09:57.680541790+00:00",
   "user": {
     "login": "kdominic89",
     "display_name": "Dominic",
@@ -97,7 +97,7 @@
       "forks": 0,
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-12T18:18:48Z"
+      "pushed_at": "2026-12-13T17:49:56Z"
     },
     {
       "owner": "doka-labs",
@@ -161,7 +161,7 @@
       "forks": 0,
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-11T07:26:03Z"
+      "pushed_at": "2026-12-14T05:48:50Z"
     },
     {
       "owner": "doka-labs",
@@ -197,14 +197,12 @@
       "name": "Doka.EntityFrameworkCore.SafeMigrations",
       "full_name": "doka-labs/Doka.EntityFrameworkCore.SafeMigrations",
       "url": "https://github.com/doka-labs/Doka.EntityFrameworkCore.SafeMigrations",
-      "description": "Convergent, fail-closed EF Core 10 migrations for MySQL, MariaDB, PostgreSQL, SQLite, and SQL Server on .NET 10, with schema drift detection, preflight/postflight analysis, and actionable diagnostics.",
+      "description": "Convergent, fail-closed EF Core migrations for MySQL, MariaDB, PostgreSQL, SQLite and SQL Server. Supports .NET 11 / EF Core 11, with a maintained .NET 10 / EF Core 10 line. Schema drift detection, preflight/postflight analysis, typed extension groups and actionable diagnostics.",
       "primary_language": "C#",
       "topics": [
         "csharp",
         "database-migrations",
         "dotnet",
-        "dotnet10",
-        "ef-core",
         "efcore",
         "entity-framework-core",
         "idempotency",
@@ -222,7 +220,7 @@
       "forks": 0,
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-11T07:25:18Z"
+      "pushed_at": "2026-12-14T11:00:26Z"
     },
     {
       "owner": "doka-labs",
@@ -316,7 +314,7 @@
       "forks": 0,
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-12T18:08:16Z"
+      "pushed_at": "2026-12-13T17:36:21Z"
     },
     {
       "owner": "kdominic89",
@@ -403,18 +401,13 @@
     }
   ],
   "contributions": {
-    "total": 4372,
-    "commits": 612,
+    "total": 4586,
+    "commits": 614,
     "issues": 6,
-    "pull_requests": 217,
+    "pull_requests": 222,
     "reviews": 22,
-    "restricted": 3511,
+    "restricted": 3718,
     "days": [
-      {
-        "date": "2025-12-14",
-        "count": 0,
-        "level": 0
-      },
       {
         "date": "2025-12-15",
         "count": 7,
@@ -2197,43 +2190,48 @@
       },
       {
         "date": "2026-12-06",
-        "count": 24,
-        "level": 1
+        "count": 41,
+        "level": 2
       },
       {
         "date": "2026-12-07",
-        "count": 23,
-        "level": 1
+        "count": 42,
+        "level": 2
       },
       {
         "date": "2026-12-08",
-        "count": 23,
-        "level": 1
+        "count": 48,
+        "level": 2
       },
       {
         "date": "2026-12-09",
-        "count": 18,
-        "level": 1
+        "count": 43,
+        "level": 2
       },
       {
         "date": "2026-12-10",
-        "count": 19,
-        "level": 1
+        "count": 59,
+        "level": 3
       },
       {
         "date": "2026-12-11",
-        "count": 15,
-        "level": 1
+        "count": 43,
+        "level": 2
       },
       {
         "date": "2026-12-12",
-        "count": 2,
+        "count": 8,
         "level": 1
       },
       {
         "date": "2026-12-13",
-        "count": 0,
-        "level": 0
+        "count": 22,
+        "level": 1
+      },
+      {
+        "date": "2026-12-14",
+        "count": 32,
+        "level": 2
       }
     ]
   },
@@ -2306,7 +2304,7 @@
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.SafeMigrations",
-      "version": "11.0.0",
+      "version": "11.1.0",
       "total_downloads": 6585,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.SafeMigrations/"
@@ -2314,7 +2312,7 @@
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.SafeMigrations.MySql",
-      "version": "11.0.0",
+      "version": "11.1.0",
       "total_downloads": 5718,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.SafeMigrations.MySql/"
@@ -2322,7 +2320,7 @@
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.SafeMigrations.PostgreSql",
-      "version": "11.0.0",
+      "version": "11.1.0",
       "total_downloads": 4394,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.SafeMigrations.PostgreSql/"
@@ -2330,7 +2328,7 @@
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.SafeMigrations.SqlServer",
-      "version": "11.0.0",
+      "version": "11.1.0",
       "total_downloads": 1866,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.SafeMigrations.SqlServer/"
@@ -2338,7 +2336,7 @@
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.SafeMigrations.Sqlite",
-      "version": "11.0.0",
+      "version": "11.1.0",
       "total_downloads": 2423,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.SafeMigrations.Sqlite/"
