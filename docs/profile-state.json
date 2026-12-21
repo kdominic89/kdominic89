@@ -147,8 +147,8 @@
   ],
   "schema_version": 3,
   "mode": "live",
-  "generated_at": "2026-12-20T09:19:47.796787570+00:00",
-  "semantic_hash": "8435F88A91EA07A0",
+  "generated_at": "2026-12-21T10:30:34.633339587+00:00",
+  "semantic_hash": "0D8BB01DF3E402F1",
   "canvas": {
     "show_activity_orbit": true,
     "show_state_hash": true,
@@ -175,7 +175,7 @@
     "organization_public_repositories": 7,
     "followers": 5,
     "package_count": 14,
-    "package_downloads": 75651,
+    "package_downloads": 75763,
     "contribution_total": 4652,
     "private_repository_count": null
   },
@@ -675,7 +675,7 @@
       "details": [
         "Family: cache",
         "Observed version: 11.0.1",
-        "Downloads: 5768"
+        "Downloads: 5774"
       ],
       "tags": [
         "nuget",
@@ -704,7 +704,7 @@
       "details": [
         "Family: provider",
         "Observed version: 11.0.1",
-        "Downloads: 16611"
+        "Downloads: 16641"
       ],
       "tags": [
         "nuget",
@@ -733,7 +733,7 @@
       "details": [
         "Family: spatial",
         "Observed version: 11.0.1",
-        "Downloads: 6171"
+        "Downloads: 6176"
       ],
       "tags": [
         "nuget",
@@ -793,7 +793,7 @@
       "details": [
         "Family: hierarchy",
         "Observed version: 11.0.0",
-        "Downloads: 3430"
+        "Downloads: 3439"
       ],
       "tags": [
         "nuget",
@@ -822,7 +822,7 @@
       "details": [
         "Family: doka-labs/nested-set",
         "Observed version: 11.0.0",
-        "Downloads: 2259"
+        "Downloads: 2264"
       ],
       "tags": [
         "nuget",
@@ -851,7 +851,7 @@
       "details": [
         "Family: doka-labs/nested-set",
         "Observed version: 11.0.0",
-        "Downloads: 1091"
+        "Downloads: 1094"
       ],
       "tags": [
         "nuget",
@@ -880,7 +880,7 @@
       "details": [
         "Family: doka-labs/nested-set",
         "Observed version: 11.0.0",
-        "Downloads: 1062"
+        "Downloads: 1066"
       ],
       "tags": [
         "nuget",
@@ -909,7 +909,7 @@
       "details": [
         "Family: doka-labs/nested-set",
         "Observed version: 11.0.0",
-        "Downloads: 1051"
+        "Downloads: 1054"
       ],
       "tags": [
         "nuget",
@@ -938,7 +938,7 @@
       "details": [
         "Family: hierarchy",
         "Observed version: 11.0.0",
-        "Downloads: 3094"
+        "Downloads: 3105"
       ],
       "tags": [
         "nuget",
@@ -997,7 +997,7 @@
       "details": [
         "Family: migrations",
         "Observed version: 11.1.0",
-        "Downloads: 9828"
+        "Downloads: 9835"
       ],
       "tags": [
         "nuget",
@@ -1026,7 +1026,7 @@
       "details": [
         "Family: migrations",
         "Observed version: 11.1.0",
-        "Downloads: 8755"
+        "Downloads: 8762"
       ],
       "tags": [
         "nuget",
@@ -1055,7 +1055,7 @@
       "details": [
         "Family: migrations",
         "Observed version: 11.1.0",
-        "Downloads: 7308"
+        "Downloads: 7318"
       ],
       "tags": [
         "nuget",
@@ -1084,7 +1084,7 @@
       "details": [
         "Family: migrations",
         "Observed version: 11.1.0",
-        "Downloads: 4371"
+        "Downloads: 4378"
       ],
       "tags": [
         "nuget",
@@ -1113,7 +1113,7 @@
       "details": [
         "Family: migrations",
         "Observed version: 11.1.0",
-        "Downloads: 4852"
+        "Downloads: 4857"
       ],
       "tags": [
         "nuget",
@@ -2640,11 +2640,6 @@
     }
   ],
   "activity": [
-    {
-      "date": "2025-12-21",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-22",
       "count": 0,
@@ -4464,6 +4459,11 @@
       "date": "2026-12-20",
       "count": 0,
       "level": 0
+    },
+    {
+      "date": "2026-12-21",
+      "count": 0,
+      "level": 0
     }
   ],
   "packages": [
@@ -4471,7 +4471,7 @@
       "owner": "doka-labs",
       "id": "Doka.Caching.MySql",
       "version": "11.0.1",
-      "total_downloads": 5768,
+      "total_downloads": 5774,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.Caching.MySql/"
     },
@@ -4479,7 +4479,7 @@
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.MySql",
       "version": "11.0.1",
-      "total_downloads": 16611,
+      "total_downloads": 16641,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.MySql/"
     },
@@ -4487,7 +4487,7 @@
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.MySql.NetTopologySuite",
       "version": "11.0.1",
-      "total_downloads": 6171,
+      "total_downloads": 6176,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.MySql.NetTopologySuite/"
     },
@@ -4495,7 +4495,7 @@
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.NestedSet",
       "version": "11.0.0",
-      "total_downloads": 3430,
+      "total_downloads": 3439,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet/"
     },
@@ -4503,7 +4503,7 @@
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.NestedSet.MySql",
       "version": "11.0.0",
-      "total_downloads": 2259,
+      "total_downloads": 2264,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet.MySql/"
     },
@@ -4511,7 +4511,7 @@
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.NestedSet.Postgres",
       "version": "11.0.0",
-      "total_downloads": 1091,
+      "total_downloads": 1094,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet.Postgres/"
     },
@@ -4519,7 +4519,7 @@
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.NestedSet.SqlServer",
       "version": "11.0.0",
-      "total_downloads": 1062,
+      "total_downloads": 1066,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet.SqlServer/"
     },
@@ -4527,7 +4527,7 @@
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.NestedSet.Sqlite",
       "version": "11.0.0",
-      "total_downloads": 1051,
+      "total_downloads": 1054,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet.Sqlite/"
     },
@@ -4535,7 +4535,7 @@
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.SafeMigrations",
       "version": "11.1.0",
-      "total_downloads": 9828,
+      "total_downloads": 9835,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.SafeMigrations/"
     },
@@ -4543,7 +4543,7 @@
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.SafeMigrations.MySql",
       "version": "11.1.0",
-      "total_downloads": 8755,
+      "total_downloads": 8762,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.SafeMigrations.MySql/"
     },
@@ -4551,7 +4551,7 @@
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.SafeMigrations.PostgreSql",
       "version": "11.1.0",
-      "total_downloads": 7308,
+      "total_downloads": 7318,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.SafeMigrations.PostgreSql/"
     },
@@ -4559,7 +4559,7 @@
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.SafeMigrations.SqlServer",
       "version": "11.1.0",
-      "total_downloads": 4371,
+      "total_downloads": 4378,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.SafeMigrations.SqlServer/"
     },
@@ -4567,7 +4567,7 @@
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.SafeMigrations.Sqlite",
       "version": "11.1.0",
-      "total_downloads": 4852,
+      "total_downloads": 4857,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.SafeMigrations.Sqlite/"
     },
@@ -4575,7 +4575,7 @@
       "owner": "doka-labs",
       "id": "Doka.NestedSet",
       "version": "11.0.0",
-      "total_downloads": 3094,
+      "total_downloads": 3105,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.NestedSet/"
     }
