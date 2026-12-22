@@ -2,6 +2,13 @@
   "schema_version": 3,
   "states": [
     {
+      "hash": "CE3DA22EBEF01F55",
+      "generated_at": "2026-12-22T10:09:19.397230903+00:00",
+      "file": "ce3da22ebef01f55.json",
+      "node_count": 67,
+      "edge_count": 96
+    },
+    {
       "hash": "0D8BB01DF3E402F1",
       "generated_at": "2026-12-21T10:30:34.633339587+00:00",
       "file": "0d8bb01df3e402f1.json",
@@ -159,13 +166,6 @@
       "hash": "585167CC098769B2",
       "generated_at": "2026-11-28T11:42:45.373531085+00:00",
       "file": "585167cc098769b2.json",
-      "node_count": 67,
-      "edge_count": 96
-    },
-    {
-      "hash": "EDF6A9AA0A90E48C",
-      "generated_at": "2026-11-27T12:15:19.734928345+00:00",
-      "file": "edf6a9aa0a90e48c.json",
       "node_count": 67,
       "edge_count": 96
     }
