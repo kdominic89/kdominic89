@@ -59,8 +59,8 @@ validating or replaying.
 Missing offline/replay observations or required import captures fail without seed substitution.
 A first online refresh may collect without prior observations or the authoring seed; malformed existing
 captures, unsupported snapshot schemas, and filesystem errors remain fatal. `config/offline-snapshot.json`
-serves initial direct
-native offline authoring. A Preview seed or undated observation is not usable live fallback evidence.
+serves initial direct native offline authoring. A Preview seed or undated observation cannot serve
+as live fallback evidence.
 
 Strict live failures stop publication. Investigate the named incomplete source, limits, credentials,
 or trust configuration instead of deleting warnings or labeling old data live. The optional private
@@ -106,9 +106,10 @@ directory. Inspect the prepared lock and workflow together, and update the valid
 tool checkout and identity checks to that same source SHA. Review [Action pins](ACTION-PINS.md).
 
 Reuse one matching authenticated installation across both profile repositories. Bootstrap only when
-that released pair is unavailable, then verify candidates and replay boundaries before adopting the change. Update only this repository's exact reusable-workflow allowlist entry if its selected-actions
-policy requires it. Ordinary profile refreshes do not upgrade the generator. Do not substitute a
-development version, fabricated archive digest, or old release for the selected implementation.
+that released pair is unavailable, then verify candidates and replay boundaries before adopting the change.
+Update the exact reusable-workflow allowlist entry only when the repository policy requires it.
+Ordinary profile refreshes do not upgrade the generator. Do not substitute a development
+version, fabricated archive digest, or old release for the selected implementation.
 
 Raw runtime verification precedes profile-specific HTML, favicon, and webmanifest projection. The
 deployed manifest retains source identity and records projected output digests. Do not hand-edit
@@ -129,7 +130,8 @@ owned files. Deployment must depend on successful publication of the same candid
 stale revision or push conflict and generate from the correct source before retrying publication.
 
 If repository publication succeeded but deployment failed, retry deployment of the saved artifact
-identity. Do not recollect observations just to retry deployment. Verify the served page after the
+identity only while the published commit is still the default branch head. Once the branch moves,
+run a fresh update. Verify the served page after the
 deployment; a local test result does not certify hosted publication.
 
 Keep original working files, matching runtime, captured history, and recovery material outside the

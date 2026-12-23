@@ -152,6 +152,9 @@ class InstalledGenerationTests(unittest.TestCase):
         record = read_json(self.root / "assets/generation-record.json")
         inputs = {name: hashlib.sha256((self.root / "assets" / name).read_bytes()).hexdigest()
                   for name in REPLAY_INPUTS}
+        lock = read_json(ROOT / "sourcefield.lock.json")
+        self.assertEqual(record["generator_version"], lock["release"].removeprefix("v"))
+        self.assertEqual(record["source_revision"], lock["source_commit"])
         self.assertEqual(record["schema_version"], 2)
         self.assertEqual(record["inputs"], inputs)
         self.assertEqual(record["authored_config_sha256"],

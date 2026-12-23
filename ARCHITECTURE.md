@@ -106,6 +106,6 @@ for the current follow-up checks and the separate previous baseline evidence.
 
 Publication is serialized. The caller uploads the complete Pages artifact, checks the expected
 source HEAD, applies only owned output and selected README changes, and publishes the repository.
-Pages deployment depends on successful publication of that same candidate. A failed push or stale
-revision stops deployment. Recovery and deployment retries are described in
-[Maintenance](MAINTAINING.md); installation and preview are described in [Setup](SETUP.md).
+Pages deployment depends on successful publication of that same candidate. The deploy job checks the
+published commit against the default branch head before every attempt, including retries.
+See [Maintenance](MAINTAINING.md) for recovery and [Setup](SETUP.md) for installation and preview.

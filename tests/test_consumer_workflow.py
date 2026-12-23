@@ -5,8 +5,7 @@ import unittest
 
 from test_consumer_contract import ROOT, read_json
 
-
-SOURCEFIELD_COMMIT = "ef93cf245ab5dd510132e61ec3cfce64ffafa17a"
+SOURCEFIELD_COMMIT = "d37833bdb0d7b23127aed065c83fbe8e8c345ee5"
 
 
 def mapping_body(content, key, indent=0):
@@ -68,7 +67,7 @@ class PersonalWorkflowTests(unittest.TestCase):
         # Assert
         self.assertEqual(lock["schema_version"], 1)
         self.assertEqual(lock["repository"], "kdominic89/sourcefield")
-        self.assertEqual(lock["release"], "v0.1.3")
+        self.assertEqual(lock["release"], "v0.2.0")
         self.assertEqual(lock["source_commit"], SOURCEFIELD_COMMIT)
         self.assertIn(
             f"uses: kdominic89/sourcefield/.github/workflows/generate.yml@{SOURCEFIELD_COMMIT}", generate,
@@ -116,6 +115,10 @@ class PersonalWorkflowTests(unittest.TestCase):
         self.assertLess(publish.index("actions/upload-pages-artifact@"), publish.index("scripts/consumer_publish.py"))
         self.assertLess(publish.index("scripts/consumer_publish.py"), publish.index("git push origin"))
         self.assertIn("artifact_name: ${{ needs.publish.outputs.pages_artifact }}", deploy)
+        self.assertIn("published_commit: ${{ steps.publication.outputs.commit }}", publish)
+        self.assertLess(publish.index("git push origin"), publish.index('published_commit="$(git rev-parse HEAD)"'))
+        self.assertIn("PUBLISHED_COMMIT: ${{ needs.publish.outputs.published_commit }}", deploy)
+        self.assertLess(deploy.index('"$head" != "$PUBLISHED_COMMIT"'), deploy.index("actions/deploy-pages@"))
         self.assertNotIn("git push", deploy)
         self.assertNotIn("scripts/consumer_publish.py", deploy)
 

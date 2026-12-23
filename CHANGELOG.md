@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+- Adopt the verified Sourcefield v0.2.0 CLI and browser runtime. Check the published commit
+  before deploying Pages, including on retries.
+
+## Sourcefield v0.1.3 adoption
+
 - Adopt the authenticated Sourcefield v0.1.3 CLI/browser pair and matching workflow pins.
 - Preserve private-count controls, canonical imports, approved content and published output.
 - Align active release documentation and existing workflow release expectations.

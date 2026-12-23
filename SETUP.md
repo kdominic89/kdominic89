@@ -8,19 +8,20 @@ from its public canonical manifest.
 ## Repository automation
 
 Select **Settings > Pages > Build and deployment > GitHub Actions** and review the `github-pages`
-environment. The repository Actions policy was inspected on November 3, 2026 and permits all actions;
+environment. The repository Actions policy was inspected on December 23, 2026 and permits all actions;
 no new allowlist entry is required under that policy. If selected-actions policy is introduced later,
 allow the exact reusable workflow below together with the configured official Actions:
 
 ```text
-kdominic89/sourcefield/.github/workflows/generate.yml@ef93cf245ab5dd510132e61ec3cfce64ffafa17a
+kdominic89/sourcefield/.github/workflows/generate.yml@d37833bdb0d7b23127aed065c83fbe8e8c345ee5
 ```
 
 `Update SOURCEFIELD` retains the 03:17 UTC daily schedule and manual dispatch. Its full source SHA
-matches `sourcefield.lock.json`, selecting immutable `v0.1.3`. The generator produces a candidate
+matches `sourcefield.lock.json`, selecting immutable `v0.2.0`. The generator produces a candidate
 under read-only permissions. Strict live collection and required remote imports must succeed before
 publication. The caller uploads the complete Pages artifact before applying owned output against
-the expected repository HEAD. Pages deploys that same artifact after successful repository publication.
+the expected repository HEAD. Pages deploys that same artifact only while the published commit
+is still the default branch head. Run a fresh update after the branch advances.
 
 Pushes to main and pull requests run read-only `Validate SOURCEFIELD`: matching lock/tooling,
 authenticated release installation, consumer tests, isolated offline generation and artifact checks.
@@ -43,14 +44,14 @@ project circles automatically. Caption wording belongs in configuration, not gen
 
 ## Optional local preview
 
-Use Python 3.11+ and shared tooling checked out at exactly `ef93cf245ab5dd510132e61ec3cfce64ffafa17a`.
+Use Python 3.11+ and shared tooling checked out at exactly `d37833bdb0d7b23127aed065c83fbe8e8c345ee5`.
 Reuse one matching verified Sourcefield installation across profile repositories. No per-repository
 manual installation or Rust build is required. If this machine has no matching installation, bootstrap
 once into a new directory with GitHub CLI release/attestation verification support:
 
 ```sh
 SOURCEFIELD_SOURCE=/path/to/pinned/sourcefield
-export SOURCEFIELD_INSTALLATION=/path/to/shared/sourcefield-v0.1.3
+export SOURCEFIELD_INSTALLATION=/path/to/shared/sourcefield-v0.2.0
 CONSUMER_REPOSITORY=/path/to/kdominic89
 
 python3 -B "$SOURCEFIELD_SOURCE/scripts/bootstrap_release.py" \
@@ -89,9 +90,14 @@ credentials. Regenerate with the matched pair after a generator upgrade. An expl
 `--private-counts` preview also requires a nonempty `PROFILE_TOKEN`; without it, the request warns
 and continues public-only. Replay of already recorded inputs requires neither flag nor credential.
 
-Omit `--offline` for a strict online refresh. The first online collection may start without a prior
-capture or authoring seed. Malformed existing captures fail; an undated legacy capture or Preview
-seed cannot authorize fallback after failed collection. Offline/replay preserve all indexed history;
+For a strict online refresh, omit `--offline` and provide GitHub authentication through `GH_TOKEN`
+or `GITHUB_TOKEN` for the contribution query. Keep credentials outside the checkout. The live
+import must contain all organization projects referenced by the layout. Offline validation
+uses the retained manifest and the line observations in the source snapshot.
+
+The first online collection may start without a prior capture or authoring seed. Malformed existing
+captures fail. An undated legacy capture or Preview seed cannot authorize fallback after failed
+collection. Offline/replay preserve all indexed history;
 allowed live updates apply rolling retention 24. See [Maintenance](MAINTAINING.md).
 
 ## Consumer checks
