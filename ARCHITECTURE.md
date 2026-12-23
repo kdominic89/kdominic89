@@ -31,15 +31,22 @@ presentation remain consumer-owned.
 
 The personal technology inventory retains 30 definitions and 15 doka-labs affinities. Three explicit
 bindings share canonical C#, .NET, and JavaScript with their existing personal technology nodes.
-Other personal definitions and cross-domain affinities remain local; importing the organization
-does not reduce them to its three canonical technologies. Domain affinities describe ownership or
-association, while implementation and target references carry their separate meanings.
+The import adds GitHub Actions and YAML for workflows, bringing the totals to 32 technologies
+and 17 organization affinities. Affinity describes association independently of implementation
+and target references.
 
-The Sourcefield public project uses `builtin:sourcefield`. Canonical SafeMigrations supplies
-`builtin:database-safe` and the published SQL Server adapter. Approved private projects remain
-unlinked public abstractions. The managed Projects table retains their labels, summaries, and
-stacks; imported rows follow canonical authored order. NuGet groups keep full IDs in accessible
-links while presentation labels can be shorter. Versions and counts are observations.
+The personal hub has two rotating rings and 14 fixed, pulsing hexagons. Its account caption
+changes with observations. Six personal projects use local artwork. The organization supplies
+its own hub, eight projects, package families and artwork. The personal canvas owns the bridge,
+curved project connections and both groups of anchors. Section labels sit in the divider.
+The Projects table lists personal rows first, then imported rows in manifest order. The five
+personal private projects and RelationalLab have public descriptions without repository links.
+
+Six compact cards show maintained package majors and their target frameworks. Sourcefield reads
+each opted-in repository's release policy and build properties, then matches stable NuGet versions
+to each active major. One package can support multiple frameworks on a single line. Two maintained
+majors get separate lines and still count each published package once. Planned packages have no
+registry link. The README keeps full IDs and unversioned package links.
 
 ## Generation and runtime
 
@@ -60,9 +67,8 @@ links and the Pages link remain outside the image. The browser supplies Field, S
 Capabilities views, semantic navigation, history selection, keyboard/touch interaction, pause, and
 reduced motion. The personal palette and footer derive from the personal profile variant.
 
-The authored `render.height` is a minimum. Additional publication rows can enlarge the generated
-canvas while retaining approved project anchors. Consumer acceptance compares the generated canvas
-with the checked-in profile baseline and separately enforces that authored minimum.
+The compact layout calculates the output height from the publication rows and personal footer.
+It can be shorter or taller than the configured canvas. Project anchors stay fixed as lines change.
 
 ## State and publication
 
@@ -102,7 +108,7 @@ History admission rejects a supplied empty or whitespace-only maintainer role, i
 from older generators. Omitted optional maintainer attribution remains valid; when attribution is
 supplied, its role is required and nonblank. Inspect older archives before an upgrade; generation
 does not silently rewrite or discard them. See [Validation](VALIDATION-REPORT.md)
-for the current follow-up checks and the separate previous baseline evidence.
+for the local generation, replay and browser checks.
 
 Publication is serialized. The caller uploads the complete Pages artifact, checks the expected
 source HEAD, applies only owned output and selected README changes, and publishes the repository.

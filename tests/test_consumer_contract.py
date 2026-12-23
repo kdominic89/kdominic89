@@ -2,10 +2,10 @@
 
 import hashlib
 import json
-from pathlib import Path
+import math
 import tomllib
 import unittest
-
+from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 SQL_SERVER_PACKAGE = "Doka.EntityFrameworkCore.SafeMigrations.SqlServer"
@@ -25,17 +25,22 @@ DOKA_AFFINITIES = {
     "postgresql", "roslyn", "sql-dialects", "swift", "typescript",
 }
 DOKA_SHARED_CAPABILITIES = {"angular", "css", "docker", "html", "linux", "roslyn", "sql-dialects", "typescript"}
+FAMILIES = ["mysql", "safe-migrations", "nested-set", "tabular", "graph", "scim"]
 APPROVED_PROJECT_LAYOUT = {
-    "project:ai-devops": ([315.0, 298.0], 55.0, 0.8),
-    "project:budget-board": ([159.0, 529.0], 43.0, 0.8),
-    "project:state-trace": ([607.0, 688.0], 48.0, 0.8),
-    "project:dotconfig": ([227.0, 754.0], 36.0, 0.8),
-    "project:vscode-theme": ([704.0, 366.0], 37.0, 0.8),
-    "project:sourcefield": ([547.0, 267.0], 47.0, 0.8),
-    "project:doka-labs/mysql": ([1090.0, 318.0], 48.0, 0.8),
-    "project:doka-labs/nested-set": ([1525.0, 726.0], 48.0, 0.8),
-    "project:doka-labs/relational-lab": ([1080.0, 766.0], 42.0, 0.8),
-    "project:doka-labs/safe-migrations": ([1530.0, 358.0], 51.0, 0.8),
+    "project:ai-devops": ([246, 332], 66, 0.8),
+    "project:budget-board": ([145, 602], 62, 0.8),
+    "project:state-trace": ([650, 807], 62, 0.8),
+    "project:dotconfig": ([239, 833], 57, 0.8),
+    "project:vscode-theme": ([752, 393], 57, 0.8),
+    "project:sourcefield": ([565, 307], 63, 0.8),
+    "project:doka-labs/mysql": ([1032, 353], 55, 0.5),
+    "project:doka-labs/safe-migrations": ([1322, 302], 55, 0.5),
+    "project:doka-labs/nested-set": ([1612, 353], 55, 0.5),
+    "project:doka-labs/tabular": ([970, 600], 55, 0.5),
+    "project:doka-labs/graph": ([1650, 600], 55, 0.5),
+    "project:doka-labs/workflows": ([1032, 831], 55, 0.5),
+    "project:doka-labs/scim": ([1322, 875], 55, 0.5),
+    "project:doka-labs/relational-lab": ([1612, 831], 55, 0.5),
 }
 PRIVATE_PROJECT_STACKS = {
     "ai-devops": ["Rust", "6 MCP endpoints"],
@@ -155,7 +160,7 @@ class AuthoredPersonalTests(unittest.TestCase):
         self.assertEqual(identity["source_url"], "https://github.com/kdominic89/kdominic89")
         self.assertEqual(render, {
             "detail_level": "abstract", "height": 1885, "motion_seconds": 32, "show_activity_orbit": True,
-            "show_interests_in_readme": True, "show_state_hash": True, "show_technology_labels": True, "width": 1800,
+            "show_interests_in_readme": True, "show_state_hash": False, "show_technology_labels": True, "width": 1800,
         })
 
     def test_profile_uses_one_remote_canonical_import_without_duplicated_projects(self):
@@ -199,22 +204,51 @@ class AuthoredPersonalTests(unittest.TestCase):
         self.assertEqual(len(affinities), 15)
 
     def test_approved_personal_and_imported_project_geometry_remains_explicit(self):
-        """Migration preserves all prior project rings and adds the approved Sourcefield ring."""
+        """The combined canvas owns both orbits and the bridge, but no package coordinates."""
         # Arrange
         profile = read_toml(ROOT / "config/profile.toml")
+        imported = {key: value for key, value in APPROVED_PROJECT_LAYOUT.items()
+                    if key.startswith("project:doka-labs/")}
+        expected = {key: value for key, value in APPROVED_PROJECT_LAYOUT.items() if key not in imported}
 
         # Act
-        layout = {f"project:{item['id']}": (item["anchor"], item["radius"], item["weight"])
-                  for item in profile["projects"]}
-        layout.update({identifier: (profile["layout"]["overrides"][identifier],
-                                    profile["layout"]["radii"][identifier],
-                                    profile["layout"]["weights"][identifier])
-                       for identifier in APPROVED_PROJECT_LAYOUT if identifier.startswith("project:doka-labs/")})
+        layout = profile["layout"]
+        personal = {f"project:{item['id']}": (item["anchor"], item["radius"], item["weight"])
+                    for item in profile["projects"]}
 
         # Assert
-        self.assertEqual(layout, APPROVED_PROJECT_LAYOUT)
-        self.assertEqual(profile["layout"]["overrides"][f"package:{SQL_SERVER_PACKAGE}"], [666.0, 1427.0])
-        self.assertEqual(profile["render"]["height"], 1885)
+        self.assertEqual(personal, expected)
+        self.assertEqual(profile["domains"][0]["anchor"], [439, 574])
+        self.assertEqual(layout["overrides"], {
+            "domain:doka-labs": [1322, 580], **{key: point for key, (point, _, _) in imported.items()},
+        })
+        self.assertEqual(layout["radii"], {
+            "domain:personal": 98, "domain:doka-labs": 80, **{key: radius for key, (_, radius, _) in imported.items()},
+        })
+        self.assertEqual(set(profile["presentation"]["curves"]), set(APPROVED_PROJECT_LAYOUT) | {"domain:doka-labs"})
+        self.assertEqual(profile["presentation"]["publication_layout"], "compact")
+
+    def test_personal_hub_signals_are_evenly_spaced_with_two_on_the_vertical_axis(self):
+        """Fixed hexagons pulse on the rim independently of repository totals and rotating rings."""
+        # Arrange
+        profile = read_toml(ROOT / "config/profile.toml")
+        layers = profile["icons"]["personal-hub"]["layers"]
+        radius = profile["layout"]["radii"]["domain:personal"]
+
+        # Act
+        signals = [layer["elements"][0]["geometry"]["commands"] for layer in layers
+                   if layer.get("motion", {}).get("kind") == "signal"]
+
+        # Assert
+        self.assertEqual(profile["domains"][0]["icon"], "personal-hub")
+        self.assertEqual(len(signals), 14)
+        self.assertEqual(sum(layer.get("motion", {}).get("kind") == "orbit" for layer in layers), 2)
+        for index, commands in enumerate(signals, start=1):
+            self.assertEqual([item["command"] for item in commands], ["move", *["line"] * 5, "close"])
+            vertices = [item["to"] for item in commands[:-1]]
+            angle = math.tau * index / len(signals)
+            self.assertAlmostEqual(sum(x for x, _ in vertices) / 6, radius * math.sin(angle), places=5)
+            self.assertAlmostEqual(sum(y for _, y in vertices) / 6, -radius * math.cos(angle), places=5)
 
     def test_five_private_projects_preserve_public_abstract_stacks_without_destinations(self):
         """Private projects disclose only the authored public description, stack, and components."""
@@ -253,13 +287,13 @@ class AuthoredPersonalTests(unittest.TestCase):
         self.assertEqual(sourcefield["surface_label"], "Sourcefield")
         self.assertEqual(sourcefield["summary"], "GitHub profile diagrams")
         self.assertEqual(sourcefield["repository"], "kdominic89/sourcefield")
-        self.assertEqual(sourcefield["icon"], "builtin:sourcefield")
+        self.assertEqual(sourcefield["icon"], "sourcefield")
         self.assertEqual(sourcefield["display_stack"], ["Rust", "WebAssembly"])
         self.assertEqual(sourcefield["implemented_with"], ["rust"])
         self.assertTrue(sourcefield["show_in_readme"])
 
     def test_remote_capture_binds_canonical_facts_to_repository_commit_and_manifest_bytes(self):
-        """The public canonical capture contains four projects, ten packages, and truthful provenance."""
+        """The public canonical capture contains the approved projects and their exact provenance."""
         # Arrange
         saved, organization = captured_organization()
 
@@ -277,10 +311,16 @@ class AuthoredPersonalTests(unittest.TestCase):
         self.assertEqual(organization["maintainer"], {
             "username": "kdominic89", "role": "Administrator & Core Maintainer", "url": "https://github.com/kdominic89",
         })
-        self.assertEqual(set(projects), {"mysql", "safe-migrations", "relational-lab", "nested-set"})
-        self.assertEqual(len(packages), 10)
-        self.assertEqual(projects["safe-migrations"]["icon"], "builtin:database-safe")
-        self.assertIn("SQL Server", projects["safe-migrations"]["summary"])
+        self.assertEqual(set(projects), {*FAMILIES, "relational-lab", "workflows"})
+        self.assertEqual(projects["workflows"]["display_stack"], ["GitHub Actions", "YAML"])
+        self.assertEqual([family["id"] for family in organization["publications"]], FAMILIES)
+        families = {family["id"]: family["family_info"] for family in organization["publications"]}
+        self.assertTrue(all(info["release_policy"] for info in families.values()))
+        self.assertEqual(len(families["scim"]["planned"]), 9)
+        self.assertEqual(len(packages), 22)
+        self.assertEqual(projects["safe-migrations"]["icon"], "safe-migrations")
+        adapters = {item["package"]: item["label"] for item in families["safe-migrations"]["badges"]}
+        self.assertEqual(adapters[SQL_SERVER_PACKAGE], "SQL Server")
         self.assertEqual(packages[SQL_SERVER_PACKAGE]["summary"], "SQL Server adapter")
         self.assertEqual(packages[SQL_SERVER_PACKAGE]["url"],
                          f"https://www.nuget.org/packages/{SQL_SERVER_PACKAGE}/")

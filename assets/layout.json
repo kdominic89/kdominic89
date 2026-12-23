@@ -1,102 +1,90 @@
 {
   "domain:doka-labs": [
-    1260.0,
-    519.0
+    1322.0,
+    580.0
   ],
   "domain:personal": [
-    451.0,
-    522.0
-  ],
-  "package:Doka.Caching.MySql": [
-    92.0,
-    1247.0
-  ],
-  "package:Doka.EntityFrameworkCore.MySql": [
-    92.0,
-    1067.0
-  ],
-  "package:Doka.EntityFrameworkCore.MySql.NetTopologySuite": [
-    92.0,
-    1157.0
-  ],
-  "package:Doka.EntityFrameworkCore.NestedSet": [
-    1240.0,
-    1157.0
-  ],
-  "package:Doka.EntityFrameworkCore.SafeMigrations": [
-    666.0,
-    1067.0
-  ],
-  "package:Doka.EntityFrameworkCore.SafeMigrations.MySql": [
-    666.0,
-    1157.0
-  ],
-  "package:Doka.EntityFrameworkCore.SafeMigrations.PostgreSql": [
-    666.0,
-    1247.0
-  ],
-  "package:Doka.EntityFrameworkCore.SafeMigrations.SqlServer": [
-    666.0,
-    1427.0
-  ],
-  "package:Doka.EntityFrameworkCore.SafeMigrations.Sqlite": [
-    666.0,
-    1337.0
-  ],
-  "package:Doka.NestedSet": [
-    1240.0,
-    1067.0
+    439.0,
+    574.0
   ],
   "project:ai-devops": [
-    315.0,
-    298.0
+    246.0,
+    332.0
   ],
   "project:budget-board": [
-    159.0,
-    529.0
+    145.0,
+    602.0
+  ],
+  "project:doka-labs/graph": [
+    1650.0,
+    600.0
   ],
   "project:doka-labs/mysql": [
-    1090.0,
-    318.0
+    1032.0,
+    353.0
   ],
   "project:doka-labs/nested-set": [
-    1525.0,
-    726.0
+    1612.0,
+    353.0
   ],
   "project:doka-labs/relational-lab": [
-    1080.0,
-    766.0
+    1612.0,
+    831.0
   ],
   "project:doka-labs/safe-migrations": [
-    1530.0,
-    358.0
+    1322.0,
+    302.0
+  ],
+  "project:doka-labs/scim": [
+    1322.0,
+    875.0
+  ],
+  "project:doka-labs/tabular": [
+    970.0,
+    600.0
+  ],
+  "project:doka-labs/workflows": [
+    1032.0,
+    831.0
   ],
   "project:dotconfig": [
-    227.0,
-    754.0
+    239.0,
+    833.0
   ],
   "project:sourcefield": [
-    547.0,
-    267.0
+    565.0,
+    307.0
   ],
   "project:state-trace": [
-    607.0,
-    688.0
+    650.0,
+    807.0
   ],
   "project:vscode-theme": [
-    704.0,
-    366.0
+    752.0,
+    393.0
+  ],
+  "publication:doka-labs/graph": [
+    900.0,
+    1885.0
   ],
   "publication:doka-labs/mysql": [
-    76.0,
-    1017.0
+    300.0,
+    1195.0
   ],
   "publication:doka-labs/nested-set": [
-    1224.0,
-    1017.0
+    1500.0,
+    1195.0
   ],
   "publication:doka-labs/safe-migrations": [
-    650.0,
-    1017.0
+    900.0,
+    1195.0
+  ],
+  "publication:doka-labs/scim": [
+    1500.0,
+    1885.0
+  ],
+  "publication:doka-labs/tabular": [
+    300.0,
+    1885.0
   ]
 }

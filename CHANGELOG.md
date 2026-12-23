@@ -4,6 +4,11 @@
 
 - Adopt the verified Sourcefield v0.2.0 CLI and browser runtime. Check the published commit
   before deploying Pages, including on retries.
+- Combine the symmetric personal hub and six project motifs with eight imported projects.
+  Keep both headings in the divider above the curved connections.
+- Show six compact NuGet families with maintained release lines, shared framework targets
+  and separate planned entries. Refresh the public import and generated views together
+  while keeping all 24 history entries.
 
 ## Sourcefield v0.1.3 adoption
 

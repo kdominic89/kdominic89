@@ -7,7 +7,7 @@ authorship/history. Contracts and actual test evidence remain separate; see [Val
 ## Consumer contracts
 
 The upstream links below select the exact `source_commit` in the authenticated consumer lock.
-The canonical manifest link separately selects its captured organization commit.
+The manifest link identifies the organization revision reviewed for this migration.
 
 | Contract | Primary source |
 | --- | --- |
@@ -34,14 +34,15 @@ private-project abstractions, and technology affinities are owner-approved facts
 `config/profile.toml`. They are not inferred from package metadata or private source.
 
 Shared organization facts come from the actual public
-[doka-labs canonical manifest](https://github.com/doka-labs/.github/blob/84b8d8766fbb5b3c4dc162a276aafd1b721ba49d/config/organization.toml).
-The reviewed personal capture resolves that source to commit
-`84b8d8766fbb5b3c4dc162a276aafd1b721ba49d`, with manifest SHA-256
-`05c1f97d5fc4e1340a092dab337527f8eed6b4585032b074ae985e889e478aef`.
-The capture's manifest bytes and digest establish its exact input; the ref remains a deliberate
-online refresh choice. A personal-derived extraction is not a replacement for that canonical source.
+[doka-labs canonical manifest](https://github.com/doka-labs/.github/blob/0f64eb32f07c3e19ab94085325844c90a657b5d2/config/organization.toml).
+The migration used commit
+`0f64eb32f07c3e19ab94085325844c90a657b5d2`, with manifest SHA-256
+`61436d36b43123df1f2f357905627365cf149067f0f8208d4a8bc1fdc36096e0`.
+Each later refresh resolves `main` again. See [the retained capture](assets/import-capture.json)
+for the current commit, exact manifest bytes and digest. Keep the organization manifest as
+the source of shared project facts.
 
-Canonical content includes the approved SafeMigrations safe motif and
+Canonical content includes the SafeMigrations orbital motif and
 [SQL Server adapter](https://www.nuget.org/packages/Doka.EntityFrameworkCore.SafeMigrations.SqlServer/).
 Registry package URLs identify publication; dated version/count observations do not establish a
 permanent current version. The
@@ -51,7 +52,7 @@ is the version source. Versions belong in collected observations rather than aut
 The initial 24 legacy archives used for migration were captured from published history. The original local
 working index was empty; its existence does not prove those archives were stored locally. Keep that
 provenance distinction in migration and recovery evidence. Later live refreshes apply rolling retention;
-the current 24 indexed states and genuine source dates are preserved during this upgrade.
+the upgrade keeps all 24 indexed archives and records a fresh live observation date.
 
 Official Action identities are recorded in [Action pins](ACTION-PINS.md). The consumer's own
 configuration and local checks are described in [Architecture](ARCHITECTURE.md) and

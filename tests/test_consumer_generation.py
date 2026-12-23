@@ -1,24 +1,32 @@
 """Exercise the installed CLI at the personal consumer's file and remote import boundaries."""
 
-from contextlib import contextmanager
 import hashlib
 import html
-from http.server import BaseHTTPRequestHandler, HTTPServer
 import json
 import os
-from pathlib import Path
 import shutil
 import subprocess
 import tempfile
-from threading import Thread
 import tomllib
 import unittest
+import xml.etree.ElementTree as ET
+from contextlib import contextmanager
+from http.server import BaseHTTPRequestHandler, HTTPServer
+from pathlib import Path
+from threading import Thread
 
 from test_consumer_contract import (
-    APPROVED_PROJECT_LAYOUT, DOKA_AFFINITIES, DOKA_SHARED_CAPABILITIES, ROOT, SQL_SERVER_PACKAGE, TECHNOLOGY_IDS,
-    captured_organization, read_json, read_toml,
+    APPROVED_PROJECT_LAYOUT,
+    DOKA_AFFINITIES,
+    DOKA_SHARED_CAPABILITIES,
+    FAMILIES,
+    ROOT,
+    SQL_SERVER_PACKAGE,
+    TECHNOLOGY_IDS,
+    captured_organization,
+    read_json,
+    read_toml,
 )
-
 
 REPLAY_INPUTS = {
     "resolved-config.json", "source-snapshot.json", "render-snapshot.json",
@@ -258,10 +266,12 @@ class InstalledGenerationTests(unittest.TestCase):
         self.assertEqual(self._owned_outputs(), outputs)
         self.assertEqual(self._history(), history)
 
-    def test_generated_graph_has_thirty_technologies_and_fifteen_imported_affinity_edges(self):
+    def test_workflow_technologies_extend_the_personal_graph_without_duplicate_aliases(self):
         """Resolved shared technology aliases preserve the consumer's complete graph relations."""
         # Arrange
-        expected = {f"technology:{identifier}" for identifier in TECHNOLOGY_IDS}
+        workflow_ids = {"doka-labs/actions", "doka-labs/yaml"}
+        affinities = DOKA_AFFINITIES | workflow_ids
+        expected = {f"technology:{identifier}" for identifier in TECHNOLOGY_IDS | workflow_ids}
 
         # Act
         state = self._generate()
@@ -270,15 +280,15 @@ class InstalledGenerationTests(unittest.TestCase):
         technologies = [node["id"] for node in state["nodes"] if node["kind"] == "technology"]
         relations = [edge for edge in state["edges"]
                      if edge["kind"] in {"affinity", "shared-capability"} and edge["from"] == "domain:doka-labs"]
-        self.assertEqual(len(technologies), 30)
+        self.assertEqual(len(technologies), 32)
         self.assertEqual(set(technologies), expected)
-        self.assertEqual(len(relations), 15)
+        self.assertEqual(len(relations), 17)
         self.assertEqual({edge["to"] for edge in relations},
-                         {f"technology:{identifier}" for identifier in DOKA_AFFINITIES})
+                         {f"technology:{identifier}" for identifier in affinities})
         self.assertEqual({edge["to"] for edge in relations if edge["kind"] == "shared-capability"},
                          {f"technology:{identifier}" for identifier in DOKA_SHARED_CAPABILITIES})
         self.assertEqual({edge["to"] for edge in relations if edge["kind"] == "affinity"},
-                         {f"technology:{identifier}" for identifier in DOKA_AFFINITIES - DOKA_SHARED_CAPABILITIES})
+                         {f"technology:{identifier}" for identifier in affinities - DOKA_SHARED_CAPABILITIES})
 
     def test_private_projects_are_unlinked_in_state_readme_and_captured_body(self):
         """All six private abstract projects retain approved prose and stacks without repository URLs."""
@@ -340,12 +350,10 @@ class InstalledGenerationTests(unittest.TestCase):
                 self.assertIn(f"[{item['label']}](https://github.com/{item['repository']})", row)
 
     def test_captured_canonical_geometry_packages_and_motifs_reach_generation(self):
-        """Remote canonical facts produce the SQL Server fifth row and both approved new icon motifs."""
+        """Render the canonical families in two adaptive rows beneath the combined project orbits."""
         # Arrange
-        profile = read_toml(self.root / "config/profile.toml")
         saved, organization = captured_organization(self.root)
-        # The checked-in canvas includes package rows beyond the authored minimum height.
-        published_canvas = read_json(ROOT / "assets/profile-state.json")["canvas"]
+        packages = {f"package:{item['id']}" for family in organization["publications"] for item in family["packages"]}
 
         # Act
         state = self._generate()
@@ -353,25 +361,110 @@ class InstalledGenerationTests(unittest.TestCase):
         # Assert
         nodes = {node["id"]: node for node in state["nodes"]}
         self.assertEqual(project_layout(state), APPROVED_PROJECT_LAYOUT)
-        for identifier, anchor in profile["layout"]["overrides"].items():
-            self.assertEqual([nodes[identifier]["x"], nodes[identifier]["y"]], anchor, identifier)
+        self.assertEqual(nodes["domain:personal"]["icon"], "personal-hub")
+        self.assertEqual(nodes["domain:doka-labs"]["icon"], "doka-labs/doka-hub")
+        self.assertEqual(nodes["domain:doka-labs"]["repository_caption"], "7 public / 1 private repos")
+        for identifier in APPROVED_PROJECT_LAYOUT:
+            self.assertIn(nodes[identifier]["icon"], state["icons"], identifier)
 
-        packages = {f"package:{item['id']}" for publication in organization["publications"]
-                    for item in publication["packages"]}
-        self.assertEqual(len(packages), 10)
-        self.assertTrue(packages.issubset(nodes))
-        package = nodes[f"package:{SQL_SERVER_PACKAGE}"]
-        self.assertEqual(package["surface_label"], "SQL Server")
-        self.assertEqual([package["x"], package["y"]], [666.0, 1427.0])
-        self.assertEqual(nodes["project:doka-labs/safe-migrations"]["icon"], "builtin:database-safe")
-        self.assertEqual(nodes["project:sourcefield"]["icon"], "builtin:sourcefield")
         self.assertEqual(nodes["project:sourcefield"]["url"], "https://github.com/kdominic89/sourcefield")
-        self.assertEqual(state["canvas"], published_canvas)
-        self.assertGreaterEqual(state["canvas"]["height"], profile["render"]["height"])
+        self.assertTrue(packages.issubset(nodes))
+        self.assertEqual(nodes[f"package:{SQL_SERVER_PACKAGE}"]["url"],
+                         f"https://www.nuget.org/packages/{SQL_SERVER_PACKAGE}/")
+        cards = [nodes[f"publication:doka-labs/{name}"] for name in FAMILIES]
+        self.assertEqual([card["x"] for card in cards], [114, 684, 1254] * 2)
+        self.assertEqual(len({card["y"] for card in cards[:3]}), 1)
+        self.assertEqual(len({card["y"] for card in cards[3:]}), 1)
+        self.assertLess(cards[0]["y"], cards[3]["y"])
+        self.assertLess(cards[3]["y"], state["canvas"]["height"])
         self.assertEqual(captured_organization(self.root)[0], saved)
         resolved = read_json(self.root / "assets/resolved-config.json")
         imported = next(domain for domain in resolved["domains"] if domain["id"] == "doka-labs")
         self.assertEqual(imported["maintainer"], organization["maintainer"])
+
+    def _set_release_fixture(self):
+        """Supply fixed observations independent of the last scheduled refresh or future Scim releases."""
+        path = self.root / "assets/source-snapshot.json"
+        capture = read_json(path)
+        _, organization = captured_organization(self.root)
+        packages = {family["id"]: family["packages"] for family in organization["publications"]}
+
+        def line(family, major, targets):
+            """Model one stable version shared by every member of this family."""
+            versions = {item["id"].lower(): f"{major}.0.7" for item in packages[family]}
+
+            return {"major": major, "frameworks": targets, "versions": versions}
+
+        capture["packages"] = [
+            {"owner": "doka-labs", "id": item["id"], "version": "1.0.7" if key == "tabular" else "11.0.7",
+             "url": item["url"]}
+            for key, members in packages.items() for item in members
+        ]
+
+        capture["release_lines"] = {
+            "doka-labs/Doka.EntityFrameworkCore.MySql": [line("mysql", 11, [11]), line("mysql", 10, [10])],
+            "doka-labs/Doka.Tabular": [line("tabular", 1, [10, 11])],
+            "doka-labs/Doka.Scim": [line("scim", 10, [10])],
+        }
+
+        path.write_text(json.dumps(capture) + "\n", encoding="utf-8")
+        # Only the disposable fixture owns these synthetic bytes. Never adopt a changed real capture.
+        (self.root / ".sourcefield-owned.json").unlink()
+
+    def test_distinct_majors_and_shared_targets_do_not_duplicate_packages(self):
+        """Two MySql lines and one multi-target Tabular line keep the same package inventory."""
+        # Arrange
+        self._set_release_fixture()
+
+        # Act
+        state = self._generate("--adopt-existing")
+
+        # Assert
+        self.assertEqual(state["stats"]["package_count"], 22)
+        for theme in ("dark", "light", "static"):
+            svg = ET.parse(self.root / f"assets/sourcefield.{theme}.svg")
+            links = {a.get("href") for a in svg.findall(".//{*}a")}
+            self.assertIn("https://www.nuget.org/packages/Doka.EntityFrameworkCore.MySql/11.0.7/", links)
+            self.assertIn("https://www.nuget.org/packages/Doka.EntityFrameworkCore.MySql/10.0.7/", links)
+            self.assertIn("https://www.nuget.org/packages/Doka.Tabular/1.0.7/", links)
+            targets = [text.text for text in svg.findall(".//{*}text[@data-part='framework']")]
+            self.assertEqual(targets.count(".NET 10 / 11"), 1)
+
+    def test_unpublished_scim_has_no_registry_link_or_version(self):
+        """The project remains accessible even while all nine packages are plans."""
+        # Arrange
+        self._set_release_fixture()
+
+        # Act
+        state = self._generate("--adopt-existing")
+
+        # Assert
+        self.assertFalse(any("scim" in package["id"].lower() for package in state["packages"]))
+        svg = ET.parse(self.root / "assets/sourcefield.dark.svg")
+        versions = [item.text for item in svg.findall(".//{*}text[@data-part='version']")]
+        self.assertIn("Planned", versions)
+        for link in svg.findall(".//{*}a"):
+            href = link.get("href", "").lower()
+            self.assertFalse("nuget.org/packages/" in href and "scim" in href)
+
+        readme = (self.root / "README.md").read_text(encoding="utf-8")
+        self.assertIn("[Doka.Scim](https://github.com/doka-labs/Doka.Scim)", readme)
+        self.assertIn("Doka.Scim (planned)", readme)
+        self.assertNotIn("nuget.org/packages/Doka.Scim", readme)
+
+    def test_unknown_imported_curve_target_fails_before_publication(self):
+        """A renamed organization project must not leave a dangling connector in a published diagram."""
+        # Arrange
+        outputs = self._owned_outputs()
+        self._replace_profile('"project:doka-labs/graph" = [[', '"project:doka-labs/missing" = [[')
+
+        # Act
+        result = self._command()
+
+        # Assert
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("unknown curve target: project:doka-labs/missing", result.stderr)
+        self.assertEqual(self._owned_outputs(), outputs)
 
     def test_reduced_history_limit_preserves_every_archive_and_index_byte(self):
         """Offline no-history generation cannot prune the actual 24 archives when retention is lowered."""

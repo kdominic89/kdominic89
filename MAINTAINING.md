@@ -12,7 +12,8 @@ Keep Dominic K.'s approved identity and personal voice, all 30 technology defini
 15 doka-labs affinities unless a deliberate content change is reviewed. The three canonical
 technology bindings must continue to match local labels/categories. Layout overrides use full
 stable graph IDs; remove obsolete overrides when removing a project. A new project should not move
-existing authored anchors or silently replace approved copy.
+existing authored anchors or silently replace approved copy. Update `presentation.curves` alongside
+the corresponding project IDs. Keep the 14 personal hub markers independent of repository counts.
 
 Keep canonical maintainer attribution accurate. When a maintainer is supplied, its role must be
 nonempty after trimming whitespace; do not invent or silently drop that attribution. The same
@@ -25,6 +26,11 @@ and keep them unlinked. NuGet discovery stays inside the configured owner and pa
 Versions and counts are collected observations; do not copy dated values into permanent prose.
 Adding a new family requires canonical content changes. Existing-family publication can be discovered
 automatically without inventing unpublished package identities.
+
+Keep release policy opt-ins in the organization manifest. Each project's release policy and build
+properties determine its active majors and framework targets. Check the package sources when a
+card reports mixed, partial or missing versions. Never add a guessed version link. Review planned
+entries separately from published packages when a new family starts shipping.
 
 Select `--readme README.md` or the candidate tool's `--readmes '["README.md"]'` explicitly. Retain
 one complete Projects marker pair and one complete packages marker pair. The generated table keeps
@@ -116,11 +122,13 @@ deployed manifest retains source identity and records projected output digests. 
 runtime files or claim every deployed byte is identical to the raw bundle. Generator, renderer,
 collector, runtime, and release implementation changes belong upstream.
 
-A pin upgrade preserves the existing published output and generation record. Verify a separate
-offline candidate first; the next successful strict live Update SOURCEFIELD refresh publishes the
-new CLI/runtime output and records. Do not replace the current site with an offline Preview just
-to change generator identity. Before creating an upgrade commit, refresh remote references and
-integrate generated updates so the reviewed changes start from the current consumer revision.
+A pin-only upgrade can retain the existing capture until the next live update. A layout that
+references new imported projects needs those projects in the tracked capture before offline
+validation. Publish the compatible organization manifest first, then generate a strict live
+candidate from the reviewed personal configuration. Use `--no-history` for the migration to
+preserve the current archives. Validate and apply the complete owned set with the matching
+publisher. Check offline generation and locked replay before committing. Never hand-edit the
+capture or publish an offline Preview as a live update.
 
 ## Publication and recovery
 
@@ -143,7 +151,7 @@ Include the retained source snapshot, effective render snapshot, and matching ge
 Actions artifacts are temporary copies; retain recovery evidence separately when it must survive
 artifact expiration.
 
-Sourcefield v0.1.1 cannot read caption fields in configuration, current states, or history archives.
+Sourcefield v0.1.3 cannot consume the new organization manifest and orbital configuration.
 A rollback must restore the complete compatible revision and matched installation, including captures,
 outputs, ownership, and history. Pin a remote `main` import to a compatible older manifest before an
 old generator's next online refresh. Changing only the release lock is insufficient.

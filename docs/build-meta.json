@@ -1,11 +1,11 @@
 {
-  "generator_version": "0.1.3",
-  "source_revision": "ef93cf245ab5dd510132e61ec3cfce64ffafa17a",
-  "generator_fingerprint": "de2613a44c89134463abd3e31749622d61174a2690e52b0b7e74d2e79c094c2f",
+  "generator_version": "0.2.0",
+  "source_revision": "d37833bdb0d7b23127aed065c83fbe8e8c345ee5",
+  "generator_fingerprint": "8b05a956b491793361a941e9a7bd016dd5f3857bb6b2ffb27d493dd54f527e95",
   "generator": "sourcefield-rust",
-  "semantic_hash": "991521A617BB81D5",
-  "generated_at": "2026-12-23T09:56:14.562414621+00:00",
+  "semantic_hash": "1202767C712EF8F0",
+  "generated_at": "2026-12-23T21:09:04.874113Z",
   "mode": "live",
-  "node_count": 67,
-  "edge_count": 96
+  "node_count": 84,
+  "edge_count": 127
 }

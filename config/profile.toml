@@ -1,88 +1,28 @@
 schema_version = 1
 
+# Imported project geometry belongs to this canvas. Package rows adapt to the active release lines.
 [layout.radii]
-"project:doka-labs/mysql" = 48.0
-"project:doka-labs/nested-set" = 48.0
-"project:doka-labs/relational-lab" = 42.0
-"project:doka-labs/safe-migrations" = 51.0
-
-[layout.weights]
-"project:doka-labs/mysql" = 0.8
-"project:doka-labs/nested-set" = 0.8
-"project:doka-labs/relational-lab" = 0.8
-"project:doka-labs/safe-migrations" = 0.8
+"domain:personal" = 98
+"domain:doka-labs" = 80
+"project:doka-labs/mysql" = 55
+"project:doka-labs/safe-migrations" = 55
+"project:doka-labs/nested-set" = 55
+"project:doka-labs/tabular" = 55
+"project:doka-labs/graph" = 55
+"project:doka-labs/workflows" = 55
+"project:doka-labs/scim" = 55
+"project:doka-labs/relational-lab" = 55
 
 [layout.overrides]
-"domain:doka-labs" = [
-    1260.0,
-    519.0,
-]
-"package:Doka.Caching.MySql" = [
-    92.0,
-    1247.0,
-]
-"package:Doka.EntityFrameworkCore.MySql" = [
-    92.0,
-    1067.0,
-]
-"package:Doka.EntityFrameworkCore.MySql.NetTopologySuite" = [
-    92.0,
-    1157.0,
-]
-"package:Doka.EntityFrameworkCore.NestedSet" = [
-    1240.0,
-    1157.0,
-]
-"package:Doka.EntityFrameworkCore.SafeMigrations" = [
-    666.0,
-    1067.0,
-]
-"package:Doka.EntityFrameworkCore.SafeMigrations.MySql" = [
-    666.0,
-    1157.0,
-]
-"package:Doka.EntityFrameworkCore.SafeMigrations.PostgreSql" = [
-    666.0,
-    1247.0,
-]
-"package:Doka.EntityFrameworkCore.SafeMigrations.Sqlite" = [
-    666.0,
-    1337.0,
-]
-"package:Doka.NestedSet" = [
-    1240.0,
-    1067.0,
-]
-"project:doka-labs/mysql" = [
-    1090.0,
-    318.0,
-]
-"project:doka-labs/nested-set" = [
-    1525.0,
-    726.0,
-]
-"project:doka-labs/relational-lab" = [
-    1080.0,
-    766.0,
-]
-"project:doka-labs/safe-migrations" = [
-    1530.0,
-    358.0,
-]
-"publication:doka-labs/mysql" = [
-    76.0,
-    1017.0,
-]
-"publication:doka-labs/nested-set" = [
-    1224.0,
-    1017.0,
-]
-"publication:doka-labs/safe-migrations" = [
-    650.0,
-    1017.0,
-]
-
-"package:Doka.EntityFrameworkCore.SafeMigrations.SqlServer" = [666.0, 1427.0]
+"domain:doka-labs" = [1322, 580]
+"project:doka-labs/mysql" = [1032, 353]
+"project:doka-labs/safe-migrations" = [1322, 302]
+"project:doka-labs/nested-set" = [1612, 353]
+"project:doka-labs/tabular" = [970, 600]
+"project:doka-labs/graph" = [1650, 600]
+"project:doka-labs/workflows" = [1032, 831]
+"project:doka-labs/scim" = [1322, 875]
+"project:doka-labs/relational-lab" = [1612, 831]
 
 [[imports]]
 id = "doka-labs"
@@ -111,10 +51,8 @@ repository_limit = 100
 visualize_discovered_repositories = false
 
 [[domains]]
-anchor = [
-    451.0,
-    522.0,
-]
+anchor = [439, 574]
+icon = "personal-hub"
 id = "personal"
 kind = "account"
 label = "kdominic89"
@@ -147,6 +85,7 @@ label = "Cybersec Academy"
 url = "https://cybersec-academy.de/"
 
 [presentation]
+publication_layout = "compact"
 learning_note = """
 Member of both.
 Learning when I have the time."""
@@ -186,6 +125,23 @@ label = "AMD Ryzen\u2122 AI Max+ 395"
 detail = "For self-hosting."
 label = "Proxmox host"
 
+[presentation.curves]
+"project:ai-devops" = [[353, 420], [400, 336]]
+"project:budget-board" = [[298, 598], [256, 570]]
+"project:state-trace" = [[584, 690], [534, 723]]
+"project:dotconfig" = [[312, 702], [338, 774]]
+"project:vscode-theme" = [[638, 511], [675, 413]]
+"project:sourcefield" = [[454, 392], [389, 265]]
+"domain:doka-labs" = [[699, 692], [814, 541], [946, 520], [1160, 523]]
+"project:doka-labs/mysql" = [[1173, 484], [1144, 323]]
+"project:doka-labs/safe-migrations" = [[1196, 433], [1163, 300]]
+"project:doka-labs/nested-set" = [[1479, 471], [1496, 315]]
+"project:doka-labs/tabular" = [[1200, 614], [1115, 595]]
+"project:doka-labs/graph" = [[1450, 614], [1530, 595]]
+"project:doka-labs/workflows" = [[1161, 657], [1142, 762]]
+"project:doka-labs/scim" = [[1518, 744], [1464, 887]]
+"project:doka-labs/relational-lab" = [[1496, 661], [1517, 769]]
+
 [profile]
 display_name = "Dominic K."
 headline = ".NET, developer tools, and open source."
@@ -197,19 +153,17 @@ username = "kdominic89"
 variant = "personal"
 
 [[projects]]
-anchor = [
-    315.0,
-    298.0,
-]
+anchor = [246, 332]
 display_stack = [
     "Rust",
     "6 MCP endpoints",
 ]
 domain = "personal"
 id = "ai-devops"
+icon = "ai-devops"
 implemented_with = ["rust"]
 label = "ai-devops"
-radius = 55.0
+radius = 66
 show_in_readme = true
 status = "active"
 summary = """
@@ -263,10 +217,7 @@ scope = "project"
 summary = "Development telemetry."
 
 [[projects]]
-anchor = [
-    159.0,
-    529.0,
-]
+anchor = [145, 602]
 display_stack = [
     "Go",
     "SQLCipher",
@@ -274,9 +225,10 @@ display_stack = [
 ]
 domain = "personal"
 id = "budget-board"
+icon = "budgetboard"
 implemented_with = ["go"]
 label = "BudgetBoard"
-radius = 43.0
+radius = 62
 show_in_readme = true
 status = "active"
 summary = """
@@ -288,10 +240,7 @@ visual = "finance"
 weight = 0.8
 
 [[projects]]
-anchor = [
-    607.0,
-    688.0,
-]
+anchor = [650, 807]
 display_stack = [
     "Rust",
     "Swift",
@@ -299,12 +248,13 @@ display_stack = [
 ]
 domain = "personal"
 id = "state-trace"
+icon = "statetrace"
 implemented_with = [
     "rust",
     "swift",
 ]
 label = "StateTrace"
-radius = 48.0
+radius = 62
 show_in_readme = true
 status = "active"
 summary = "Filesystem monitoring"
@@ -314,10 +264,7 @@ visual = "trace"
 weight = 0.8
 
 [[projects]]
-anchor = [
-    227.0,
-    754.0,
-]
+anchor = [239, 833]
 display_stack = [
     "Zsh",
     "Neovim",
@@ -326,12 +273,13 @@ display_stack = [
 ]
 domain = "personal"
 id = "dotconfig"
+icon = "dotconfig"
 implemented_with = [
     "shell",
     "lua",
 ]
 label = "DotConfig"
-radius = 36.0
+radius = 57
 show_in_readme = true
 status = "active"
 summary = "Shell, editor, and Git configuration"
@@ -341,19 +289,17 @@ visual = "dotfiles"
 weight = 0.8
 
 [[projects]]
-anchor = [
-    704.0,
-    366.0,
-]
+anchor = [752, 393]
 display_stack = [
     "TypeScript",
     "JSON",
 ]
 domain = "personal"
 id = "vscode-theme"
+icon = "vscode-theme"
 implemented_with = ["typescript"]
 label = "vscode-theme"
-radius = 37.0
+radius = 57
 show_in_readme = true
 status = "active"
 summary = """
@@ -370,7 +316,7 @@ height = 1885
 motion_seconds = 32
 show_activity_orbit = true
 show_interests_in_readme = true
-show_state_hash = true
+show_state_hash = false
 show_technology_labels = true
 width = 1800
 
@@ -621,18 +567,1408 @@ id = "javascript"
 label = "JavaScript"
 [[projects]]
 id = "sourcefield"
+icon = "sourcefield"
 label = "Sourcefield"
 surface_label = "Sourcefield"
 domain = "personal"
 visibility = "public"
 status = "active"
 visual = "core"
-icon = "builtin:sourcefield"
-anchor = [547.0, 267.0]
-radius = 47.0
+anchor = [565, 307]
+radius = 63
 weight = 0.8
 summary = "GitHub profile diagrams"
 repository = "kdominic89/sourcefield"
 display_stack = ["Rust", "WebAssembly"]
 implemented_with = ["rust"]
 show_in_readme = true
+
+# Opposite hexagons share an axis. Keep the outer markers fixed while the inner rings turn.
+# Organization artwork comes from the remote manifest and stays out of this catalog.
+
+[icons.personal-hub]
+radius = 98
+accent = { dark = "#4de7c2", light = "#006c59" }
+
+[[icons.personal-hub.gradients]]
+kind = "linear"
+start = [0, 0]
+end = [1, 1]
+stops = [
+  { offset = 0, color = { dark = "#4de7c2", light = "#006c59" }, opacity = 1 },
+  { offset = 1, color = { dark = "#a898ff", light = "#6243b5" }, opacity = 1 },
+]
+
+[[icons.personal-hub.gradients]]
+kind = "linear"
+start = [0, 0]
+end = [1, 1]
+stops = [
+  { offset = 0, color = { dark = "#ffbd7a", light = "#92500b" }, opacity = 1 },
+  { offset = 1, color = { dark = "#7acfff", light = "#17628e" }, opacity = 1 },
+]
+
+[[icons.personal-hub.gradients]]
+kind = "radial"
+stops = [
+  { offset = 0, color = { dark = "#4de7c2", light = "#006c59" }, opacity = 0.2 },
+  { offset = 0.62, color = { dark = "#b09cff", light = "#6243b5" }, opacity = 0.095 },
+  { offset = 1, color = { dark = "#b09cff", light = "#6243b5" }, opacity = 0 },
+]
+
+[[icons.personal-hub.layers]]
+
+[[icons.personal-hub.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 156 }
+fill = { gradient = 2 }
+stroke = "none"
+
+[[icons.personal-hub.layers]]
+motion = { kind = "orbit", seconds = 58, reverse = false }
+
+[[icons.personal-hub.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 98 }
+stroke = { dark = "#ffbd7a", light = "#92500b" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+dash = [3.2131148, 16.0655738]
+stroke_opacity = 0.4
+
+[[icons.personal-hub.layers]]
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [42.5206064, -94.7211786] },
+  { command = "line", to = [48.1435573, -91.5080638] },
+  { command = "line", to = [48.1435573, -85.0818343] },
+  { command = "line", to = [42.5206064, -81.8687195] },
+  { command = "line", to = [36.8976556, -85.0818343] },
+  { command = "line", to = [36.8976556, -91.5080638] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#0d1425", light = "#ffffff" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers]]
+motion = { kind = "signal", seconds = 3.6, delay = 0 }
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [42.5206064, -94.7211786] },
+  { command = "line", to = [48.1435573, -91.5080638] },
+  { command = "line", to = [48.1435573, -85.0818343] },
+  { command = "line", to = [42.5206064, -81.8687195] },
+  { command = "line", to = [36.8976556, -85.0818343] },
+  { command = "line", to = [36.8976556, -91.5080638] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#7acfff", light = "#17628e" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers.elements]]
+geometry = { shape = "circle", center = [42.5206064, -88.294949], radius = 1.6065574 }
+fill = { dark = "#7acfff", light = "#17628e" }
+stroke = "none"
+
+[[icons.personal-hub.layers]]
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [76.6194853, -67.5282301] },
+  { command = "line", to = [82.2424361, -64.3151153] },
+  { command = "line", to = [82.2424361, -57.8888858] },
+  { command = "line", to = [76.6194853, -54.6757711] },
+  { command = "line", to = [70.9965345, -57.8888858] },
+  { command = "line", to = [70.9965345, -64.3151153] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#0d1425", light = "#ffffff" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers]]
+motion = { kind = "signal", seconds = 3.6, delay = -0.65 }
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [76.6194853, -67.5282301] },
+  { command = "line", to = [82.2424361, -64.3151153] },
+  { command = "line", to = [82.2424361, -57.8888858] },
+  { command = "line", to = [76.6194853, -54.6757711] },
+  { command = "line", to = [70.9965345, -57.8888858] },
+  { command = "line", to = [70.9965345, -64.3151153] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#7acfff", light = "#17628e" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers.elements]]
+geometry = { shape = "circle", center = [76.6194853, -61.1020006], radius = 1.6065574 }
+fill = { dark = "#7acfff", light = "#17628e" }
+stroke = "none"
+
+[[icons.personal-hub.layers]]
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [95.5429354, -28.233281] },
+  { command = "line", to = [101.1658862, -25.0201663] },
+  { command = "line", to = [101.1658862, -18.5939368] },
+  { command = "line", to = [95.5429354, -15.380822] },
+  { command = "line", to = [89.9199846, -18.5939368] },
+  { command = "line", to = [89.9199846, -25.0201663] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#0d1425", light = "#ffffff" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers]]
+motion = { kind = "signal", seconds = 3.6, delay = -1.3 }
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [95.5429354, -28.233281] },
+  { command = "line", to = [101.1658862, -25.0201663] },
+  { command = "line", to = [101.1658862, -18.5939368] },
+  { command = "line", to = [95.5429354, -15.380822] },
+  { command = "line", to = [89.9199846, -18.5939368] },
+  { command = "line", to = [89.9199846, -25.0201663] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#7acfff", light = "#17628e" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers.elements]]
+geometry = { shape = "circle", center = [95.5429354, -21.8070515], radius = 1.6065574 }
+fill = { dark = "#7acfff", light = "#17628e" }
+stroke = "none"
+
+[[icons.personal-hub.layers]]
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [95.5429354, 15.380822] },
+  { command = "line", to = [101.1658862, 18.5939368] },
+  { command = "line", to = [101.1658862, 25.0201663] },
+  { command = "line", to = [95.5429354, 28.233281] },
+  { command = "line", to = [89.9199846, 25.0201663] },
+  { command = "line", to = [89.9199846, 18.5939368] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#0d1425", light = "#ffffff" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers]]
+motion = { kind = "signal", seconds = 3.6, delay = -1.95 }
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [95.5429354, 15.380822] },
+  { command = "line", to = [101.1658862, 18.5939368] },
+  { command = "line", to = [101.1658862, 25.0201663] },
+  { command = "line", to = [95.5429354, 28.233281] },
+  { command = "line", to = [89.9199846, 25.0201663] },
+  { command = "line", to = [89.9199846, 18.5939368] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#7acfff", light = "#17628e" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers.elements]]
+geometry = { shape = "circle", center = [95.5429354, 21.8070515], radius = 1.6065574 }
+fill = { dark = "#7acfff", light = "#17628e" }
+stroke = "none"
+
+[[icons.personal-hub.layers]]
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [76.6194853, 54.6757711] },
+  { command = "line", to = [82.2424361, 57.8888858] },
+  { command = "line", to = [82.2424361, 64.3151153] },
+  { command = "line", to = [76.6194853, 67.5282301] },
+  { command = "line", to = [70.9965345, 64.3151153] },
+  { command = "line", to = [70.9965345, 57.8888858] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#0d1425", light = "#ffffff" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers]]
+motion = { kind = "signal", seconds = 3.6, delay = -2.6 }
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [76.6194853, 54.6757711] },
+  { command = "line", to = [82.2424361, 57.8888858] },
+  { command = "line", to = [82.2424361, 64.3151153] },
+  { command = "line", to = [76.6194853, 67.5282301] },
+  { command = "line", to = [70.9965345, 64.3151153] },
+  { command = "line", to = [70.9965345, 57.8888858] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#7acfff", light = "#17628e" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers.elements]]
+geometry = { shape = "circle", center = [76.6194853, 61.1020006], radius = 1.6065574 }
+fill = { dark = "#7acfff", light = "#17628e" }
+stroke = "none"
+
+[[icons.personal-hub.layers]]
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [42.5206064, 81.8687195] },
+  { command = "line", to = [48.1435573, 85.0818343] },
+  { command = "line", to = [48.1435573, 91.5080638] },
+  { command = "line", to = [42.5206064, 94.7211786] },
+  { command = "line", to = [36.8976556, 91.5080638] },
+  { command = "line", to = [36.8976556, 85.0818343] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#0d1425", light = "#ffffff" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers]]
+motion = { kind = "signal", seconds = 3.6, delay = -3.25 }
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [42.5206064, 81.8687195] },
+  { command = "line", to = [48.1435573, 85.0818343] },
+  { command = "line", to = [48.1435573, 91.5080638] },
+  { command = "line", to = [42.5206064, 94.7211786] },
+  { command = "line", to = [36.8976556, 91.5080638] },
+  { command = "line", to = [36.8976556, 85.0818343] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#7acfff", light = "#17628e" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers.elements]]
+geometry = { shape = "circle", center = [42.5206064, 88.294949], radius = 1.6065574 }
+fill = { dark = "#7acfff", light = "#17628e" }
+stroke = "none"
+
+[[icons.personal-hub.layers]]
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [0, 91.5737705] },
+  { command = "line", to = [5.6229508, 94.7868852] },
+  { command = "line", to = [5.6229508, 101.2131148] },
+  { command = "line", to = [0, 104.4262295] },
+  { command = "line", to = [-5.6229508, 101.2131148] },
+  { command = "line", to = [-5.6229508, 94.7868852] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#0d1425", light = "#ffffff" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers]]
+motion = { kind = "signal", seconds = 3.6, delay = -3.9 }
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [0, 91.5737705] },
+  { command = "line", to = [5.6229508, 94.7868852] },
+  { command = "line", to = [5.6229508, 101.2131148] },
+  { command = "line", to = [0, 104.4262295] },
+  { command = "line", to = [-5.6229508, 101.2131148] },
+  { command = "line", to = [-5.6229508, 94.7868852] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#7acfff", light = "#17628e" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers.elements]]
+geometry = { shape = "circle", center = [0, 98], radius = 1.6065574 }
+fill = { dark = "#7acfff", light = "#17628e" }
+stroke = "none"
+
+[[icons.personal-hub.layers]]
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [-42.5206064, 81.8687195] },
+  { command = "line", to = [-36.8976556, 85.0818343] },
+  { command = "line", to = [-36.8976556, 91.5080638] },
+  { command = "line", to = [-42.5206064, 94.7211786] },
+  { command = "line", to = [-48.1435573, 91.5080638] },
+  { command = "line", to = [-48.1435573, 85.0818343] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#0d1425", light = "#ffffff" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers]]
+motion = { kind = "signal", seconds = 3.6, delay = -4.55 }
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [-42.5206064, 81.8687195] },
+  { command = "line", to = [-36.8976556, 85.0818343] },
+  { command = "line", to = [-36.8976556, 91.5080638] },
+  { command = "line", to = [-42.5206064, 94.7211786] },
+  { command = "line", to = [-48.1435573, 91.5080638] },
+  { command = "line", to = [-48.1435573, 85.0818343] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#ffbd7a", light = "#92500b" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers.elements]]
+geometry = { shape = "circle", center = [-42.5206064, 88.294949], radius = 1.6065574 }
+fill = { dark = "#ffbd7a", light = "#92500b" }
+stroke = "none"
+
+[[icons.personal-hub.layers]]
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [-76.6194853, 54.6757711] },
+  { command = "line", to = [-70.9965345, 57.8888858] },
+  { command = "line", to = [-70.9965345, 64.3151153] },
+  { command = "line", to = [-76.6194853, 67.5282301] },
+  { command = "line", to = [-82.2424361, 64.3151153] },
+  { command = "line", to = [-82.2424361, 57.8888858] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#0d1425", light = "#ffffff" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers]]
+motion = { kind = "signal", seconds = 3.6, delay = -5.2 }
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [-76.6194853, 54.6757711] },
+  { command = "line", to = [-70.9965345, 57.8888858] },
+  { command = "line", to = [-70.9965345, 64.3151153] },
+  { command = "line", to = [-76.6194853, 67.5282301] },
+  { command = "line", to = [-82.2424361, 64.3151153] },
+  { command = "line", to = [-82.2424361, 57.8888858] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#ffbd7a", light = "#92500b" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers.elements]]
+geometry = { shape = "circle", center = [-76.6194853, 61.1020006], radius = 1.6065574 }
+fill = { dark = "#ffbd7a", light = "#92500b" }
+stroke = "none"
+
+[[icons.personal-hub.layers]]
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [-95.5429354, 15.380822] },
+  { command = "line", to = [-89.9199846, 18.5939368] },
+  { command = "line", to = [-89.9199846, 25.0201663] },
+  { command = "line", to = [-95.5429354, 28.233281] },
+  { command = "line", to = [-101.1658862, 25.0201663] },
+  { command = "line", to = [-101.1658862, 18.5939368] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#0d1425", light = "#ffffff" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers]]
+motion = { kind = "signal", seconds = 3.6, delay = -5.85 }
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [-95.5429354, 15.380822] },
+  { command = "line", to = [-89.9199846, 18.5939368] },
+  { command = "line", to = [-89.9199846, 25.0201663] },
+  { command = "line", to = [-95.5429354, 28.233281] },
+  { command = "line", to = [-101.1658862, 25.0201663] },
+  { command = "line", to = [-101.1658862, 18.5939368] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#ffbd7a", light = "#92500b" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers.elements]]
+geometry = { shape = "circle", center = [-95.5429354, 21.8070515], radius = 1.6065574 }
+fill = { dark = "#ffbd7a", light = "#92500b" }
+stroke = "none"
+
+[[icons.personal-hub.layers]]
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [-95.5429354, -28.233281] },
+  { command = "line", to = [-89.9199846, -25.0201663] },
+  { command = "line", to = [-89.9199846, -18.5939368] },
+  { command = "line", to = [-95.5429354, -15.380822] },
+  { command = "line", to = [-101.1658862, -18.5939368] },
+  { command = "line", to = [-101.1658862, -25.0201663] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#0d1425", light = "#ffffff" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers]]
+motion = { kind = "signal", seconds = 3.6, delay = -6.5 }
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [-95.5429354, -28.233281] },
+  { command = "line", to = [-89.9199846, -25.0201663] },
+  { command = "line", to = [-89.9199846, -18.5939368] },
+  { command = "line", to = [-95.5429354, -15.380822] },
+  { command = "line", to = [-101.1658862, -18.5939368] },
+  { command = "line", to = [-101.1658862, -25.0201663] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#ffbd7a", light = "#92500b" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers.elements]]
+geometry = { shape = "circle", center = [-95.5429354, -21.8070515], radius = 1.6065574 }
+fill = { dark = "#ffbd7a", light = "#92500b" }
+stroke = "none"
+
+[[icons.personal-hub.layers]]
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [-76.6194853, -67.5282301] },
+  { command = "line", to = [-70.9965345, -64.3151153] },
+  { command = "line", to = [-70.9965345, -57.8888858] },
+  { command = "line", to = [-76.6194853, -54.6757711] },
+  { command = "line", to = [-82.2424361, -57.8888858] },
+  { command = "line", to = [-82.2424361, -64.3151153] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#0d1425", light = "#ffffff" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers]]
+motion = { kind = "signal", seconds = 3.6, delay = -7.15 }
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [-76.6194853, -67.5282301] },
+  { command = "line", to = [-70.9965345, -64.3151153] },
+  { command = "line", to = [-70.9965345, -57.8888858] },
+  { command = "line", to = [-76.6194853, -54.6757711] },
+  { command = "line", to = [-82.2424361, -57.8888858] },
+  { command = "line", to = [-82.2424361, -64.3151153] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#ffbd7a", light = "#92500b" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers.elements]]
+geometry = { shape = "circle", center = [-76.6194853, -61.1020006], radius = 1.6065574 }
+fill = { dark = "#ffbd7a", light = "#92500b" }
+stroke = "none"
+
+[[icons.personal-hub.layers]]
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [-42.5206064, -94.7211786] },
+  { command = "line", to = [-36.8976556, -91.5080638] },
+  { command = "line", to = [-36.8976556, -85.0818343] },
+  { command = "line", to = [-42.5206064, -81.8687195] },
+  { command = "line", to = [-48.1435573, -85.0818343] },
+  { command = "line", to = [-48.1435573, -91.5080638] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#0d1425", light = "#ffffff" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers]]
+motion = { kind = "signal", seconds = 3.6, delay = -7.8 }
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [-42.5206064, -94.7211786] },
+  { command = "line", to = [-36.8976556, -91.5080638] },
+  { command = "line", to = [-36.8976556, -85.0818343] },
+  { command = "line", to = [-42.5206064, -81.8687195] },
+  { command = "line", to = [-48.1435573, -85.0818343] },
+  { command = "line", to = [-48.1435573, -91.5080638] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#ffbd7a", light = "#92500b" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers.elements]]
+geometry = { shape = "circle", center = [-42.5206064, -88.294949], radius = 1.6065574 }
+fill = { dark = "#ffbd7a", light = "#92500b" }
+stroke = "none"
+
+[[icons.personal-hub.layers]]
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [0, -104.4262295] },
+  { command = "line", to = [5.6229508, -101.2131148] },
+  { command = "line", to = [5.6229508, -94.7868852] },
+  { command = "line", to = [0, -91.5737705] },
+  { command = "line", to = [-5.6229508, -94.7868852] },
+  { command = "line", to = [-5.6229508, -101.2131148] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#0d1425", light = "#ffffff" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers]]
+motion = { kind = "signal", seconds = 3.6, delay = -8.45 }
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [0, -104.4262295] },
+  { command = "line", to = [5.6229508, -101.2131148] },
+  { command = "line", to = [5.6229508, -94.7868852] },
+  { command = "line", to = [0, -91.5737705] },
+  { command = "line", to = [-5.6229508, -94.7868852] },
+  { command = "line", to = [-5.6229508, -101.2131148] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { dark = "#ffbd7a", light = "#92500b" }
+stroke_width = 1.6065574
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.personal-hub.layers.elements]]
+geometry = { shape = "circle", center = [0, -98], radius = 1.6065574 }
+fill = { dark = "#ffbd7a", light = "#92500b" }
+stroke = "none"
+
+[[icons.personal-hub.layers]]
+motion = { kind = "orbit", seconds = 39, reverse = true }
+opacity = 0.5
+
+[[icons.personal-hub.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 80 }
+stroke = { gradient = 0 }
+stroke_width = 2.3
+line_join = "miter"
+dash = [50, 75.6637]
+stroke_opacity = 0.91
+
+[[icons.personal-hub.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 80 }
+stroke = { gradient = 0 }
+stroke_width = 1.25
+line_cap = "butt"
+line_join = "miter"
+dash = [1.5, 9.4273]
+stroke_opacity = 0.62
+
+[[icons.personal-hub.layers]]
+
+[[icons.personal-hub.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 65 }
+fill = { dark = "#0a1120", light = "#f7fbff" }
+stroke = { gradient = 0 }
+stroke_width = 2
+line_cap = "butt"
+line_join = "miter"
+stroke_opacity = 0.88
+
+[[icons.personal-hub.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [0, -51.1688525] },
+  { command = "line", to = [44.0839344, -25.1908197] },
+  { command = "line", to = [44.0839344, 25.1908197] },
+  { command = "line", to = [0, 51.1688525] },
+  { command = "line", to = [-44.0839344, 25.1908197] },
+  { command = "line", to = [-44.0839344, -25.1908197] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke = { gradient = 1 }
+stroke_width = 1.8893115
+line_cap = "butt"
+line_join = "miter"
+fill_opacity = 0.92
+
+[[icons.personal-hub.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 28.9180328 }
+stroke = { dark = "#7acfff", light = "#17628e" }
+stroke_width = 1.5422951
+line_cap = "butt"
+line_join = "miter"
+stroke_opacity = 0.45
+
+[[icons.personal-hub.layers]]
+motion = { kind = "pulse", seconds = 6, delay = 0 }
+
+[[icons.personal-hub.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 8.3540984 }
+fill = { dark = "#7acfff", light = "#17628e" }
+stroke = "none"
+fill_opacity = 0.77
+
+[icons.ai-devops]
+radius = 62
+accent = { dark = "#4de7c2", light = "#006c59" }
+
+[[icons.ai-devops.layers]]
+
+[[icons.ai-devops.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 61 }
+fill = { dark = "#0a1120", light = "#f7fbff" }
+stroke_width = 0.8
+line_cap = "butt"
+line_join = "miter"
+fill_opacity = 0.86
+stroke_opacity = 0.24
+
+[[icons.ai-devops.layers]]
+motion = { kind = "orbit", seconds = 54, reverse = false }
+
+[[icons.ai-devops.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 62 }
+stroke_width = 1.9
+line_cap = "butt"
+line_join = "miter"
+dash = [2.1, 8.152]
+stroke_opacity = 0.77
+
+[[icons.ai-devops.layers.elements]]
+geometry = { shape = "circle", center = [62, 0], radius = 3.8 }
+fill = "accent"
+stroke = "none"
+glow = true
+
+[[icons.ai-devops.layers]]
+motion = { kind = "orbit", seconds = 43, reverse = true }
+
+[[icons.ai-devops.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 52 }
+stroke_width = 2.1
+line_join = "miter"
+dash = [45, 118.36]
+stroke_opacity = 0.96
+
+[[icons.ai-devops.layers]]
+
+[[icons.ai-devops.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 43 }
+fill = { dark = "#0a1120", light = "#f7fbff" }
+stroke_width = 1.7
+line_cap = "butt"
+line_join = "miter"
+stroke_opacity = 0.58
+
+[[icons.ai-devops.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 42 }
+fill = "accent"
+stroke = "none"
+fill_opacity = 0.058
+
+[[icons.ai-devops.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [-17, -12] },
+  { command = "line", to = [-30, 0] },
+  { command = "line", to = [-17, 12] },
+  { command = "move", to = [17, -12] },
+  { command = "line", to = [30, 0] },
+  { command = "line", to = [17, 12] },
+]
+stroke_width = 3.6
+
+[[icons.ai-devops.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [6, -21] },
+  { command = "line", to = [-6, 21] },
+]
+stroke = { dark = "#7acfff", light = "#17628e" }
+stroke_width = 3.6
+
+[icons.sourcefield]
+radius = 62
+accent = { dark = "#7acfff", light = "#17628e" }
+
+[[icons.sourcefield.layers]]
+
+[[icons.sourcefield.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 61 }
+fill = { dark = "#0a1120", light = "#f7fbff" }
+stroke_width = 0.8
+line_cap = "butt"
+line_join = "miter"
+fill_opacity = 0.86
+stroke_opacity = 0.24
+
+[[icons.sourcefield.layers]]
+motion = { kind = "orbit", seconds = 62, reverse = false }
+
+[[icons.sourcefield.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 62 }
+stroke_width = 1.9
+line_cap = "butt"
+line_join = "miter"
+dash = [2.1, 8.152]
+stroke_opacity = 0.77
+
+[[icons.sourcefield.layers.elements]]
+geometry = { shape = "circle", center = [62, 0], radius = 3.8 }
+fill = "accent"
+stroke = "none"
+glow = true
+
+[[icons.sourcefield.layers]]
+motion = { kind = "orbit", seconds = 46, reverse = true }
+
+[[icons.sourcefield.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 52 }
+stroke_width = 2.1
+line_join = "miter"
+dash = [45, 118.36]
+stroke_opacity = 0.96
+
+[[icons.sourcefield.layers]]
+
+[[icons.sourcefield.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 43 }
+fill = { dark = "#0a1120", light = "#f7fbff" }
+stroke_width = 1.7
+line_cap = "butt"
+line_join = "miter"
+stroke_opacity = 0.58
+
+[[icons.sourcefield.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 42 }
+fill = "accent"
+stroke = "none"
+fill_opacity = 0.058
+
+[[icons.sourcefield.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [-7.1204, -0.98] },
+  { command = "line", to = [-22.0388, -14.0336] },
+]
+stroke_width = 2.45
+opacity = 0.9
+
+[[icons.sourcefield.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [0.644, -1.792] },
+  { command = "line", to = [15.512, -21.616] },
+]
+stroke_width = 2.45
+opacity = 0.9
+
+[[icons.sourcefield.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [2.7384, 4.3106] },
+  { command = "line", to = [23.9484, 10.0954] },
+]
+stroke_width = 2.45
+opacity = 0.9
+
+[[icons.sourcefield.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [-5.5874, 7.8176] },
+  { command = "line", to = [-14.896, 24.5728] },
+]
+stroke_width = 2.45
+opacity = 0.9
+
+[[icons.sourcefield.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [-21.077, -17.598] },
+  { command = "line", to = [13.8012, -24.3488] },
+]
+stroke_width = 2.45
+opacity = 0.9
+
+[[icons.sourcefield.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [19.3648, -20.874] },
+  { command = "line", to = [26.908, 7.1442] },
+]
+stroke_width = 2.45
+opacity = 0.9
+
+[[icons.sourcefield.layers.elements]]
+geometry = { shape = "circle", center = [-2.8, 2.8], radius = 5.74 }
+fill = { dark = "#4de7c2", light = "#006c59" }
+stroke_width = 2.45
+
+[[icons.sourcefield.layers.elements]]
+geometry = { shape = "circle", center = [-2.8, 2.8], radius = 2.5829999 }
+fill = { dark = "#4de7c2", light = "#006c59" }
+stroke_width = 2.45
+motion = { kind = "signal", phase = 0 }
+
+[[icons.sourcefield.layers.elements]]
+geometry = { shape = "circle", center = [-25.2, -16.8], radius = 4.2 }
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke_width = 2.45
+
+[[icons.sourcefield.layers.elements]]
+geometry = { shape = "circle", center = [18.2, -25.2], radius = 4.48 }
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke_width = 2.45
+
+[[icons.sourcefield.layers.elements]]
+geometry = { shape = "circle", center = [18.2, -25.2], radius = 2.0159999 }
+fill = { dark = "#a898ff", light = "#6243b5" }
+stroke_width = 2.45
+motion = { kind = "signal", phase = 1 }
+
+[[icons.sourcefield.layers.elements]]
+geometry = { shape = "circle", center = [28, 11.2], radius = 4.2 }
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke_width = 2.45
+
+[[icons.sourcefield.layers.elements]]
+geometry = { shape = "circle", center = [-16.8, 28], radius = 3.92 }
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke_width = 2.45
+
+[[icons.sourcefield.layers.elements]]
+geometry = { shape = "circle", center = [-16.8, 28], radius = 1.764 }
+fill = { dark = "#4de7c2", light = "#006c59" }
+stroke_width = 2.45
+motion = { kind = "signal", phase = 2 }
+
+[icons.vscode-theme]
+radius = 62
+accent = { dark = "#b09cff", light = "#6243b5" }
+
+[[icons.vscode-theme.layers]]
+
+[[icons.vscode-theme.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 61 }
+fill = { dark = "#0a1120", light = "#f7fbff" }
+stroke_width = 0.8
+line_cap = "butt"
+line_join = "miter"
+fill_opacity = 0.86
+stroke_opacity = 0.24
+
+[[icons.vscode-theme.layers]]
+motion = { kind = "orbit", seconds = 50, reverse = false }
+
+[[icons.vscode-theme.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 62 }
+stroke_width = 1.9
+line_cap = "butt"
+line_join = "miter"
+dash = [2.1, 8.152]
+stroke_opacity = 0.77
+
+[[icons.vscode-theme.layers.elements]]
+geometry = { shape = "circle", center = [62, 0], radius = 3.8 }
+fill = "accent"
+stroke = "none"
+glow = true
+
+[[icons.vscode-theme.layers]]
+motion = { kind = "orbit", seconds = 34, reverse = true }
+
+[[icons.vscode-theme.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 52 }
+stroke_width = 2.1
+line_join = "miter"
+dash = [45, 118.36]
+stroke_opacity = 0.96
+
+[[icons.vscode-theme.layers]]
+
+[[icons.vscode-theme.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 43 }
+fill = { dark = "#0a1120", light = "#f7fbff" }
+stroke_width = 1.7
+line_cap = "butt"
+line_join = "miter"
+stroke_opacity = 0.58
+
+[[icons.vscode-theme.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 42 }
+fill = "accent"
+stroke = "none"
+fill_opacity = 0.058
+
+[[icons.vscode-theme.layers.elements]]
+geometry = { shape = "rect", origin = [-28, -22], size = [56, 44], corner_radius = 5 }
+fill = { dark = "#0a1120", light = "#f7fbff" }
+stroke_width = 3
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.vscode-theme.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [-27, -10] },
+  { command = "horizontal", x = 27 },
+  { command = "move", to = [-13, -10] },
+  { command = "vertical", y = 21 },
+]
+stroke_width = 2.6
+line_join = "miter"
+stroke_opacity = 0.94
+
+[[icons.vscode-theme.layers.elements]]
+geometry = { shape = "circle", center = [-21, -16], radius = 1.6 }
+fill = { dark = "#4de7c2", light = "#006c59" }
+stroke = "none"
+
+[[icons.vscode-theme.layers.elements]]
+geometry = { shape = "circle", center = [-15, -16], radius = 1.6 }
+fill = { dark = "#7acfff", light = "#17628e" }
+stroke = "none"
+
+[[icons.vscode-theme.layers.elements]]
+geometry = { shape = "circle", center = [-9, -16], radius = 1.6 }
+fill = "accent"
+stroke = "none"
+
+[[icons.vscode-theme.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [-5, -2] },
+  { command = "horizontal", x = 14 },
+]
+stroke = { dark = "#7acfff", light = "#17628e" }
+stroke_width = 2.7
+line_join = "miter"
+
+[[icons.vscode-theme.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [-5, 6] },
+  { command = "horizontal", x = 8 },
+]
+stroke = { dark = "#4de7c2", light = "#006c59" }
+stroke_width = 2.7
+line_join = "miter"
+
+[[icons.vscode-theme.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [-5, 14] },
+  { command = "horizontal", x = 18 },
+]
+stroke_width = 2.7
+line_join = "miter"
+
+[icons.budgetboard]
+radius = 62
+accent = { dark = "#4de7c2", light = "#006c59" }
+
+[[icons.budgetboard.layers]]
+
+[[icons.budgetboard.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 61 }
+fill = { dark = "#0a1120", light = "#f7fbff" }
+stroke_width = 0.8
+line_cap = "butt"
+line_join = "miter"
+fill_opacity = 0.86
+stroke_opacity = 0.24
+
+[[icons.budgetboard.layers]]
+motion = { kind = "orbit", seconds = 58, reverse = false }
+
+[[icons.budgetboard.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 62 }
+stroke_width = 1.9
+line_cap = "butt"
+line_join = "miter"
+dash = [2.1, 8.152]
+stroke_opacity = 0.77
+
+[[icons.budgetboard.layers.elements]]
+geometry = { shape = "circle", center = [62, 0], radius = 3.8 }
+fill = "accent"
+stroke = "none"
+glow = true
+
+[[icons.budgetboard.layers]]
+motion = { kind = "orbit", seconds = 46, reverse = true }
+
+[[icons.budgetboard.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 52 }
+stroke_width = 2.1
+line_join = "miter"
+dash = [45, 118.36]
+stroke_opacity = 0.96
+
+[[icons.budgetboard.layers]]
+
+[[icons.budgetboard.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 43 }
+fill = { dark = "#0a1120", light = "#f7fbff" }
+stroke_width = 1.7
+line_cap = "butt"
+line_join = "miter"
+stroke_opacity = 0.58
+
+[[icons.budgetboard.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 42 }
+fill = "accent"
+stroke = "none"
+fill_opacity = 0.058
+
+[[icons.budgetboard.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [0, -35] },
+  { command = "line", to = [31, -17] },
+  { command = "line", to = [31, 18] },
+  { command = "line", to = [0, 36] },
+  { command = "line", to = [-31, 18] },
+  { command = "line", to = [-31, -17] },
+  { command = "close" },
+]
+fill = { dark = "#0d1425", light = "#ffffff" }
+stroke_width = 3.1
+line_cap = "butt"
+line_join = "miter"
+fill_opacity = 0.92
+
+[[icons.budgetboard.layers.elements]]
+geometry = { shape = "rect", origin = [-13, -2], size = [26, 19], corner_radius = 5 }
+stroke_width = 3.2
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.budgetboard.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [-8, -2] },
+  { command = "vertical", y = -8 },
+  { command = "arc", radii = [8, 8], rotation = 0, large_arc = false, sweep = true, to = [8, -8] },
+  { command = "vertical", y = -2 },
+]
+stroke_width = 3.1
+line_cap = "butt"
+line_join = "miter"
+
+[[icons.budgetboard.layers.elements]]
+geometry = { shape = "circle", center = [0, 7], radius = 2.3 }
+fill = "accent"
+stroke = "none"
+
+[icons.dotconfig]
+radius = 62
+accent = { dark = "#7acfff", light = "#17628e" }
+
+[[icons.dotconfig.layers]]
+
+[[icons.dotconfig.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 61 }
+fill = { dark = "#0a1120", light = "#f7fbff" }
+stroke_width = 0.8
+line_cap = "butt"
+line_join = "miter"
+fill_opacity = 0.86
+stroke_opacity = 0.24
+
+[[icons.dotconfig.layers]]
+motion = { kind = "orbit", seconds = 58, reverse = false }
+
+[[icons.dotconfig.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 62 }
+stroke_width = 1.9
+line_cap = "butt"
+line_join = "miter"
+dash = [2.1, 8.152]
+stroke_opacity = 0.77
+
+[[icons.dotconfig.layers.elements]]
+geometry = { shape = "circle", center = [62, 0], radius = 3.8 }
+fill = "accent"
+stroke = "none"
+glow = true
+
+[[icons.dotconfig.layers]]
+motion = { kind = "orbit", seconds = 43, reverse = true }
+
+[[icons.dotconfig.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 52 }
+stroke_width = 2.1
+line_join = "miter"
+dash = [45, 118.36]
+stroke_opacity = 0.96
+
+[[icons.dotconfig.layers]]
+
+[[icons.dotconfig.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 43 }
+fill = { dark = "#0a1120", light = "#f7fbff" }
+stroke_width = 1.7
+line_cap = "butt"
+line_join = "miter"
+stroke_opacity = 0.58
+
+[[icons.dotconfig.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 42 }
+fill = "accent"
+stroke = "none"
+fill_opacity = 0.058
+
+[[icons.dotconfig.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [-24, -14] },
+  { command = "line", to = [-9, 0] },
+  { command = "line", to = [-24, 14] },
+  { command = "move", to = [1, 15] },
+  { command = "horizontal", x = 22 },
+]
+stroke_width = 4
+
+[[icons.dotconfig.layers]]
+motion = { kind = "spark", seconds = 6, delay = 0 }
+
+[[icons.dotconfig.layers.elements]]
+geometry = { shape = "rect", origin = [4, -11], size = [15, 19], corner_radius = 1 }
+fill = { dark = "#4de7c2", light = "#006c59" }
+stroke = "none"
+
+[icons.statetrace]
+radius = 62
+accent = { dark = "#b09cff", light = "#6243b5" }
+
+[[icons.statetrace.layers]]
+
+[[icons.statetrace.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 61 }
+fill = { dark = "#0a1120", light = "#f7fbff" }
+stroke_width = 0.8
+line_cap = "butt"
+line_join = "miter"
+fill_opacity = 0.86
+stroke_opacity = 0.24
+
+[[icons.statetrace.layers]]
+motion = { kind = "orbit", seconds = 46, reverse = false }
+
+[[icons.statetrace.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 62 }
+stroke_width = 1.9
+line_cap = "butt"
+line_join = "miter"
+dash = [2.1, 8.152]
+stroke_opacity = 0.77
+
+[[icons.statetrace.layers.elements]]
+geometry = { shape = "circle", center = [62, 0], radius = 3.8 }
+fill = "accent"
+stroke = "none"
+glow = true
+
+[[icons.statetrace.layers]]
+motion = { kind = "orbit", seconds = 31, reverse = true }
+
+[[icons.statetrace.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 52 }
+stroke_width = 2.1
+line_join = "miter"
+dash = [45, 118.36]
+stroke_opacity = 0.96
+
+[[icons.statetrace.layers]]
+
+[[icons.statetrace.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 43 }
+fill = { dark = "#0a1120", light = "#f7fbff" }
+stroke_width = 1.7
+line_cap = "butt"
+line_join = "miter"
+stroke_opacity = 0.58
+
+[[icons.statetrace.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 42 }
+fill = "accent"
+stroke = "none"
+fill_opacity = 0.058
+
+[[icons.statetrace.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 14 }
+stroke_width = 1.6
+line_cap = "butt"
+line_join = "miter"
+stroke_opacity = 0.6
+
+[[icons.statetrace.layers.elements]]
+geometry = { shape = "circle", center = [0, 0], radius = 28 }
+stroke_width = 1.6
+line_cap = "butt"
+line_join = "miter"
+stroke_opacity = 0.6
+
+[[icons.statetrace.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [-32, 0] },
+  { command = "horizontal", x = 32 },
+  { command = "move", to = [0, -32] },
+  { command = "vertical", y = 32 },
+]
+stroke_width = 1.8
+line_join = "miter"
+stroke_opacity = 0.62
+
+[[icons.statetrace.layers]]
+motion = { kind = "orbit", seconds = 18, reverse = false }
+
+[[icons.statetrace.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [0, 0] },
+  { command = "line", to = [28, -16] },
+  { command = "arc", radii = [32.25, 32.25], rotation = 0, large_arc = false, sweep = false, to = [0, -32] },
+  { command = "close" },
+]
+fill = "accent"
+stroke = "none"
+fill_opacity = 0.28
+
+[[icons.statetrace.layers.elements]]
+geometry.shape = "path"
+geometry.commands = [
+  { command = "move", to = [0, 0] },
+  { command = "line", to = [28, -16] },
+]
+stroke_width = 2.45
+line_join = "miter"
+
+[[icons.statetrace.layers]]
+
+[[icons.statetrace.layers.elements]]
+geometry = { shape = "circle", center = [14, -14], radius = 3.6 }
+fill = { dark = "#4de7c2", light = "#006c59" }
+stroke = "none"
+
+[[icons.statetrace.layers.elements]]
+geometry = { shape = "circle", center = [-16, 10], radius = 3.6 }
+fill = "accent"
+stroke = "none"
+
+[[icons.statetrace.layers.elements]]
+geometry = { shape = "circle", center = [9, 20], radius = 3.6 }
+fill = "accent"
+stroke = "none"
