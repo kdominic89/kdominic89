@@ -73,15 +73,15 @@
 
 #### [Doka.Scim](https://github.com/doka-labs/Doka.Scim)
 
-- Doka.Scim (planned)
-- Doka.Scim.Protocol (planned)
-- Doka.AspNetCore.Scim (planned)
-- Doka.EntityFrameworkCore.Scim (planned)
-- Doka.EntityFrameworkCore.Scim.MySql (planned)
-- Doka.EntityFrameworkCore.Scim.PostgreSql (planned)
-- Doka.EntityFrameworkCore.Scim.Sqlite (planned)
-- Doka.EntityFrameworkCore.Scim.SqlServer (planned)
-- Doka.Scim.Testing (planned)
+- [Doka.Scim](https://www.nuget.org/packages/Doka.Scim/)
+- [Doka.Scim.Protocol](https://www.nuget.org/packages/Doka.Scim.Protocol/)
+- [Doka.AspNetCore.Scim](https://www.nuget.org/packages/Doka.AspNetCore.Scim/)
+- [Doka.EntityFrameworkCore.Scim](https://www.nuget.org/packages/Doka.EntityFrameworkCore.Scim/)
+- [Doka.EntityFrameworkCore.Scim.MySql](https://www.nuget.org/packages/Doka.EntityFrameworkCore.Scim.MySql/)
+- [Doka.EntityFrameworkCore.Scim.PostgreSql](https://www.nuget.org/packages/Doka.EntityFrameworkCore.Scim.PostgreSql/)
+- [Doka.EntityFrameworkCore.Scim.Sqlite](https://www.nuget.org/packages/Doka.EntityFrameworkCore.Scim.Sqlite/)
+- [Doka.EntityFrameworkCore.Scim.SqlServer](https://www.nuget.org/packages/Doka.EntityFrameworkCore.Scim.SqlServer/)
+- [Doka.Scim.Testing](https://www.nuget.org/packages/Doka.Scim.Testing/)
 <!-- sourcefield:packages:end -->
 
 </details>
