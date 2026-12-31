@@ -1,6 +1,7 @@
 # Generated browser runtime and local release/preview output.
 target/
 /dist/
+/docs/pkg/
 **/*.rs.bk
 *.dSYM/
 *.profraw
