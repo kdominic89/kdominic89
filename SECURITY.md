@@ -6,7 +6,7 @@ when that repository feature is available. Do not put credentials, private-proje
 or sensitive exploit payloads in public issues.
 
 For Sourcefield CLI, collection, imports, generation, installation, or browser-runtime defects,
-follow the upstream [security policy](https://github.com/kdominic89/sourcefield/blob/d37833bdb0d7b23127aed065c83fbe8e8c345ee5/SECURITY.md).
+follow the upstream [security policy](https://github.com/kdominic89/sourcefield/blob/c51beca58960549e3f05001dcc6afe998d1780bf/SECURITY.md).
 Include the exact release/source revision, minimal reproduction, input an attacker controls,
 prerequisites, and expected impact. Use synthetic inputs and redact sensitive captures. This
 consumer does not establish a separate response-time or support guarantee.

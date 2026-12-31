@@ -16,7 +16,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   generate:
-    uses: kdominic89/sourcefield/.github/workflows/generate.yml@d37833bdb0d7b23127aed065c83fbe8e8c345ee5
+    uses: kdominic89/sourcefield/.github/workflows/generate.yml@c51beca58960549e3f05001dcc6afe998d1780bf
     with:
       config: config/profile.toml
       readmes: '["README.md"]'

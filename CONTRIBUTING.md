@@ -28,7 +28,7 @@ Inspect SVGs, both managed sections of the root README, and actual browser curre
 mobile layout, keyboard/touch interaction, pause, and reduced motion when changing content or
 presentation. Offline consumer CI does not establish strict live collection or public deployment.
 
-Keep runtime installations, compiled WASM/glue, caches, screenshots, and distribution archives out
+Keep runtime installations, caches, screenshots, and distribution archives out
 of Git. Intentional public SVG/JSON, captured input records, and ownership/history data remain
 tracked. Do not repair generated output by hand or add a new dependency as incidental cleanup.
 Generator upgrades change the authenticated lock and all matching workflow references together

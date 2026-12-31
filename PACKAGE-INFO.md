@@ -34,7 +34,7 @@ Missing offline/replay captures are errors, without authoring-seed substitution.
 refresh can collect without a prior capture or seed; malformed captures and unsupported snapshot
 schemas remain fatal.
 
-The complete Pages artifact contains generated `docs/`, matching application/fallback/WASM resources,
+The complete Pages artifact contains generated `docs/`, matching application resources,
 profile-specific HTML metadata, favicon, webmanifest, and the deployed runtime manifest. The raw
 installation bundle is verified before those three profile projections. The deployed manifest keeps
 the original source revision/fingerprint and hashes the projected output bytes; its site is not a
@@ -51,11 +51,11 @@ generation records. The external verification candidate is not substituted for t
 
 ## Local and recovery material
 
-`docs/pkg/`, `docs/runtime-manifest.json`, native installations, caches, `dist/`, browser evidence,
+`docs/runtime-manifest.json`, native installations, caches, `dist/`, browser evidence,
 transaction journals, and staging directories stay ignored or outside this repository. Build
 outputs, debug symbols, distribution archives, credentials, and editor/OS metadata are not source.
 
 Migration recovery preserves the complete original working files, runtime, and captured published
 history outside the repository. Restore both snapshots and their matching generation record with
-the complete data/runtime set. Retained history has a rolling limit of 24; it is not an all-time
-archive. Temporary Actions artifacts do not replace deliberately retained recovery material.
+the complete data/runtime set. The daily record in
+`docs/history/timeline.json` is permanent, while older full snapshots become weekly. Temporary Actions artifacts do not replace deliberately retained recovery material.

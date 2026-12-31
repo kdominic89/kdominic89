@@ -1,7 +1,7 @@
 # GitHub Action pins
 
 The consumer uses the fixed references in the released Sourcefield
-[consumer template](https://github.com/kdominic89/sourcefield/blob/d37833bdb0d7b23127aed065c83fbe8e8c345ee5/docs/consumer-workflow.yml.template).
+[consumer template](https://github.com/kdominic89/sourcefield/blob/c51beca58960549e3f05001dcc6afe998d1780bf/docs/consumer-workflow.yml.template).
 On December 23, 2026 the personal profile adopted the template's Pages upload action at v5.0.1
 and the deployment check for a stale default branch. The personal caller retains the daily schedule,
 one README destination and the explicit opt-in for the private repository count.
@@ -15,8 +15,8 @@ Release labels describe the pinned commits.
 | actions/deploy-pages | v5.0.1 | [368f82528645a54fb793d4d04e342629a3f51346](https://github.com/actions/deploy-pages/commit/368f82528645a54fb793d4d04e342629a3f51346) |
 
 The update workflow pins
-`kdominic89/sourcefield/.github/workflows/generate.yml@d37833bdb0d7b23127aed065c83fbe8e8c345ee5`.
-That reference equals `sourcefield.lock.json` and selects the source of immutable `v0.2.0`.
+`kdominic89/sourcefield/.github/workflows/generate.yml@c51beca58960549e3f05001dcc6afe998d1780bf`.
+That reference equals `sourcefield.lock.json` and selects the source of immutable `v0.3.0`.
 Shared `scripts/check_pin.py` validates the lock/update-workflow agreement; the reusable workflow
 checks its own executing source identity as well. The validation workflow checks out shared tooling
 at that same SHA, verifies the lock/update-workflow agreement, and uses the released CLI/runtime pair

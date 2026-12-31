@@ -33,6 +33,7 @@ ref = "main"
 path = "config/organization.toml"
 
 [shared_technologies]
+"doka-labs/actions" = "actions"
 "doka-labs/csharp" = "csharp"
 "doka-labs/dotnet" = "dotnet"
 "doka-labs/javascript" = "javascript"
@@ -43,7 +44,8 @@ collect_private_repository_count = false
 discover_public_repositories = true
 github_organizations = ["doka-labs"]
 github_user = "kdominic89"
-history_limit = 24
+history_daily_days = 90
+history_limit = 1024
 include_archived = false
 include_forks = false
 nuget_owner = "doka-labs"
@@ -85,6 +87,7 @@ label = "Cybersec Academy"
 url = "https://cybersec-academy.de/"
 
 [presentation]
+featured = ["project:ai-devops", "project:doka-labs/mysql", "project:orthelia"]
 publication_layout = "compact"
 learning_note = """
 Member of both.
@@ -115,6 +118,7 @@ supporting_stack = [
 
 [[presentation.hardware]]
 detail = "M5 Pro / 64 GB"
+icon = "laptop"
 label = "MacBook Pro"
 
 [[presentation.hardware]]
@@ -123,6 +127,7 @@ label = "AMD Ryzen\u2122 AI Max+ 395"
 
 [[presentation.hardware]]
 detail = "For self-hosting."
+icon = "server"
 label = "Proxmox host"
 
 [presentation.curves]
@@ -132,6 +137,7 @@ label = "Proxmox host"
 "project:dotconfig" = [[312, 702], [338, 774]]
 "project:vscode-theme" = [[638, 511], [675, 413]]
 "project:sourcefield" = [[454, 392], [389, 265]]
+"project:orthelia" = [[322, 712], [328, 800]]
 "domain:doka-labs" = [[699, 692], [814, 541], [946, 520], [1160, 523]]
 "project:doka-labs/mysql" = [[1173, 484], [1144, 323]]
 "project:doka-labs/safe-migrations" = [[1196, 433], [1163, 300]]
@@ -216,6 +222,136 @@ label = "Telemetry"
 scope = "project"
 summary = "Development telemetry."
 
+[[projects.connections]]
+technology = "rust"
+role = "implemented-with"
+purpose = "Core and servers"
+
+[[projects.connections]]
+technology = "python"
+role = "implemented-with"
+purpose = "Command line and tests"
+
+[[projects.connections]]
+technology = "shell"
+role = "implemented-with"
+purpose = "Hooks and setup"
+
+[[projects.connections]]
+technology = "mcp"
+role = "integrates"
+purpose = "Six endpoints"
+
+[[projects.connections]]
+technology = "sqlite"
+role = "integrates"
+purpose = "Local storage"
+
+[[projects.connections]]
+technology = "rust-analyzer"
+role = "integrates"
+purpose = "Rust code analysis"
+
+[[projects.connections]]
+technology = "roslyn"
+role = "integrates"
+purpose = "C# code analysis"
+
+[[projects.connections]]
+technology = "tree-sitter"
+role = "integrates"
+purpose = "Code extraction"
+
+[[projects.connections]]
+technology = "ollama"
+role = "integrates"
+purpose = "Local models and embeddings"
+
+[[projects.connections]]
+technology = "actions"
+role = "integrates"
+purpose = "CI"
+
+[[projects.connections]]
+technology = "linux"
+role = "targets"
+purpose = "Supported platform"
+
+[[projects.connections]]
+technology = "macos"
+role = "targets"
+purpose = "Supported platform"
+
+[[projects.connections]]
+technology = "angular"
+role = "targets"
+purpose = "Code analysis"
+
+[[projects.connections]]
+technology = "csharp"
+role = "targets"
+purpose = "Code analysis"
+
+[[projects.connections]]
+technology = "javascript"
+role = "targets"
+purpose = "Code analysis"
+
+[[projects.connections]]
+technology = "typescript"
+role = "targets"
+purpose = "Code analysis"
+
+[[projects.connections]]
+technology = "rust"
+role = "targets"
+purpose = "Code analysis"
+
+[[projects.connections]]
+technology = "go"
+role = "targets"
+purpose = "Code analysis"
+
+[[projects.connections]]
+technology = "php"
+role = "targets"
+purpose = "Code analysis"
+
+[[projects.connections]]
+technology = "python"
+role = "targets"
+purpose = "Code analysis"
+
+[[projects.connections]]
+technology = "lua"
+role = "targets"
+purpose = "Code analysis"
+
+[[projects.connections]]
+technology = "shell"
+role = "targets"
+purpose = "Code analysis"
+
+[[projects.connections]]
+technology = "html"
+role = "targets"
+purpose = "Code analysis"
+
+[[projects.connections]]
+technology = "css"
+role = "targets"
+purpose = "Code analysis"
+
+[[projects.connections]]
+technology = "sql-dialects"
+role = "targets"
+purpose = "Code analysis"
+
+[[projects.connections]]
+technology = "docker"
+role = "targets"
+purpose = "Dockerfile analysis"
+
 [[projects]]
 anchor = [145, 602]
 display_stack = [
@@ -238,6 +374,66 @@ surface_label = "BudgetBoard"
 visibility = "private-abstract"
 visual = "finance"
 weight = 0.8
+
+[[projects.connections]]
+technology = "go"
+role = "implemented-with"
+purpose = "Application"
+
+[[projects.connections]]
+technology = "html"
+role = "implemented-with"
+purpose = "Web interface"
+
+[[projects.connections]]
+technology = "css"
+role = "implemented-with"
+purpose = "Web interface"
+
+[[projects.connections]]
+technology = "javascript"
+role = "implemented-with"
+purpose = "Web interface and browser tests"
+
+[[projects.connections]]
+technology = "shell"
+role = "implemented-with"
+purpose = "System tests"
+
+[[projects.connections]]
+technology = "sqlcipher"
+role = "integrates"
+purpose = "Encrypted database"
+
+[[projects.connections]]
+technology = "sqlite"
+role = "integrates"
+purpose = "Storage"
+
+[[projects.connections]]
+technology = "age"
+role = "integrates"
+purpose = "Encrypted backups"
+
+[[projects.connections]]
+technology = "google-drive"
+role = "integrates"
+purpose = "Backup destination"
+
+[[projects.connections]]
+technology = "actions"
+role = "integrates"
+purpose = "CI"
+
+[[projects.connections]]
+technology = "linux"
+role = "targets"
+purpose = "Supported platform"
+
+[[projects.connections]]
+technology = "macos"
+role = "targets"
+purpose = "Supported platform"
 
 [[projects]]
 anchor = [650, 807]
@@ -262,6 +458,41 @@ surface_label = "StateTrace"
 visibility = "private-abstract"
 visual = "trace"
 weight = 0.8
+
+[[projects.connections]]
+technology = "rust"
+role = "implemented-with"
+purpose = "Collectors and command line"
+
+[[projects.connections]]
+technology = "swift"
+role = "implemented-with"
+purpose = "macOS app"
+
+[[projects.connections]]
+technology = "shell"
+role = "implemented-with"
+purpose = "Build scripts"
+
+[[projects.connections]]
+technology = "sqlite"
+role = "integrates"
+purpose = "Storage"
+
+[[projects.connections]]
+technology = "docker"
+role = "integrates"
+purpose = "Lint environment"
+
+[[projects.connections]]
+technology = "linux"
+role = "targets"
+purpose = "Linux collector"
+
+[[projects.connections]]
+technology = "macos"
+role = "targets"
+purpose = "macOS app and collector"
 
 [[projects]]
 anchor = [239, 833]
@@ -288,6 +519,71 @@ visibility = "private-abstract"
 visual = "dotfiles"
 weight = 0.8
 
+[[projects.connections]]
+technology = "shell"
+role = "implemented-with"
+purpose = "Shell configuration"
+
+[[projects.connections]]
+technology = "lua"
+role = "implemented-with"
+purpose = "Editor configuration"
+
+[[projects.connections]]
+technology = "rust"
+role = "implemented-with"
+purpose = "Parser tool"
+
+[[projects.connections]]
+technology = "neovim"
+role = "integrates"
+purpose = "Editor"
+
+[[projects.connections]]
+technology = "git"
+role = "integrates"
+purpose = "Configuration"
+
+[[projects.connections]]
+technology = "starship"
+role = "integrates"
+purpose = "Prompt"
+
+[[projects.connections]]
+technology = "tree-sitter"
+role = "integrates"
+purpose = "Editor syntax"
+
+[[projects.connections]]
+technology = "roslyn"
+role = "integrates"
+purpose = "C# editor support"
+
+[[projects.connections]]
+technology = "rust-analyzer"
+role = "integrates"
+purpose = "Rust editor support"
+
+[[projects.connections]]
+technology = "ollama"
+role = "integrates"
+purpose = "Managed tool"
+
+[[projects.connections]]
+technology = "actions"
+role = "integrates"
+purpose = "CI"
+
+[[projects.connections]]
+technology = "linux"
+role = "targets"
+purpose = "Supported platform"
+
+[[projects.connections]]
+technology = "macos"
+role = "targets"
+purpose = "Supported platform"
+
 [[projects]]
 anchor = [752, 393]
 display_stack = [
@@ -309,6 +605,113 @@ surface_label = "vscode-theme"
 visibility = "private-abstract"
 visual = "theme"
 weight = 0.8
+
+[[projects.connections]]
+technology = "typescript"
+role = "implemented-with"
+purpose = "Theme generator"
+
+[[projects.connections]]
+technology = "javascript"
+role = "implemented-with"
+purpose = "Build scripts"
+
+[[projects.connections]]
+technology = "json"
+role = "implemented-with"
+purpose = "Theme files"
+
+[[projects.connections]]
+technology = "vs-code"
+role = "targets"
+purpose = "Editor theme"
+
+[[projects]]
+anchor = [445, 868]
+display_stack = [
+    "TypeScript",
+    "CSS",
+    "Web Components",
+]
+domain = "personal"
+id = "orthelia"
+icon = "orthelia"
+implemented_with = [
+    "typescript",
+    "css",
+    "html",
+]
+label = "Orthelia"
+radius = 57
+show_in_readme = true
+status = "active"
+summary = """
+Design and
+component system"""
+surface_label = "Orthelia"
+visibility = "private-abstract"
+visual = "theme"
+weight = 0.8
+
+[[projects.connections]]
+technology = "typescript"
+role = "implemented-with"
+purpose = "Components and tools"
+
+[[projects.connections]]
+technology = "web-components"
+role = "implemented-with"
+purpose = "Interactive controls"
+
+[[projects.connections]]
+technology = "css"
+role = "implemented-with"
+purpose = "Native styling"
+
+[[projects.connections]]
+technology = "html"
+role = "implemented-with"
+purpose = "Native controls"
+
+[[projects.connections]]
+technology = "javascript"
+role = "implemented-with"
+purpose = "Examples and checks"
+
+[[projects.connections]]
+technology = "mcp"
+role = "integrates"
+purpose = "Offline product knowledge"
+
+[[projects.connections]]
+technology = "npm"
+role = "integrates"
+purpose = "Package publishing"
+
+[[projects.connections]]
+technology = "actions"
+role = "integrates"
+purpose = "CI"
+
+[[projects.connections]]
+technology = "angular"
+role = "targets"
+purpose = "Tested consumer"
+
+[[projects.connections]]
+technology = "react"
+role = "targets"
+purpose = "Tested consumer"
+
+[[projects.connections]]
+technology = "vue"
+role = "targets"
+purpose = "Tested consumer"
+
+[[projects.connections]]
+technology = "svg"
+role = "targets"
+purpose = "Icon assets"
 
 [render]
 detail_level = "abstract"
@@ -369,13 +772,6 @@ cross_domain = true
 id = "typescript"
 label = "TypeScript"
 show_in_readme = false
-
-[[technologies]]
-affinities = ["personal"]
-category = "runtime"
-id = "wasm"
-label = "WebAssembly"
-show_in_readme = true
 
 [[technologies]]
 affinities = ["personal"]
@@ -565,6 +961,112 @@ affinities = [
 category = "language"
 id = "javascript"
 label = "JavaScript"
+
+[[technologies]]
+affinities = ["personal"]
+category = "tool"
+id = "tree-sitter"
+label = "Tree-sitter"
+show_in_readme = false
+
+[[technologies]]
+affinities = ["personal"]
+category = "platform"
+id = "actions"
+label = "GitHub Actions"
+show_in_readme = false
+
+[[technologies]]
+affinities = ["personal"]
+category = "tool"
+id = "neovim"
+label = "Neovim"
+show_in_readme = false
+
+[[technologies]]
+affinities = ["personal"]
+category = "tool"
+id = "git"
+label = "Git"
+show_in_readme = false
+
+[[technologies]]
+affinities = ["personal"]
+category = "tool"
+id = "starship"
+label = "Starship"
+show_in_readme = false
+
+[[technologies]]
+affinities = ["personal"]
+category = "format"
+id = "json"
+label = "JSON"
+show_in_readme = false
+
+[[technologies]]
+affinities = ["personal"]
+category = "platform"
+id = "vs-code"
+label = "VS Code"
+show_in_readme = false
+
+[[technologies]]
+affinities = ["personal"]
+category = "frontend"
+id = "web-components"
+label = "Web Components"
+show_in_readme = false
+
+[[technologies]]
+affinities = ["personal"]
+category = "platform"
+id = "npm"
+label = "npm"
+show_in_readme = false
+
+[[technologies]]
+affinities = ["personal"]
+category = "frontend"
+id = "react"
+label = "React"
+show_in_readme = false
+
+[[technologies]]
+affinities = ["personal"]
+category = "frontend"
+id = "vue"
+label = "Vue"
+show_in_readme = false
+
+[[technologies]]
+affinities = ["personal"]
+category = "format"
+id = "svg"
+label = "SVG"
+show_in_readme = false
+
+[[technologies]]
+affinities = ["personal"]
+category = "platform"
+id = "github"
+label = "GitHub"
+show_in_readme = false
+
+[[technologies]]
+affinities = ["personal"]
+category = "platform"
+id = "nuget"
+label = "NuGet"
+show_in_readme = false
+
+[[technologies]]
+affinities = ["personal"]
+category = "platform"
+id = "windows"
+label = "Windows"
+show_in_readme = false
+
 [[projects]]
 id = "sourcefield"
 icon = "sourcefield"
@@ -579,9 +1081,74 @@ radius = 63
 weight = 0.8
 summary = "GitHub profile diagrams"
 repository = "kdominic89/sourcefield"
-display_stack = ["Rust", "WebAssembly"]
+display_stack = ["Rust", "JavaScript"]
 implemented_with = ["rust"]
 show_in_readme = true
+
+[[projects.connections]]
+technology = "rust"
+role = "implemented-with"
+purpose = "Generator"
+
+[[projects.connections]]
+technology = "html"
+role = "implemented-with"
+purpose = "Profile page"
+
+[[projects.connections]]
+technology = "css"
+role = "implemented-with"
+purpose = "Profile page"
+
+[[projects.connections]]
+technology = "javascript"
+role = "implemented-with"
+purpose = "Profile page"
+
+[[projects.connections]]
+technology = "python"
+role = "implemented-with"
+purpose = "Release scripts and tests"
+
+[[projects.connections]]
+technology = "shell"
+role = "implemented-with"
+purpose = "Tooling"
+
+[[projects.connections]]
+technology = "github"
+role = "integrates"
+purpose = "Profile data"
+
+[[projects.connections]]
+technology = "actions"
+role = "integrates"
+purpose = "CI and releases"
+
+[[projects.connections]]
+technology = "nuget"
+role = "integrates"
+purpose = "Package data"
+
+[[projects.connections]]
+technology = "linux"
+role = "targets"
+purpose = "Released binary"
+
+[[projects.connections]]
+technology = "macos"
+role = "targets"
+purpose = "Released binary"
+
+[[projects.connections]]
+technology = "windows"
+role = "targets"
+purpose = "Released binary"
+
+[[projects.connections]]
+technology = "svg"
+role = "targets"
+purpose = "README artwork"
 
 # Opposite hexagons share an axis. Keep the outer markers fixed while the inner rings turn.
 # Organization artwork comes from the remote manifest and stays out of this catalog.
@@ -1972,3 +2539,250 @@ stroke = "none"
 geometry = { shape = "circle", center = [9, 20], radius = 3.6 }
 fill = "accent"
 stroke = "none"
+
+[icons.orthelia]
+radius = 62
+accent = { dark = "#e39bff", light = "#8f2fb0" }
+
+[[icons.orthelia.gradients]]
+kind = "linear"
+start = [0, 0]
+end = [0, 1]
+stops = [{ offset = 0, color = { dark = "#ff8fce", light = "#c0287f" } }, { offset = 1, color = { dark = "#b79cff", light = "#6a3fc0" } }]
+
+[[icons.orthelia.gradients]]
+kind = "linear"
+start = [0, 0]
+end = [0, 1]
+stops = [{ offset = 0, color = { dark = "#ff8fce", light = "#c0287f" } }, { offset = 1, color = { dark = "#e39bff", light = "#8f2fb0" } }]
+
+[[icons.orthelia.layers]]
+
+[[icons.orthelia.layers.elements]]
+fill = { dark = "#0a1120", light = "#f7fbff" }
+stroke = "accent"
+stroke_width = 0.8
+opacity = 1
+line_cap = "round"
+line_join = "round"
+fill_opacity = 0.86
+stroke_opacity = 0.24
+geometry = { shape = "circle", center = [0, 0], radius = 61 }
+
+[[icons.orthelia.layers]]
+motion = { kind = "orbit", seconds = 48, delay = 0, reverse = false }
+
+[[icons.orthelia.layers.elements]]
+fill = "none"
+stroke = "accent"
+stroke_width = 1.9
+opacity = 1
+line_cap = "butt"
+line_join = "round"
+dash = [2.1, 8.152]
+stroke_opacity = 0.77
+geometry = { shape = "circle", center = [0, 0], radius = 62 }
+
+[[icons.orthelia.layers.elements]]
+fill = { dark = "#ff8fce", light = "#c0287f" }
+stroke = "none"
+stroke_width = 1.8
+opacity = 1
+line_cap = "round"
+line_join = "round"
+geometry = { shape = "circle", center = [62, 0], radius = 3.8 }
+
+[[icons.orthelia.layers]]
+motion = { kind = "orbit", seconds = 33.6, delay = 0, reverse = true }
+
+[[icons.orthelia.layers.elements]]
+fill = "none"
+stroke = "accent"
+stroke_width = 2.1
+opacity = 1
+line_cap = "round"
+line_join = "round"
+dash = [45, 118.36]
+stroke_opacity = 0.96
+geometry = { shape = "circle", center = [0, 0], radius = 52 }
+
+[[icons.orthelia.layers]]
+
+[[icons.orthelia.layers.elements]]
+fill = { dark = "#0a1120", light = "#f7fbff" }
+stroke = "accent"
+stroke_width = 1.7
+opacity = 1
+line_cap = "round"
+line_join = "round"
+stroke_opacity = 0.58
+geometry = { shape = "circle", center = [0, 0], radius = 43 }
+
+[[icons.orthelia.layers.elements]]
+fill = { gradient = 0 }
+stroke = "none"
+stroke_width = 1.8
+opacity = 1
+line_cap = "round"
+line_join = "round"
+fill_opacity = 0.1
+geometry = { shape = "circle", center = [0, 0], radius = 42 }
+
+[[icons.orthelia.layers]]
+
+[[icons.orthelia.layers.elements]]
+fill = { dark = "#0a1120", light = "#f7fbff" }
+stroke = "none"
+stroke_width = 1.8
+opacity = 1
+line_cap = "round"
+line_join = "round"
+geometry = { shape = "path", commands = [{ command = "move", to = [0, 15.5] }, { command = "cubic", control1 = [-9.164, 24.394], control2 = [-24.923, 19.787], to = [-33.483, 9.596] }, { command = "cubic", control1 = [-21.954, 2.947], control2 = [-5.569, 4.008], to = [0, 15.5] }, { command = "close" }] }
+
+[[icons.orthelia.layers.elements]]
+fill = { gradient = 0 }
+stroke = { gradient = 1 }
+stroke_width = 2.2
+opacity = 1
+line_cap = "round"
+line_join = "round"
+fill_opacity = 0.34
+geometry = { shape = "path", commands = [{ command = "move", to = [0, 15.5] }, { command = "cubic", control1 = [-9.164, 24.394], control2 = [-24.923, 19.787], to = [-33.483, 9.596] }, { command = "cubic", control1 = [-21.954, 2.947], control2 = [-5.569, 4.008], to = [0, 15.5] }, { command = "close" }] }
+
+[[icons.orthelia.layers.elements]]
+fill = { dark = "#0a1120", light = "#f7fbff" }
+stroke = "none"
+stroke_width = 1.8
+opacity = 1
+line_cap = "round"
+line_join = "round"
+geometry = { shape = "path", commands = [{ command = "move", to = [0, 15.5] }, { command = "cubic", control1 = [5.569, 4.008], control2 = [21.954, 2.947], to = [33.483, 9.596] }, { command = "cubic", control1 = [24.923, 19.787], control2 = [9.164, 24.394], to = [0, 15.5] }, { command = "close" }] }
+
+[[icons.orthelia.layers.elements]]
+fill = { gradient = 0 }
+stroke = { gradient = 1 }
+stroke_width = 2.2
+opacity = 1
+line_cap = "round"
+line_join = "round"
+fill_opacity = 0.34
+geometry = { shape = "path", commands = [{ command = "move", to = [0, 15.5] }, { command = "cubic", control1 = [5.569, 4.008], control2 = [21.954, 2.947], to = [33.483, 9.596] }, { command = "cubic", control1 = [24.923, 19.787], control2 = [9.164, 24.394], to = [0, 15.5] }, { command = "close" }] }
+
+[[icons.orthelia.layers.elements]]
+fill = { dark = "#0a1120", light = "#f7fbff" }
+stroke = "none"
+stroke_width = 1.8
+opacity = 1
+line_cap = "round"
+line_join = "round"
+geometry = { shape = "path", commands = [{ command = "move", to = [0, 15.5] }, { command = "cubic", control1 = [-14.242, 20.505], control2 = [-28.117, 7.754], to = [-31.552, -7.424] }, { command = "cubic", control1 = [-16.055, -8.847], control2 = [0.359, 0.409], to = [0, 15.5] }, { command = "close" }] }
+
+[[icons.orthelia.layers.elements]]
+fill = { gradient = 0 }
+stroke = { gradient = 1 }
+stroke_width = 2.2
+opacity = 1
+line_cap = "round"
+line_join = "round"
+fill_opacity = 0.34
+geometry = { shape = "path", commands = [{ command = "move", to = [0, 15.5] }, { command = "cubic", control1 = [-14.242, 20.505], control2 = [-28.117, 7.754], to = [-31.552, -7.424] }, { command = "cubic", control1 = [-16.055, -8.847], control2 = [0.359, 0.409], to = [0, 15.5] }, { command = "close" }] }
+
+[[icons.orthelia.layers.elements]]
+fill = { dark = "#0a1120", light = "#f7fbff" }
+stroke = "none"
+stroke_width = 1.8
+opacity = 1
+line_cap = "round"
+line_join = "round"
+geometry = { shape = "path", commands = [{ command = "move", to = [0, 15.5] }, { command = "cubic", control1 = [-0.359, 0.409], control2 = [16.055, -8.847], to = [31.552, -7.424] }, { command = "cubic", control1 = [28.117, 7.754], control2 = [14.242, 20.505], to = [0, 15.5] }, { command = "close" }] }
+
+[[icons.orthelia.layers.elements]]
+fill = { gradient = 0 }
+stroke = { gradient = 1 }
+stroke_width = 2.2
+opacity = 1
+line_cap = "round"
+line_join = "round"
+fill_opacity = 0.34
+geometry = { shape = "path", commands = [{ command = "move", to = [0, 15.5] }, { command = "cubic", control1 = [-0.359, 0.409], control2 = [16.055, -8.847], to = [31.552, -7.424] }, { command = "cubic", control1 = [28.117, 7.754], control2 = [14.242, 20.505], to = [0, 15.5] }, { command = "close" }] }
+
+[[icons.orthelia.layers.elements]]
+fill = { dark = "#0a1120", light = "#f7fbff" }
+stroke = "none"
+stroke_width = 1.8
+opacity = 1
+line_cap = "round"
+line_join = "round"
+geometry = { shape = "path", commands = [{ command = "move", to = [0, 15.5] }, { command = "cubic", control1 = [-16.336, 13.33], control2 = [-23.494, -5.918], to = [-19.295, -22.368] }, { command = "cubic", control1 = [-3.518, -16.097], control2 = [7.846, 1.008], to = [0, 15.5] }, { command = "close" }] }
+
+[[icons.orthelia.layers.elements]]
+fill = { gradient = 0 }
+stroke = { gradient = 1 }
+stroke_width = 2.2
+opacity = 1
+line_cap = "round"
+line_join = "round"
+fill_opacity = 0.34
+geometry = { shape = "path", commands = [{ command = "move", to = [0, 15.5] }, { command = "cubic", control1 = [-16.336, 13.33], control2 = [-23.494, -5.918], to = [-19.295, -22.368] }, { command = "cubic", control1 = [-3.518, -16.097], control2 = [7.846, 1.008], to = [0, 15.5] }, { command = "close" }] }
+
+[[icons.orthelia.layers.elements]]
+fill = { dark = "#0a1120", light = "#f7fbff" }
+stroke = "none"
+stroke_width = 1.8
+opacity = 1
+line_cap = "round"
+line_join = "round"
+geometry = { shape = "path", commands = [{ command = "move", to = [0, 15.5] }, { command = "cubic", control1 = [-7.846, 1.008], control2 = [3.518, -16.097], to = [19.295, -22.368] }, { command = "cubic", control1 = [23.494, -5.918], control2 = [16.336, 13.33], to = [0, 15.5] }, { command = "close" }] }
+
+[[icons.orthelia.layers.elements]]
+fill = { gradient = 0 }
+stroke = { gradient = 1 }
+stroke_width = 2.2
+opacity = 1
+line_cap = "round"
+line_join = "round"
+fill_opacity = 0.34
+geometry = { shape = "path", commands = [{ command = "move", to = [0, 15.5] }, { command = "cubic", control1 = [-7.846, 1.008], control2 = [3.518, -16.097], to = [19.295, -22.368] }, { command = "cubic", control1 = [23.494, -5.918], control2 = [16.336, 13.33], to = [0, 15.5] }, { command = "close" }] }
+
+[[icons.orthelia.layers.elements]]
+fill = { dark = "#0a1120", light = "#f7fbff" }
+stroke = "none"
+stroke_width = 1.8
+opacity = 1
+line_cap = "round"
+line_join = "round"
+geometry = { shape = "path", commands = [{ command = "move", to = [0, 15.5] }, { command = "cubic", control1 = [-14.26, 5.82], control2 = [-11.78, -15.3], to = [0, -28.5] }, { command = "cubic", control1 = [11.78, -15.3], control2 = [14.26, 5.82], to = [0, 15.5] }, { command = "close" }] }
+
+[[icons.orthelia.layers.elements]]
+fill = { gradient = 0 }
+stroke = { gradient = 1 }
+stroke_width = 2.2
+opacity = 1
+line_cap = "round"
+line_join = "round"
+fill_opacity = 0.34
+geometry = { shape = "path", commands = [{ command = "move", to = [0, 15.5] }, { command = "cubic", control1 = [-14.26, 5.82], control2 = [-11.78, -15.3], to = [0, -28.5] }, { command = "cubic", control1 = [11.78, -15.3], control2 = [14.26, 5.82], to = [0, 15.5] }, { command = "close" }] }
+
+[[icons.orthelia.layers]]
+motion = { kind = "pulse", seconds = 6, delay = 0, reverse = false }
+
+[[icons.orthelia.layers.elements]]
+fill = "none"
+stroke = { dark = "#b79cff", light = "#6a3fc0" }
+stroke_width = 1.8
+opacity = 1
+line_cap = "round"
+line_join = "round"
+geometry = { shape = "path", commands = [{ command = "move", to = [-26, 22] }, { command = "quadratic", control = [0, 29], to = [26, 22] }] }
+
+[[icons.orthelia.layers]]
+motion = { kind = "pulse", seconds = 6, delay = -1.2, reverse = false }
+
+[[icons.orthelia.layers.elements]]
+fill = "none"
+stroke = { dark = "#b79cff", light = "#6a3fc0" }
+stroke_width = 1.8
+opacity = 1
+line_cap = "round"
+line_join = "round"
+geometry = { shape = "path", commands = [{ command = "move", to = [-14, 29.5] }, { command = "quadratic", control = [0, 34.5], to = [14, 29.5] }] }

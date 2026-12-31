@@ -8,16 +8,16 @@ from its public canonical manifest.
 ## Repository automation
 
 Select **Settings > Pages > Build and deployment > GitHub Actions** and review the `github-pages`
-environment. The repository Actions policy was inspected on December 23, 2026 and permits all actions;
+environment. The repository Actions policy was inspected on December 31, 2026 and permits all actions;
 no new allowlist entry is required under that policy. If selected-actions policy is introduced later,
 allow the exact reusable workflow below together with the configured official Actions:
 
 ```text
-kdominic89/sourcefield/.github/workflows/generate.yml@d37833bdb0d7b23127aed065c83fbe8e8c345ee5
+kdominic89/sourcefield/.github/workflows/generate.yml@c51beca58960549e3f05001dcc6afe998d1780bf
 ```
 
 `Update SOURCEFIELD` retains the 03:17 UTC daily schedule and manual dispatch. Its full source SHA
-matches `sourcefield.lock.json`, selecting immutable `v0.2.0`. The generator produces a candidate
+matches `sourcefield.lock.json`, selecting immutable `v0.3.0`. The generator produces a candidate
 under read-only permissions. Strict live collection and required remote imports must succeed before
 publication. The caller uploads the complete Pages artifact before applying owned output against
 the expected repository HEAD. Pages deploys that same artifact only while the published commit
@@ -44,14 +44,14 @@ project circles automatically. Caption wording belongs in configuration, not gen
 
 ## Optional local preview
 
-Use Python 3.11+ and shared tooling checked out at exactly `d37833bdb0d7b23127aed065c83fbe8e8c345ee5`.
+Use Python 3.11+ and shared tooling checked out at exactly `c51beca58960549e3f05001dcc6afe998d1780bf`.
 Reuse one matching verified Sourcefield installation across profile repositories. No per-repository
 manual installation or Rust build is required. If this machine has no matching installation, bootstrap
 once into a new directory with GitHub CLI release/attestation verification support:
 
 ```sh
 SOURCEFIELD_SOURCE=/path/to/pinned/sourcefield
-export SOURCEFIELD_INSTALLATION=/path/to/shared/sourcefield-v0.2.0
+export SOURCEFIELD_INSTALLATION=/path/to/shared/sourcefield-v0.3.0
 CONSUMER_REPOSITORY=/path/to/kdominic89
 
 python3 -B "$SOURCEFIELD_SOURCE/scripts/bootstrap_release.py" \
@@ -75,7 +75,7 @@ python3 -B -m http.server 8000 --bind 127.0.0.1 \
   --directory /path/to/new-external-preview/docs
 ```
 
-Open `http://127.0.0.1:8000/` for module/WASM loading. The new candidate directory must not exist.
+Open `http://127.0.0.1:8000/` because browsers load modules only over HTTP. The new candidate directory must not exist.
 Use a reviewed committed input set for the wrapper. It begins from the selected HEAD checkout;
 staging deletions alone does not remove those HEAD files. Review structural pre-commit changes
 in an explicit external copy or complete local fixture before using this publication path.
@@ -98,7 +98,7 @@ uses the retained manifest and the line observations in the source snapshot.
 The first online collection may start without a prior capture or authoring seed. Malformed existing
 captures fail. An undated legacy capture or Preview seed cannot authorize fallback after failed
 collection. Offline/replay preserve all indexed history;
-allowed live updates apply rolling retention 24. See [Maintenance](MAINTAINING.md).
+allowed live updates keep daily and then weekly snapshots. See [Maintenance](MAINTAINING.md).
 
 ## Consumer checks
 
@@ -110,4 +110,4 @@ python3 -B -m unittest discover -s tests -p 'test_*.py'
 
 Integration tests require the complete matching installation; inspect the result for skipped tests.
 Review dark/light/static images at README and mobile widths, current and historical browser views,
-WASM/fallback, keyboard/touch, pause and reduced motion. Implementation tests belong upstream.
+WebGL and 2D canvas, keyboard/touch, pause and reduced motion. Implementation tests belong upstream.

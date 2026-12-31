@@ -5,7 +5,7 @@ import unittest
 
 from test_consumer_contract import ROOT, read_json
 
-SOURCEFIELD_COMMIT = "d37833bdb0d7b23127aed065c83fbe8e8c345ee5"
+SOURCEFIELD_COMMIT = "c51beca58960549e3f05001dcc6afe998d1780bf"
 
 
 def mapping_body(content, key, indent=0):
@@ -67,7 +67,7 @@ class PersonalWorkflowTests(unittest.TestCase):
         # Assert
         self.assertEqual(lock["schema_version"], 1)
         self.assertEqual(lock["repository"], "kdominic89/sourcefield")
-        self.assertEqual(lock["release"], "v0.2.0")
+        self.assertEqual(lock["release"], "v0.3.0")
         self.assertEqual(lock["source_commit"], SOURCEFIELD_COMMIT)
         self.assertIn(
             f"uses: kdominic89/sourcefield/.github/workflows/generate.yml@{SOURCEFIELD_COMMIT}", generate,

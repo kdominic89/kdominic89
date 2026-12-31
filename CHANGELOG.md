@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+- Adopt the verified Sourcefield v0.3.0 CLI and browser runtime. The page becomes an interactive
+  field with sections for projects, packages, activity and setup.
+- State for each personal project what it is built with, integrates and supports. Lead with
+  ai-devops, MySql and Orthelia.
+- Add Orthelia and show Sourcefield without its removed WebAssembly simulation.
+- Import the published history since September 5, 2026 and keep a daily record without a limit.
+
+## Sourcefield v0.2.0 adoption
+
 - Adopt the verified Sourcefield v0.2.0 CLI and browser runtime. Check the published commit
   before deploying Pages, including on retries.
 - Combine the symmetric personal hub and six project motifs with eight imported projects.

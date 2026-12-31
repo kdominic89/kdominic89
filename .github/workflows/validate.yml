@@ -18,7 +18,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: kdominic89/sourcefield
-          ref: d37833bdb0d7b23127aed065c83fbe8e8c345ee5
+          ref: c51beca58960549e3f05001dcc6afe998d1780bf
           path: .sourcefield-tools
           persist-credentials: false
       - name: Verify the consumer lock and workflow reference
@@ -26,7 +26,7 @@ jobs:
           python3 -B .sourcefield-tools/scripts/check_pin.py
           --lock sourcefield.lock.json
           --workflow .github/workflows/update-profile.yml
-          --own-commit d37833bdb0d7b23127aed065c83fbe8e8c345ee5
+          --own-commit c51beca58960549e3f05001dcc6afe998d1780bf
       - name: Verify the released CLI and matching browser runtime
         env:
           GH_TOKEN: ${{ github.token }}
@@ -44,4 +44,4 @@ jobs:
             --destination "$RUNNER_TEMP/sourcefield-preview" --installation "$RUNNER_TEMP/sourcefield-install" \
             --readmes '["README.md"]' --offline
           python3 -B .sourcefield-tools/scripts/validate_artifact.py --root "$RUNNER_TEMP/sourcefield-preview" \
-            --workflow-root "$GITHUB_WORKSPACE" --require-wasm
+            --workflow-root "$GITHUB_WORKSPACE" --require-runtime
