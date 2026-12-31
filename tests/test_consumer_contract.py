@@ -25,6 +25,14 @@ DOKA_AFFINITIES = {
     "angular", "csharp", "css", "docker", "dotnet", "html", "javascript", "linux", "mariadb", "mysql",
     "postgresql", "roslyn", "sql-dialects", "swift", "typescript",
 }
+SHARED_TECHNOLOGIES = {
+    "actions", "csharp", "css", "docker", "dotnet", "html", "javascript", "mariadb", "mysql", "nuget",
+    "postgresql", "python", "roslyn", "shell", "sqlite",
+}
+IMPORTED_TECHNOLOGIES = {f"doka-labs/{identifier}" for identifier in (
+    "aspnet-core", "csv", "doka-mysql", "ef-core", "excel", "mysqlconnector", "nettopologysuite", "scim",
+    "sql-server", "yaml",
+)}
 DOKA_SHARED_CAPABILITIES = {"angular", "css", "docker", "html", "linux", "roslyn", "sql-dialects", "typescript"}
 FAMILIES = ["mysql", "safe-migrations", "nested-set", "tabular", "graph", "scim"]
 APPROVED_PROJECT_LAYOUT = {
@@ -181,10 +189,8 @@ class AuthoredPersonalTests(unittest.TestCase):
         self.assertEqual(profile["profile"]["organization"], "doka-labs")
         self.assertEqual([domain["id"] for domain in profile["domains"]], ["personal"])
         self.assertEqual({project["domain"] for project in profile["projects"]}, {"personal"})
-        self.assertEqual(profile["shared_technologies"], {
-            "doka-labs/actions": "actions", "doka-labs/csharp": "csharp", "doka-labs/dotnet": "dotnet",
-            "doka-labs/javascript": "javascript",
-        })
+        self.assertEqual(profile["shared_technologies"],
+                         {f"doka-labs/{identifier}": identifier for identifier in SHARED_TECHNOLOGIES})
         self.assertFalse((ROOT / "config/organization.toml").exists())
         self.assertFalse({"publications", "maintainer"} & profile.keys())
         self.assertEqual(profile["collection"]["github_user"], "kdominic89")

@@ -35,8 +35,19 @@ path = "config/organization.toml"
 [shared_technologies]
 "doka-labs/actions" = "actions"
 "doka-labs/csharp" = "csharp"
+"doka-labs/css" = "css"
+"doka-labs/docker" = "docker"
 "doka-labs/dotnet" = "dotnet"
+"doka-labs/html" = "html"
 "doka-labs/javascript" = "javascript"
+"doka-labs/mariadb" = "mariadb"
+"doka-labs/mysql" = "mysql"
+"doka-labs/nuget" = "nuget"
+"doka-labs/postgresql" = "postgresql"
+"doka-labs/python" = "python"
+"doka-labs/roslyn" = "roslyn"
+"doka-labs/shell" = "shell"
+"doka-labs/sqlite" = "sqlite"
 
 [collection]
 collect_contributions = true

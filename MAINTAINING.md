@@ -9,8 +9,9 @@ content source.
 ## Content refresh
 
 Keep Dominic K.'s approved identity and personal voice, all 44 technology definitions, and their
-15 doka-labs affinities unless a deliberate content change is reviewed. The four canonical
-technology bindings must continue to match local labels/categories. Layout overrides use full
+15 doka-labs affinities unless a deliberate content change is reviewed. The 15 canonical
+technology bindings must continue to match local labels/categories. When doka-labs publishes a
+technology that this profile already defines, add its binding together with a new import capture. Layout overrides use full
 stable graph IDs; remove obsolete overrides when removing a project. A new project should not move
 existing authored anchors or silently replace approved copy. Update `presentation.curves` alongside
 the corresponding project IDs. Keep the 14 personal hub markers independent of repository counts.
