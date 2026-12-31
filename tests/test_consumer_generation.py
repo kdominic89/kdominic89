@@ -20,7 +20,9 @@ from test_consumer_contract import (
     DOKA_AFFINITIES,
     DOKA_SHARED_CAPABILITIES,
     FAMILIES,
+    IMPORTED_TECHNOLOGIES,
     ROOT,
+    SHARED_TECHNOLOGIES,
     SQL_SERVER_PACKAGE,
     TECHNOLOGY_IDS,
     captured_organization,
@@ -106,7 +108,8 @@ class InstalledGenerationTests(unittest.TestCase):
         self.addCleanup(temporary.cleanup)
         self.root = Path(temporary.name)
         for relative in ("config", "assets", "docs"):
-            shutil.copytree(ROOT / relative, self.root / relative)
+            ignore = shutil.ignore_patterns("pkg", "runtime-manifest.json") if relative == "docs" else None
+            shutil.copytree(ROOT / relative, self.root / relative, ignore=ignore)
 
         for relative in ("README.md", ".sourcefield-owned.json"):
             shutil.copy2(ROOT / relative, self.root / relative)
@@ -264,22 +267,24 @@ class InstalledGenerationTests(unittest.TestCase):
         self.assertEqual(self._owned_outputs(), outputs)
         self.assertEqual(self._history(), history)
 
-    def test_workflow_technologies_extend_the_personal_graph_without_duplicate_aliases(self):
+    def test_imported_technologies_extend_the_personal_graph_without_duplicates(self):
         """Resolved shared technology aliases preserve the consumer's complete graph relations."""
         # Arrange
-        affinities = DOKA_AFFINITIES | {"actions", "doka-labs/yaml"}
-        expected = {f"technology:{identifier}" for identifier in TECHNOLOGY_IDS | {"doka-labs/yaml"}}
+        affinities = DOKA_AFFINITIES | SHARED_TECHNOLOGIES | IMPORTED_TECHNOLOGIES
+        expected = {f"technology:{identifier}" for identifier in TECHNOLOGY_IDS | IMPORTED_TECHNOLOGIES}
 
         # Act
         state = self._generate()
 
         # Assert
         technologies = [node["id"] for node in state["nodes"] if node["kind"] == "technology"]
+        labels = [node["label"] for node in state["nodes"] if node["kind"] == "technology"]
         relations = [edge for edge in state["edges"]
                      if edge["kind"] in {"affinity", "shared-capability"} and edge["from"] == "domain:doka-labs"]
-        self.assertEqual(len(technologies), 45)
+        self.assertEqual(len(technologies), 54)
+        self.assertEqual(len(set(labels)), len(labels))
         self.assertEqual(set(technologies), expected)
-        self.assertEqual(len(relations), 17)
+        self.assertEqual(len(relations), 30)
         self.assertEqual({edge["to"] for edge in relations},
                          {f"technology:{identifier}" for identifier in affinities})
         self.assertEqual({edge["to"] for edge in relations if edge["kind"] == "shared-capability"},

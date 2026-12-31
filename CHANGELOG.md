@@ -7,6 +7,7 @@
 - State for each personal project what it is built with, integrates and supports. Lead with
   ai-devops, MySql and Orthelia.
 - Add Orthelia and show Sourcefield without its removed WebAssembly simulation.
+- Share fifteen technologies with doka-labs, so that no technology appears twice.
 - Import the published history since September 5, 2026 and keep a daily record without a limit.
 
 ## Sourcefield v0.2.0 adoption

@@ -29,10 +29,10 @@ repository, requested ref, path, commit, manifest bytes, and SHA-256 digest in
 Organization facts are maintained once in their owning repository. Personal project geometry and
 presentation remain consumer-owned.
 
-The personal technology inventory has 44 definitions and 15 doka-labs affinities. Four explicit
-bindings share canonical C#, .NET, JavaScript and GitHub Actions with the personal technology nodes.
-The import adds YAML for workflows, bringing the totals to 45 technologies and 17 organization
-affinities. Affinity describes association independently of implementation and target references.
+The personal technology inventory has 44 definitions and 15 doka-labs affinities. Fifteen explicit
+bindings share canonical doka-labs technologies with the personal technology nodes, so none appears
+twice. The import adds ten technologies that only doka-labs uses, bringing the totals to 54
+technologies and 30 organization affinities. Affinity describes association independently of implementation and target references.
 
 Each personal project states what it is built with, what it integrates and what it supports, with a
 short purpose for every technology. The page shows them in its Capabilities view and the details.
