@@ -143,7 +143,7 @@
     }
   ],
   "mode": "live",
-  "fetched_at": "2026-12-31T10:50:37.059898401Z",
+  "fetched_at": "2026-12-31T20:52:31.673658784Z",
   "user": {
     "login": "kdominic89",
     "display_name": "Dominic",
@@ -173,7 +173,7 @@
       "forks": 0,
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-30T10:48:40Z"
+      "pushed_at": "2026-12-31T11:00:34Z"
     },
     {
       "owner": "doka-labs",
@@ -422,7 +422,7 @@
       "forks": 0,
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-30T10:42:47Z"
+      "pushed_at": "2026-12-31T20:51:50Z"
     },
     {
       "owner": "kdominic89",
@@ -509,10 +509,10 @@
     }
   ],
   "contributions": {
-    "total": 4775,
-    "commits": 778,
+    "total": 4779,
+    "commits": 780,
     "issues": 12,
-    "pull_requests": 273,
+    "pull_requests": 275,
     "reviews": 24,
     "restricted": 3684,
     "days": [
@@ -2338,7 +2338,7 @@
       },
       {
         "date": "2026-12-31",
-        "count": 9,
+        "count": 13,
         "level": 1
       }
     ]
@@ -2698,7 +2698,18 @@
         "major": 10,
         "frameworks": [
           10
-        ]
+        ],
+        "versions": {
+          "doka.aspnetcore.scim": "10.0.0-rc.2",
+          "doka.entityframeworkcore.scim": "10.0.0-rc.2",
+          "doka.entityframeworkcore.scim.mysql": "10.0.0-rc.2",
+          "doka.entityframeworkcore.scim.postgresql": "10.0.0-rc.2",
+          "doka.entityframeworkcore.scim.sqlite": "10.0.0-rc.2",
+          "doka.entityframeworkcore.scim.sqlserver": "10.0.0-rc.2",
+          "doka.scim": "10.0.0-rc.2",
+          "doka.scim.protocol": "10.0.0-rc.2",
+          "doka.scim.testing": "10.0.0-rc.2"
+        }
       }
     ],
     "doka-labs/Doka.Tabular": [

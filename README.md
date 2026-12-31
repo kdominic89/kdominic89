@@ -21,7 +21,8 @@
 | StateTrace | Filesystem monitoring | Rust / Swift / SQLite |
 | DotConfig | Shell, editor, and Git configuration | Zsh / Neovim / Git / Starship |
 | vscode-theme | DotConfig Mocha, based on Catppuccin | TypeScript / JSON |
-| [Sourcefield](https://github.com/kdominic89/sourcefield) | GitHub profile diagrams | Rust / WebAssembly |
+| Orthelia | Design and component system | TypeScript / CSS / Web Components |
+| [Sourcefield](https://github.com/kdominic89/sourcefield) | GitHub profile diagrams | Rust / JavaScript |
 | [Doka.EntityFrameworkCore.MySql](https://github.com/doka-labs/Doka.EntityFrameworkCore.MySql) | MySQL and MariaDB provider | C# / .NET / EF Core |
 | [Doka.EntityFrameworkCore.SafeMigrations](https://github.com/doka-labs/Doka.EntityFrameworkCore.SafeMigrations) | Migration safety checks | C# / .NET / EF Core |
 | [Doka.EntityFrameworkCore.NestedSet](https://github.com/doka-labs/Doka.EntityFrameworkCore.NestedSet) | Ordered hierarchies | C# / .NET / EF Core |
