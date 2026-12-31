@@ -16,9 +16,10 @@ REMOTE_SOURCE = {
     "path": "config/organization.toml",
 }
 TECHNOLOGY_IDS = {
-    "age", "angular", "csharp", "css", "docker", "dotnet", "go", "google-drive", "html", "javascript",
-    "linux", "lua", "macos", "mariadb", "mcp", "mysql", "ollama", "php", "postgresql", "python",
-    "roslyn", "rust", "rust-analyzer", "shell", "sql-dialects", "sqlcipher", "sqlite", "swift", "typescript", "wasm",
+    "actions", "age", "angular", "csharp", "css", "docker", "dotnet", "git", "github", "go", "google-drive", "html",
+    "javascript", "json", "linux", "lua", "macos", "mariadb", "mcp", "mysql", "neovim", "npm", "nuget", "ollama",
+    "php", "postgresql", "python", "react", "roslyn", "rust", "rust-analyzer", "shell", "sql-dialects", "sqlcipher",
+    "sqlite", "starship", "svg", "swift", "tree-sitter", "typescript", "vs-code", "vue", "web-components", "windows",
 }
 DOKA_AFFINITIES = {
     "angular", "csharp", "css", "docker", "dotnet", "html", "javascript", "linux", "mariadb", "mysql",
@@ -33,6 +34,7 @@ APPROVED_PROJECT_LAYOUT = {
     "project:dotconfig": ([239, 833], 57, 0.8),
     "project:vscode-theme": ([752, 393], 57, 0.8),
     "project:sourcefield": ([565, 307], 63, 0.8),
+    "project:orthelia": ([445, 868], 57, 0.8),
     "project:doka-labs/mysql": ([1032, 353], 55, 0.5),
     "project:doka-labs/safe-migrations": ([1322, 302], 55, 0.5),
     "project:doka-labs/nested-set": ([1612, 353], 55, 0.5),
@@ -48,6 +50,7 @@ PRIVATE_PROJECT_STACKS = {
     "state-trace": ["Rust", "Swift", "SQLite"],
     "dotconfig": ["Zsh", "Neovim", "Git", "Starship"],
     "vscode-theme": ["TypeScript", "JSON"],
+    "orthelia": ["TypeScript", "CSS", "Web Components"],
 }
 
 
@@ -99,9 +102,9 @@ class AuthoredPersonalTests(unittest.TestCase):
 
         # Assert
         self.assertEqual(hardware, [
-            {"label": "MacBook Pro", "detail": "M5 Pro / 64 GB"},
+            {"label": "MacBook Pro", "detail": "M5 Pro / 64 GB", "icon": "laptop"},
             {"label": "AMD Ryzen\u2122 AI Max+ 395", "detail": "128 GB unified memory"},
-            {"label": "Proxmox host", "detail": "For self-hosting."},
+            {"label": "Proxmox host", "detail": "For self-hosting.", "icon": "server"},
         ])
 
     def test_approved_interests_retain_their_public_labels_and_order(self):
@@ -179,7 +182,8 @@ class AuthoredPersonalTests(unittest.TestCase):
         self.assertEqual([domain["id"] for domain in profile["domains"]], ["personal"])
         self.assertEqual({project["domain"] for project in profile["projects"]}, {"personal"})
         self.assertEqual(profile["shared_technologies"], {
-            "doka-labs/csharp": "csharp", "doka-labs/dotnet": "dotnet", "doka-labs/javascript": "javascript",
+            "doka-labs/actions": "actions", "doka-labs/csharp": "csharp", "doka-labs/dotnet": "dotnet",
+            "doka-labs/javascript": "javascript",
         })
         self.assertFalse((ROOT / "config/organization.toml").exists())
         self.assertFalse({"publications", "maintainer"} & profile.keys())
@@ -188,7 +192,7 @@ class AuthoredPersonalTests(unittest.TestCase):
         self.assertTrue(profile["collection"]["collect_contributions"])
         self.assertFalse(profile["collection"]["collect_private_repository_count"])
 
-    def test_all_thirty_technologies_and_fifteen_doka_affinities_are_authored(self):
+    def test_all_forty_four_technologies_and_fifteen_doka_affinities_are_authored(self):
         """Imported-domain admission must preserve the complete personal technology inventory."""
         # Arrange
         profile = read_toml(ROOT / "config/profile.toml")
@@ -198,7 +202,7 @@ class AuthoredPersonalTests(unittest.TestCase):
         affinities = {identifier for identifier, item in technologies.items() if "doka-labs" in item["affinities"]}
 
         # Assert
-        self.assertEqual(len(profile["technologies"]), 30)
+        self.assertEqual(len(profile["technologies"]), 44)
         self.assertEqual(set(technologies), TECHNOLOGY_IDS)
         self.assertEqual(affinities, DOKA_AFFINITIES)
         self.assertEqual(len(affinities), 15)
@@ -250,7 +254,7 @@ class AuthoredPersonalTests(unittest.TestCase):
             self.assertAlmostEqual(sum(x for x, _ in vertices) / 6, radius * math.sin(angle), places=5)
             self.assertAlmostEqual(sum(y for _, y in vertices) / 6, -radius * math.cos(angle), places=5)
 
-    def test_five_private_projects_preserve_public_abstract_stacks_without_destinations(self):
+    def test_six_private_projects_preserve_public_abstract_stacks_without_destinations(self):
         """Private projects disclose only the authored public description, stack, and components."""
         # Arrange
         profile = read_toml(ROOT / "config/profile.toml")
@@ -271,8 +275,8 @@ class AuthoredPersonalTests(unittest.TestCase):
             "graph-mcp", "memory-mcp", "knowledge-mcp", "experience-mcp", "workflow-mcp", "telemetry-mcp",
         })
 
-    def test_sourcefield_is_the_sixth_personal_project_with_approved_public_motif(self):
-        """The new project is an active public Rust and WebAssembly consumer."""
+    def test_sourcefield_remains_a_personal_project_with_approved_public_motif(self):
+        """Sourcefield stays an active public project without the removed WebAssembly simulation."""
         # Arrange
         profile = read_toml(ROOT / "config/profile.toml")
 
@@ -280,7 +284,7 @@ class AuthoredPersonalTests(unittest.TestCase):
         sourcefield = next(item for item in profile["projects"] if item["id"] == "sourcefield")
 
         # Assert
-        self.assertEqual(len(profile["projects"]), 6)
+        self.assertEqual(len(profile["projects"]), 7)
         self.assertEqual(sourcefield["visibility"], "public")
         self.assertEqual(sourcefield["status"], "active")
         self.assertEqual(sourcefield["label"], "Sourcefield")
@@ -288,7 +292,7 @@ class AuthoredPersonalTests(unittest.TestCase):
         self.assertEqual(sourcefield["summary"], "GitHub profile diagrams")
         self.assertEqual(sourcefield["repository"], "kdominic89/sourcefield")
         self.assertEqual(sourcefield["icon"], "sourcefield")
-        self.assertEqual(sourcefield["display_stack"], ["Rust", "WebAssembly"])
+        self.assertEqual(sourcefield["display_stack"], ["Rust", "JavaScript"])
         self.assertEqual(sourcefield["implemented_with"], ["rust"])
         self.assertTrue(sourcefield["show_in_readme"])
 
@@ -326,20 +330,41 @@ class AuthoredPersonalTests(unittest.TestCase):
                          f"https://www.nuget.org/packages/{SQL_SERVER_PACKAGE}/")
         self.assertFalse({"url", "repository"} & projects["relational-lab"].keys())
 
-    def test_all_twenty_four_historical_states_remain_present(self):
-        """The actual consumer retains the full pre-migration history rather than synthetic substitutes."""
+    def test_every_project_connection_names_a_technology_a_role_and_a_purpose(self):
+        """Each personal project explains its technologies, and the leading projects exist."""
+        # Arrange
+        profile = read_toml(ROOT / "config/profile.toml")
+        projects = {f"project:{item['id']}": item for item in profile["projects"]}
+
+        # Act
+        connections = [(identifier, item) for identifier, project in projects.items()
+                       for item in project.get("connections", [])]
+
+        # Assert
+        self.assertEqual({identifier for identifier, _ in connections}, set(projects))
+        for identifier, item in connections:
+            self.assertIn(item["technology"], TECHNOLOGY_IDS, identifier)
+            self.assertIn(item["role"], {"implemented-with", "integrates", "targets"}, identifier)
+            self.assertTrue(item["purpose"].strip(), identifier)
+
+        featured = ["project:ai-devops", "project:doka-labs/mysql", "project:orthelia"]
+        self.assertEqual(profile["presentation"]["featured"], featured)
+
+    def test_imported_history_keeps_every_published_day_since_september(self):
+        """The actual consumer retains the published days since its first state."""
         # Arrange
         directory = ROOT / "docs/history"
 
         # Act
         index = read_json(directory / "index.json")
-        archives = {path.name for path in directory.glob("*.json")} - {"index.json"}
+        timeline = read_json(directory / index["timeline"])
+        archives = {path.name for path in directory.glob("*.json")} - {"index.json", index["timeline"]}
 
         # Assert
         self.assertEqual(index["schema_version"], 3)
-        self.assertEqual(len(index["states"]), 24)
+        self.assertEqual(timeline["dates"][0], "2026-09-05")
+        self.assertGreaterEqual(len(timeline["dates"]), 116)
         self.assertEqual({item["file"] for item in index["states"]}, archives)
-        self.assertEqual(len(archives), 24)
         for item in index["states"]:
             self.assertEqual(item["file"], f"{item['hash'].lower()}.json")
             self.assertEqual(read_json(directory / item["file"])["semantic_hash"], item["hash"])

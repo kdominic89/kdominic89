@@ -57,7 +57,7 @@ can itself be information the owner chooses to disclose even though it contains 
 
 Removing content from current configuration does not remove earlier history, existing Git commits,
 deployed copies, or separate recovery material. Review every affected surface when withdrawing
-information. Rolling `history_limit = 24` controls live retention; offline/replay modes preserve
+information. `docs/history/timeline.json` keeps project names permanently; offline/replay modes preserve
 history. Recovery copies need their own access control.
 
 The browser uses local application resources without embedded analytics or external fonts.

@@ -2,7 +2,7 @@
 
 This repository is the personal content and publication consumer for Dominic K.'s SOURCEFIELD
 profile. [Sourcefield](https://github.com/kdominic89/sourcefield) owns the generator, collectors,
-renderer, browser runtime, and simulation. This consumer owns the approved public facts, its layout,
+renderer and browser runtime. This consumer owns the approved public facts, its layout,
 collection choices, validation, and publication. The current acceptance state is recorded in
 [Validation](VALIDATION-REPORT.md).
 
@@ -29,17 +29,20 @@ repository, requested ref, path, commit, manifest bytes, and SHA-256 digest in
 Organization facts are maintained once in their owning repository. Personal project geometry and
 presentation remain consumer-owned.
 
-The personal technology inventory retains 30 definitions and 15 doka-labs affinities. Three explicit
-bindings share canonical C#, .NET, and JavaScript with their existing personal technology nodes.
-The import adds GitHub Actions and YAML for workflows, bringing the totals to 32 technologies
-and 17 organization affinities. Affinity describes association independently of implementation
-and target references.
+The personal technology inventory has 44 definitions and 15 doka-labs affinities. Four explicit
+bindings share canonical C#, .NET, JavaScript and GitHub Actions with the personal technology nodes.
+The import adds YAML for workflows, bringing the totals to 45 technologies and 17 organization
+affinities. Affinity describes association independently of implementation and target references.
+
+Each personal project states what it is built with, what it integrates and what it supports, with a
+short purpose for every technology. The page shows them in its Capabilities view and the details.
+`presentation.featured` gives ai-devops, MySql and Orthelia the large project cards.
 
 The personal hub has two rotating rings and 14 fixed, pulsing hexagons. Its account caption
-changes with observations. Six personal projects use local artwork. The organization supplies
+changes with observations. Seven personal projects use local artwork. The organization supplies
 its own hub, eight projects, package families and artwork. The personal canvas owns the bridge,
 curved project connections and both groups of anchors. Section labels sit in the divider.
-The Projects table lists personal rows first, then imported rows in manifest order. The five
+The Projects table lists personal rows first, then imported rows in manifest order. The six
 personal private projects and RelationalLab have public descriptions without repository links.
 
 Six compact cards show maintained package majors and their target frameworks. Sourcefield reads
@@ -53,14 +56,14 @@ registry link. The README keeps full IDs and unversioned package links.
 The reusable generator produces a complete candidate with explicit README selection. It has
 read-only repository permissions. Consumer checks use tooling from the same reviewed source
 revision and the matching native CLI/browser pair; this repository does not build a copied Rust
-workspace or a per-consumer WASM runtime.
+workspace or a per-consumer browser runtime.
 
 Generation first verifies the complete raw runtime from the selected installation. It then projects
 profile-specific HTML metadata, favicon, and webmanifest into the site. The deployed
 `docs/runtime-manifest.json` retains the runtime source revision and fingerprint and records the
 digests of those three projected outputs. The deployed site is therefore a generated runtime
-projection, not the raw installation directory to pass to `--runtime`. Application, fallback, and
-WASM resources still come from the matched bundle. Do not patch either set by hand.
+projection, not the raw installation directory to pass to `--runtime`. Application
+resources still come from the matched bundle. Do not patch either set by hand.
 
 README SVGs are images; their internal links do not provide README interaction. Text project/package
 links and the Pages link remain outside the image. The browser supplies Field, Systems, and
@@ -102,7 +105,12 @@ Initial migration converted 24 captured published legacy archives to schema 3 wh
 facts, hashes, and timestamps. These archives were captured from published history, not from the
 empty original local history index. Subsequent live refreshes keep rolling history. Offline, locked
 replay, and `--no-history` preserve indexed
-history bytes. Allowed live updates apply rolling `history_limit = 24` retention.
+history bytes.
+
+`import-history` added the published days since September 5, 2026 from this repository's Git
+history. `docs/history/timeline.json` keeps package counters and dated changes for every day without
+a limit. Full snapshots stay daily for `history_daily_days = 90` and weekly before that, up to
+`history_limit = 1024`. Days on which a project or package appeared or disappeared are never dropped.
 
 History admission rejects a supplied empty or whitespace-only maintainer role, including in archives
 from older generators. Omitted optional maintainer attribution remains valid; when attribution is

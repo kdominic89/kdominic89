@@ -8,8 +8,8 @@ content source.
 
 ## Content refresh
 
-Keep Dominic K.'s approved identity and personal voice, all 30 technology definitions, and their
-15 doka-labs affinities unless a deliberate content change is reviewed. The three canonical
+Keep Dominic K.'s approved identity and personal voice, all 44 technology definitions, and their
+15 doka-labs affinities unless a deliberate content change is reviewed. The four canonical
 technology bindings must continue to match local labels/categories. Layout overrides use full
 stable graph IDs; remove obsolete overrides when removing a project. A new project should not move
 existing authored anchors or silently replace approved copy. Update `presentation.curves` alongside
@@ -21,7 +21,7 @@ admission rule applies to retained archives from older generators. Omitted optio
 attribution is valid; supplied attribution requires a nonblank role. Inspect history before upgrading
 instead of silently rewriting or discarding an archive.
 
-Private-project labels, summaries, and stacks are public abstractions. Review edits for disclosure
+Private-project labels, summaries, stacks, and connection purposes are public abstractions. Review edits for disclosure
 and keep them unlinked. NuGet discovery stays inside the configured owner and package families.
 Versions and counts are collected observations; do not copy dated values into permanent prose.
 Adding a new family requires canonical content changes. Existing-family publication can be discovered
@@ -77,12 +77,13 @@ The current published source capture has a genuine retrieval date from its succe
 Preserve that date during offline generation. Older captures or archives may have no retrieval date;
 that absence remains empty and cannot authorize live fallback. Preview never fabricates a date.
 
-Initial migration preserved 24 captured published legacy archives. Subsequent live updates apply
-rolling retention; the currently indexed states are the retained history to protect. Offline, locked
+The history covers the published days since September 5, 2026. The currently indexed states and
+`docs/history/timeline.json` are the retained history to protect. Offline, locked
 replay, and `--no-history` preserve the indexed archives and
 index byte for byte, even when the configured limit is lowered. Allowed live history updates apply
-rolling `history_limit = 24` retention, including when the current semantic hash is already archived.
-Rolling history is not an all-time archive.
+`history_daily_days = 90` and `history_limit = 1024`, including when the current semantic hash is
+already archived. Older full snapshots become weekly, but the daily record in the timeline is
+permanent. It contains the names of all projects. Follow the upstream operations guide to withdraw one.
 
 ## Repository captions
 
@@ -151,7 +152,7 @@ Include the retained source snapshot, effective render snapshot, and matching ge
 Actions artifacts are temporary copies; retain recovery evidence separately when it must survive
 artifact expiration.
 
-Sourcefield v0.1.3 cannot consume the new organization manifest and orbital configuration.
+Sourcefield v0.2.0 rejects the project connections, the daily history and its larger limit.
 A rollback must restore the complete compatible revision and matched installation, including captures,
 outputs, ownership, and history. Pin a remote `main` import to a compatible older manifest before an
 old generator's next online refresh. Changing only the release lock is insufficient.

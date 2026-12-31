@@ -96,7 +96,7 @@ class InstalledGenerationTests(unittest.TestCase):
     def setUpClass(cls):
         """Fail explicitly when an opted-in installation is incomplete."""
         cls.installation = Path(os.environ["SOURCEFIELD_INSTALLATION"]).resolve()
-        for relative in ("sourcefield", "runtime/runtime-manifest.json", "runtime/pkg/sourcefield_wasm_bg.wasm"):
+        for relative in ("sourcefield", "runtime/runtime-manifest.json", "runtime/scene-renderer.js"):
             if not (cls.installation / relative).is_file():
                 raise RuntimeError(f"Sourcefield installation is incomplete: {relative}")
 
@@ -106,8 +106,7 @@ class InstalledGenerationTests(unittest.TestCase):
         self.addCleanup(temporary.cleanup)
         self.root = Path(temporary.name)
         for relative in ("config", "assets", "docs"):
-            ignore = shutil.ignore_patterns("pkg") if relative == "docs" else None
-            shutil.copytree(ROOT / relative, self.root / relative, ignore=ignore)
+            shutil.copytree(ROOT / relative, self.root / relative)
 
         for relative in ("README.md", ".sourcefield-owned.json"):
             shutil.copy2(ROOT / relative, self.root / relative)
@@ -182,7 +181,7 @@ class InstalledGenerationTests(unittest.TestCase):
         (self.root / "assets/import-capture.json").write_text(json.dumps(capture) + "\n", encoding="utf-8")
 
     def test_offline_regeneration_is_deterministic_and_preserves_all_history(self):
-        """Repeated offline generation keeps managed bytes and all 24 prior states stable."""
+        """Repeated offline generation keeps managed bytes and all prior states stable."""
         # Arrange
         history = self._history()
         self._generate()
@@ -196,7 +195,6 @@ class InstalledGenerationTests(unittest.TestCase):
         self.assertEqual(validation.returncode, 0, validation.stdout + validation.stderr)
         self.assertEqual(self._owned_outputs(), outputs)
         self.assertEqual(self._history(), history)
-        self.assertEqual(len(read_json(self.root / "docs/history/index.json")["states"]), 24)
 
     def test_offline_preview_preserves_absent_source_date_and_records_distinct_effective_input(self):
         """Preview preserves an explicitly undated Live fixture and binds its distinct effective rendering input."""
@@ -269,9 +267,8 @@ class InstalledGenerationTests(unittest.TestCase):
     def test_workflow_technologies_extend_the_personal_graph_without_duplicate_aliases(self):
         """Resolved shared technology aliases preserve the consumer's complete graph relations."""
         # Arrange
-        workflow_ids = {"doka-labs/actions", "doka-labs/yaml"}
-        affinities = DOKA_AFFINITIES | workflow_ids
-        expected = {f"technology:{identifier}" for identifier in TECHNOLOGY_IDS | workflow_ids}
+        affinities = DOKA_AFFINITIES | {"actions", "doka-labs/yaml"}
+        expected = {f"technology:{identifier}" for identifier in TECHNOLOGY_IDS | {"doka-labs/yaml"}}
 
         # Act
         state = self._generate()
@@ -280,7 +277,7 @@ class InstalledGenerationTests(unittest.TestCase):
         technologies = [node["id"] for node in state["nodes"] if node["kind"] == "technology"]
         relations = [edge for edge in state["edges"]
                      if edge["kind"] in {"affinity", "shared-capability"} and edge["from"] == "domain:doka-labs"]
-        self.assertEqual(len(technologies), 32)
+        self.assertEqual(len(technologies), 45)
         self.assertEqual(set(technologies), expected)
         self.assertEqual(len(relations), 17)
         self.assertEqual({edge["to"] for edge in relations},
@@ -291,7 +288,7 @@ class InstalledGenerationTests(unittest.TestCase):
                          {f"technology:{identifier}" for identifier in affinities - DOKA_SHARED_CAPABILITIES})
 
     def test_private_projects_are_unlinked_in_state_readme_and_captured_body(self):
-        """All six private abstract projects retain approved prose and stacks without repository URLs."""
+        """All seven private abstract projects retain approved prose and stacks without repository URLs."""
         # Arrange
         profile = read_toml(self.root / "config/profile.toml")
         saved, organization = captured_organization(self.root)
@@ -306,7 +303,7 @@ class InstalledGenerationTests(unittest.TestCase):
         rows = project_rows(readme)
         private_nodes = [node for node in state["nodes"]
                          if node["kind"] == "project" and node["visibility"] == "private-abstract"]
-        self.assertEqual(len(private_nodes), 6)
+        self.assertEqual(len(private_nodes), 7)
         self.assertEqual({node["label"] for node in private_nodes}, {item["label"] for item in private})
         for item in private:
             summary = html.escape(item["summary"].replace("\n", " "), quote=False)
@@ -323,7 +320,7 @@ class InstalledGenerationTests(unittest.TestCase):
         self.assertFalse(any(item.get("url") or item.get("repository") for item in private))
         resolved_private = [item for item in read_json(self.root / "assets/resolved-config.json")["projects"]
                             if item["visibility"] == "private-abstract"]
-        self.assertEqual(len(resolved_private), 6)
+        self.assertEqual(len(resolved_private), 7)
         self.assertFalse(any(item.get("url") or item.get("repository") for item in resolved_private))
         self.assertEqual({item["label"]: item["display_stack"] for item in resolved_private},
                          {item["label"]: item["display_stack"] for item in private})
@@ -467,11 +464,11 @@ class InstalledGenerationTests(unittest.TestCase):
         self.assertEqual(self._owned_outputs(), outputs)
 
     def test_reduced_history_limit_preserves_every_archive_and_index_byte(self):
-        """Offline no-history generation cannot prune the actual 24 archives when retention is lowered."""
+        """Offline no-history generation cannot prune the actual archives when retention is lowered."""
         # Arrange
         self._generate()
         history = self._history()
-        self._replace_profile("history_limit = 24", "history_limit = 1")
+        self._replace_profile("history_daily_days = 90\nhistory_limit = 1024", "history_limit = 1")
 
         # Act
         self._generate()
@@ -480,7 +477,6 @@ class InstalledGenerationTests(unittest.TestCase):
         # Assert
         self.assertEqual(validation.returncode, 0, validation.stdout + validation.stderr)
         self.assertEqual(self._history(), history)
-        self.assertEqual(len(read_json(self.root / "docs/history/index.json")["states"]), 24)
 
     def test_locked_replay_restores_outputs_with_remote_transport_unavailable(self):
         """Replay uses the exact capture while no remote source can be fetched and retained history stays intact."""
@@ -503,11 +499,11 @@ class InstalledGenerationTests(unittest.TestCase):
         self.assertEqual(self._history(), history)
 
     def test_locked_replay_preserves_archives_after_reduced_history_limit(self):
-        """Captured replay cannot apply live retention to the 24 archives under a newly reduced cap."""
+        """Captured replay cannot apply live retention to the archives under a newly reduced cap."""
         # Arrange
         self._generate()
         history = self._history()
-        self._replace_profile("history_limit = 24", "history_limit = 1")
+        self._replace_profile("history_daily_days = 90\nhistory_limit = 1024", "history_limit = 1")
         self._generate()
         outputs = self._owned_outputs()
 
@@ -517,7 +513,6 @@ class InstalledGenerationTests(unittest.TestCase):
         # Assert
         self.assertEqual(self._history(), history)
         self.assertEqual(self._owned_outputs(), outputs)
-        self.assertEqual(len(read_json(self.root / "docs/history/index.json")["states"]), 24)
 
     def test_fresh_checkout_restores_missing_owned_generated_assets(self):
         """Generation restores omitted runtime and generated assets from actual captured consumer inputs."""
@@ -539,7 +534,7 @@ class InstalledGenerationTests(unittest.TestCase):
         self.assertGreater(len(missing), 10)
         self.assertEqual(validation.returncode, 0, validation.stdout + validation.stderr)
         self.assertEqual(self._owned_outputs(), outputs)
-        self.assertTrue((self.root / "docs/pkg/sourcefield_wasm_bg.wasm").is_file())
+        self.assertTrue((self.root / "docs/scene-renderer.js").is_file())
 
     def test_changed_authored_bytes_reject_locked_replay_without_output_changes(self):
         """A comment-only consumer change still crosses the recorded authored input boundary."""

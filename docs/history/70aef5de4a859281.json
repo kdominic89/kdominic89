@@ -147,8 +147,8 @@
   ],
   "schema_version": 3,
   "mode": "live",
-  "generated_at": "2026-12-23T09:56:14.562414621+00:00",
-  "semantic_hash": "991521A617BB81D5",
+  "generated_at": "2026-10-10T09:49:01.432744548+00:00",
+  "semantic_hash": "70AEF5DE4A859281",
   "canvas": {
     "show_activity_orbit": true,
     "show_state_hash": true,
@@ -156,7 +156,7 @@
     "show_technology_labels": true,
     "show_details": false,
     "width": 1800,
-    "height": 1975,
+    "height": 1885,
     "motion_seconds": 32
   },
   "profile": {
@@ -171,12 +171,12 @@
     "source_url": "https://github.com/kdominic89/kdominic89"
   },
   "stats": {
-    "personal_public_repositories": 14,
-    "organization_public_repositories": 8,
-    "followers": 4,
-    "package_count": 14,
-    "package_downloads": 79918,
-    "contribution_total": 4635,
+    "personal_public_repositories": 12,
+    "organization_public_repositories": 4,
+    "followers": 7,
+    "package_count": 10,
+    "package_downloads": 13780,
+    "contribution_total": 2827,
     "private_repository_count": null
   },
   "nodes": [
@@ -207,7 +207,7 @@
       "family": null
     },
     {
-      "repository_caption": "14 public repos",
+      "repository_caption": "12 public repos",
       "display_stack": [],
       "label_prefix": null,
       "id": "domain:personal",
@@ -674,8 +674,8 @@
       "summary": "Distributed caching with MySQL",
       "details": [
         "Family: cache",
-        "Observed version: 11.0.2",
-        "Downloads: 5903"
+        "Observed version: 10.4.4",
+        "Downloads: 1561"
       ],
       "tags": [
         "nuget",
@@ -703,8 +703,8 @@
       "summary": "EF Core provider for MySQL and MariaDB",
       "details": [
         "Family: provider",
-        "Observed version: 11.0.2",
-        "Downloads: 17667"
+        "Observed version: 10.4.4",
+        "Downloads: 3668"
       ],
       "tags": [
         "nuget",
@@ -732,8 +732,8 @@
       "summary": "Spatial support",
       "details": [
         "Family: spatial",
-        "Observed version: 11.0.2",
-        "Downloads: 6328"
+        "Observed version: 10.4.4",
+        "Downloads: 2330"
       ],
       "tags": [
         "nuget",
@@ -761,10 +761,6 @@
       "summary": "Published NuGet packages.",
       "details": [
         "Doka.EntityFrameworkCore.NestedSet",
-        "Doka.EntityFrameworkCore.NestedSet.MySql",
-        "Doka.EntityFrameworkCore.NestedSet.Postgres",
-        "Doka.EntityFrameworkCore.NestedSet.SqlServer",
-        "Doka.EntityFrameworkCore.NestedSet.Sqlite",
         "Doka.NestedSet"
       ],
       "tags": [
@@ -792,8 +788,8 @@
       "summary": "Ordered hierarchies, queries, and mutations",
       "details": [
         "Family: hierarchy",
-        "Observed version: 11.0.0",
-        "Downloads: 3618"
+        "Observed version: 10.0.0",
+        "Downloads: 0"
       ],
       "tags": [
         "nuget",
@@ -805,122 +801,6 @@
       "visual": "package",
       "scope": "nuget",
       "family": "hierarchy"
-    },
-    {
-      "display_stack": [],
-      "label_prefix": null,
-      "id": "package:Doka.EntityFrameworkCore.NestedSet.MySql",
-      "label": "Doka.EntityFrameworkCore.NestedSet.MySql",
-      "surface_label": "EntityFrameworkCore.NestedSet.MySql",
-      "kind": "package",
-      "domain": "doka-labs",
-      "x": 1240.0,
-      "y": 1247.0,
-      "radius": 15.0,
-      "weight": 0.45,
-      "summary": "EntityFrameworkCore.NestedSet.MySql package",
-      "details": [
-        "Family: doka-labs/nested-set",
-        "Observed version: 11.0.0",
-        "Downloads: 2444"
-      ],
-      "tags": [
-        "nuget",
-        "doka-labs/nested-set"
-      ],
-      "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet.MySql/",
-      "visibility": "public",
-      "show_in_readme": true,
-      "visual": "package",
-      "scope": "nuget",
-      "family": "doka-labs/nested-set"
-    },
-    {
-      "display_stack": [],
-      "label_prefix": null,
-      "id": "package:Doka.EntityFrameworkCore.NestedSet.Postgres",
-      "label": "Doka.EntityFrameworkCore.NestedSet.Postgres",
-      "surface_label": "EntityFrameworkCore.NestedSet.Postgres",
-      "kind": "package",
-      "domain": "doka-labs",
-      "x": 1240.0,
-      "y": 1337.0,
-      "radius": 15.0,
-      "weight": 0.45,
-      "summary": "EntityFrameworkCore.NestedSet.Postgres package",
-      "details": [
-        "Family: doka-labs/nested-set",
-        "Observed version: 11.0.0",
-        "Downloads: 1230"
-      ],
-      "tags": [
-        "nuget",
-        "doka-labs/nested-set"
-      ],
-      "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet.Postgres/",
-      "visibility": "public",
-      "show_in_readme": true,
-      "visual": "package",
-      "scope": "nuget",
-      "family": "doka-labs/nested-set"
-    },
-    {
-      "display_stack": [],
-      "label_prefix": null,
-      "id": "package:Doka.EntityFrameworkCore.NestedSet.SqlServer",
-      "label": "Doka.EntityFrameworkCore.NestedSet.SqlServer",
-      "surface_label": "EntityFrameworkCore.NestedSet.SqlServer",
-      "kind": "package",
-      "domain": "doka-labs",
-      "x": 1240.0,
-      "y": 1427.0,
-      "radius": 15.0,
-      "weight": 0.45,
-      "summary": "EntityFrameworkCore.NestedSet.SqlServer package",
-      "details": [
-        "Family: doka-labs/nested-set",
-        "Observed version: 11.0.0",
-        "Downloads: 1200"
-      ],
-      "tags": [
-        "nuget",
-        "doka-labs/nested-set"
-      ],
-      "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet.SqlServer/",
-      "visibility": "public",
-      "show_in_readme": true,
-      "visual": "package",
-      "scope": "nuget",
-      "family": "doka-labs/nested-set"
-    },
-    {
-      "display_stack": [],
-      "label_prefix": null,
-      "id": "package:Doka.EntityFrameworkCore.NestedSet.Sqlite",
-      "label": "Doka.EntityFrameworkCore.NestedSet.Sqlite",
-      "surface_label": "EntityFrameworkCore.NestedSet.Sqlite",
-      "kind": "package",
-      "domain": "doka-labs",
-      "x": 1240.0,
-      "y": 1517.0,
-      "radius": 15.0,
-      "weight": 0.45,
-      "summary": "EntityFrameworkCore.NestedSet.Sqlite package",
-      "details": [
-        "Family: doka-labs/nested-set",
-        "Observed version: 11.0.0",
-        "Downloads: 1192"
-      ],
-      "tags": [
-        "nuget",
-        "doka-labs/nested-set"
-      ],
-      "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet.Sqlite/",
-      "visibility": "public",
-      "show_in_readme": true,
-      "visual": "package",
-      "scope": "nuget",
-      "family": "doka-labs/nested-set"
     },
     {
       "display_stack": [],
@@ -937,8 +817,8 @@
       "summary": "EF-independent node and bounds contracts",
       "details": [
         "Family: hierarchy",
-        "Observed version: 11.0.0",
-        "Downloads: 3287"
+        "Observed version: 10.0.0",
+        "Downloads: 0"
       ],
       "tags": [
         "nuget",
@@ -996,8 +876,8 @@
       "summary": "Core package",
       "details": [
         "Family: migrations",
-        "Observed version: 11.1.0",
-        "Downloads: 10253"
+        "Observed version: 10.4.9",
+        "Downloads: 2364"
       ],
       "tags": [
         "nuget",
@@ -1025,8 +905,8 @@
       "summary": "MySQL and MariaDB adapter",
       "details": [
         "Family: migrations",
-        "Observed version: 11.1.0",
-        "Downloads: 9161"
+        "Observed version: 10.4.9",
+        "Downloads: 1997"
       ],
       "tags": [
         "nuget",
@@ -1054,8 +934,8 @@
       "summary": "PostgreSQL adapter",
       "details": [
         "Family: migrations",
-        "Observed version: 11.1.0",
-        "Downloads: 7702"
+        "Observed version: 10.4.9",
+        "Downloads: 1680"
       ],
       "tags": [
         "nuget",
@@ -1083,8 +963,8 @@
       "summary": "SQL Server adapter",
       "details": [
         "Family: migrations",
-        "Observed version: 11.1.0",
-        "Downloads: 4732"
+        "Observed version: 10.4.9",
+        "Downloads: 0"
       ],
       "tags": [
         "nuget",
@@ -1112,8 +992,8 @@
       "summary": "SQLite adapter",
       "details": [
         "Family: migrations",
-        "Observed version: 11.1.0",
-        "Downloads: 5201"
+        "Observed version: 10.4.9",
+        "Downloads: 180"
       ],
       "tags": [
         "nuget",
@@ -1925,7 +1805,7 @@
       "kind": "interest",
       "domain": null,
       "x": 650.0,
-      "y": 1895.0,
+      "y": 1805.0,
       "radius": 10.0,
       "weight": 0.18,
       "summary": "Personal interests.",
@@ -1949,7 +1829,7 @@
       "kind": "interest",
       "domain": null,
       "x": 800.0,
-      "y": 1895.0,
+      "y": 1805.0,
       "radius": 10.0,
       "weight": 0.18,
       "summary": "Languages I want to explore.",
@@ -2249,34 +2129,6 @@
     {
       "from": "publication:doka-labs/nested-set",
       "to": "package:Doka.EntityFrameworkCore.NestedSet",
-      "kind": "publishes",
-      "weight": 0.5,
-      "show_in_readme": true
-    },
-    {
-      "from": "publication:doka-labs/nested-set",
-      "to": "package:Doka.EntityFrameworkCore.NestedSet.MySql",
-      "kind": "publishes",
-      "weight": 0.5,
-      "show_in_readme": true
-    },
-    {
-      "from": "publication:doka-labs/nested-set",
-      "to": "package:Doka.EntityFrameworkCore.NestedSet.Postgres",
-      "kind": "publishes",
-      "weight": 0.5,
-      "show_in_readme": true
-    },
-    {
-      "from": "publication:doka-labs/nested-set",
-      "to": "package:Doka.EntityFrameworkCore.NestedSet.SqlServer",
-      "kind": "publishes",
-      "weight": 0.5,
-      "show_in_readme": true
-    },
-    {
-      "from": "publication:doka-labs/nested-set",
-      "to": "package:Doka.EntityFrameworkCore.NestedSet.Sqlite",
       "kind": "publishes",
       "weight": 0.5,
       "show_in_readme": true
@@ -2640,6 +2492,376 @@
     }
   ],
   "activity": [
+    {
+      "date": "2025-10-11",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-10-12",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-10-13",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-10-14",
+      "count": 5,
+      "level": 1
+    },
+    {
+      "date": "2025-10-15",
+      "count": 5,
+      "level": 1
+    },
+    {
+      "date": "2025-10-16",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-10-17",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-10-18",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-10-19",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-10-20",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2025-10-21",
+      "count": 10,
+      "level": 1
+    },
+    {
+      "date": "2025-10-22",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-10-23",
+      "count": 4,
+      "level": 1
+    },
+    {
+      "date": "2025-10-24",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-10-25",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-10-26",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-10-27",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-10-28",
+      "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2025-10-29",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2025-10-30",
+      "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2025-10-31",
+      "count": 4,
+      "level": 1
+    },
+    {
+      "date": "2025-11-01",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-11-02",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-11-03",
+      "count": 5,
+      "level": 1
+    },
+    {
+      "date": "2025-11-04",
+      "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2025-11-05",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2025-11-06",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2025-11-07",
+      "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2025-11-08",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-11-09",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-11-10",
+      "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2025-11-11",
+      "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2025-11-12",
+      "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2025-11-13",
+      "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2025-11-14",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2025-11-15",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-11-16",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-11-17",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-11-18",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-11-19",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-11-20",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-11-21",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-11-22",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-11-23",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-11-24",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-11-25",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2025-11-26",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-11-27",
+      "count": 8,
+      "level": 1
+    },
+    {
+      "date": "2025-11-28",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2025-11-29",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-11-30",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-12-01",
+      "count": 12,
+      "level": 1
+    },
+    {
+      "date": "2025-12-02",
+      "count": 9,
+      "level": 1
+    },
+    {
+      "date": "2025-12-03",
+      "count": 6,
+      "level": 1
+    },
+    {
+      "date": "2025-12-04",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2025-12-05",
+      "count": 5,
+      "level": 1
+    },
+    {
+      "date": "2025-12-06",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-12-07",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-12-08",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2025-12-09",
+      "count": 2,
+      "level": 1
+    },
+    {
+      "date": "2025-12-10",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2025-12-11",
+      "count": 8,
+      "level": 1
+    },
+    {
+      "date": "2025-12-12",
+      "count": 6,
+      "level": 1
+    },
+    {
+      "date": "2025-12-13",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-12-14",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-12-15",
+      "count": 7,
+      "level": 1
+    },
+    {
+      "date": "2025-12-16",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-12-17",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-12-18",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2025-12-19",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2025-12-20",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-12-21",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-12-22",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2025-12-23",
+      "count": 0,
+      "level": 0
+    },
     {
       "date": "2025-12-24",
       "count": 0,
@@ -3507,7 +3729,7 @@
     },
     {
       "date": "2026-06-15",
-      "count": 7,
+      "count": 6,
       "level": 1
     },
     {
@@ -3597,22 +3819,22 @@
     },
     {
       "date": "2026-07-03",
-      "count": 14,
+      "count": 5,
       "level": 1
     },
     {
       "date": "2026-07-04",
-      "count": 8,
+      "count": 7,
       "level": 1
     },
     {
       "date": "2026-07-05",
-      "count": 6,
+      "count": 4,
       "level": 1
     },
     {
       "date": "2026-07-06",
-      "count": 7,
+      "count": 2,
       "level": 1
     },
     {
@@ -3622,32 +3844,32 @@
     },
     {
       "date": "2026-07-08",
-      "count": 3,
-      "level": 1
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-07-09",
-      "count": 10,
+      "count": 2,
       "level": 1
     },
     {
       "date": "2026-07-10",
-      "count": 6,
+      "count": 1,
       "level": 1
     },
     {
       "date": "2026-07-11",
-      "count": 3,
-      "level": 1
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-07-12",
-      "count": 18,
+      "count": 9,
       "level": 1
     },
     {
       "date": "2026-07-13",
-      "count": 18,
+      "count": 5,
       "level": 1
     },
     {
@@ -3662,47 +3884,47 @@
     },
     {
       "date": "2026-07-16",
-      "count": 21,
-      "level": 1
-    },
-    {
-      "date": "2026-07-17",
-      "count": 16,
-      "level": 1
-    },
-    {
-      "date": "2026-07-18",
-      "count": 14,
-      "level": 1
-    },
-    {
-      "date": "2026-07-19",
-      "count": 12,
-      "level": 1
-    },
-    {
-      "date": "2026-07-20",
-      "count": 13,
-      "level": 1
-    },
-    {
-      "date": "2026-07-21",
-      "count": 9,
-      "level": 1
-    },
-    {
-      "date": "2026-07-22",
       "count": 19,
       "level": 1
     },
     {
+      "date": "2026-07-17",
+      "count": 10,
+      "level": 1
+    },
+    {
+      "date": "2026-07-18",
+      "count": 4,
+      "level": 1
+    },
+    {
+      "date": "2026-07-19",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-07-20",
+      "count": 7,
+      "level": 1
+    },
+    {
+      "date": "2026-07-21",
+      "count": 5,
+      "level": 1
+    },
+    {
+      "date": "2026-07-22",
+      "count": 7,
+      "level": 1
+    },
+    {
       "date": "2026-07-23",
-      "count": 24,
+      "count": 8,
       "level": 1
     },
     {
       "date": "2026-07-24",
-      "count": 6,
+      "count": 2,
       "level": 1
     },
     {
@@ -3712,42 +3934,42 @@
     },
     {
       "date": "2026-07-26",
-      "count": 18,
+      "count": 2,
       "level": 1
     },
     {
       "date": "2026-07-27",
-      "count": 27,
-      "level": 2
-    },
-    {
-      "date": "2026-07-28",
-      "count": 36,
-      "level": 2
-    },
-    {
-      "date": "2026-07-29",
-      "count": 26,
-      "level": 2
-    },
-    {
-      "date": "2026-07-30",
-      "count": 24,
-      "level": 1
-    },
-    {
-      "date": "2026-07-31",
-      "count": 13,
-      "level": 1
-    },
-    {
-      "date": "2026-08-01",
       "count": 15,
       "level": 1
     },
     {
+      "date": "2026-07-28",
+      "count": 12,
+      "level": 1
+    },
+    {
+      "date": "2026-07-29",
+      "count": 13,
+      "level": 1
+    },
+    {
+      "date": "2026-07-30",
+      "count": 11,
+      "level": 1
+    },
+    {
+      "date": "2026-07-31",
+      "count": 12,
+      "level": 1
+    },
+    {
+      "date": "2026-08-01",
+      "count": 2,
+      "level": 1
+    },
+    {
       "date": "2026-08-02",
-      "count": 5,
+      "count": 3,
       "level": 1
     },
     {
@@ -3762,37 +3984,37 @@
     },
     {
       "date": "2026-08-05",
-      "count": 20,
+      "count": 2,
       "level": 1
     },
     {
       "date": "2026-08-06",
-      "count": 17,
+      "count": 3,
       "level": 1
     },
     {
       "date": "2026-08-07",
-      "count": 25,
+      "count": 6,
       "level": 1
     },
     {
       "date": "2026-08-08",
-      "count": 20,
+      "count": 9,
       "level": 1
     },
     {
       "date": "2026-08-09",
-      "count": 20,
+      "count": 18,
       "level": 1
     },
     {
       "date": "2026-08-10",
-      "count": 7,
+      "count": 6,
       "level": 1
     },
     {
       "date": "2026-08-11",
-      "count": 13,
+      "count": 9,
       "level": 1
     },
     {
@@ -3802,22 +4024,22 @@
     },
     {
       "date": "2026-08-13",
-      "count": 18,
+      "count": 17,
       "level": 1
     },
     {
       "date": "2026-08-14",
-      "count": 13,
+      "count": 6,
       "level": 1
     },
     {
       "date": "2026-08-15",
-      "count": 8,
+      "count": 4,
       "level": 1
     },
     {
       "date": "2026-08-16",
-      "count": 12,
+      "count": 6,
       "level": 1
     },
     {
@@ -3827,17 +4049,17 @@
     },
     {
       "date": "2026-08-18",
-      "count": 37,
+      "count": 26,
       "level": 2
     },
     {
       "date": "2026-08-19",
-      "count": 22,
+      "count": 9,
       "level": 1
     },
     {
       "date": "2026-08-20",
-      "count": 12,
+      "count": 10,
       "level": 1
     },
     {
@@ -3852,7 +4074,7 @@
     },
     {
       "date": "2026-08-23",
-      "count": 15,
+      "count": 3,
       "level": 1
     },
     {
@@ -3882,32 +4104,32 @@
     },
     {
       "date": "2026-08-29",
-      "count": 25,
-      "level": 1
-    },
-    {
-      "date": "2026-08-30",
-      "count": 8,
-      "level": 1
-    },
-    {
-      "date": "2026-08-31",
-      "count": 11,
-      "level": 1
-    },
-    {
-      "date": "2026-09-01",
       "count": 13,
       "level": 1
     },
     {
+      "date": "2026-08-30",
+      "count": 6,
+      "level": 1
+    },
+    {
+      "date": "2026-08-31",
+      "count": 7,
+      "level": 1
+    },
+    {
+      "date": "2026-09-01",
+      "count": 8,
+      "level": 1
+    },
+    {
       "date": "2026-09-02",
-      "count": 10,
+      "count": 7,
       "level": 1
     },
     {
       "date": "2026-09-03",
-      "count": 3,
+      "count": 2,
       "level": 1
     },
     {
@@ -3922,17 +4144,17 @@
     },
     {
       "date": "2026-09-06",
-      "count": 11,
+      "count": 5,
       "level": 1
     },
     {
       "date": "2026-09-07",
-      "count": 15,
+      "count": 4,
       "level": 1
     },
     {
       "date": "2026-09-08",
-      "count": 9,
+      "count": 5,
       "level": 1
     },
     {
@@ -3962,17 +4184,17 @@
     },
     {
       "date": "2026-09-14",
-      "count": 8,
+      "count": 3,
       "level": 1
     },
     {
       "date": "2026-09-15",
-      "count": 4,
-      "level": 1
+      "count": 0,
+      "level": 0
     },
     {
       "date": "2026-09-16",
-      "count": 3,
+      "count": 2,
       "level": 1
     },
     {
@@ -3982,7 +4204,7 @@
     },
     {
       "date": "2026-09-18",
-      "count": 3,
+      "count": 2,
       "level": 1
     },
     {
@@ -4007,575 +4229,173 @@
     },
     {
       "date": "2026-09-23",
-      "count": 12,
+      "count": 11,
       "level": 1
     },
     {
       "date": "2026-09-24",
-      "count": 23,
-      "level": 1
-    },
-    {
-      "date": "2026-09-25",
-      "count": 13,
-      "level": 1
-    },
-    {
-      "date": "2026-09-26",
-      "count": 11,
-      "level": 1
-    },
-    {
-      "date": "2026-09-27",
-      "count": 10,
-      "level": 1
-    },
-    {
-      "date": "2026-09-28",
-      "count": 44,
-      "level": 2
-    },
-    {
-      "date": "2026-09-29",
-      "count": 25,
-      "level": 1
-    },
-    {
-      "date": "2026-09-30",
-      "count": 39,
-      "level": 2
-    },
-    {
-      "date": "2026-10-01",
-      "count": 38,
-      "level": 2
-    },
-    {
-      "date": "2026-10-02",
-      "count": 14,
-      "level": 1
-    },
-    {
-      "date": "2026-10-03",
-      "count": 8,
-      "level": 1
-    },
-    {
-      "date": "2026-10-04",
-      "count": 12,
-      "level": 1
-    },
-    {
-      "date": "2026-10-05",
-      "count": 8,
-      "level": 1
-    },
-    {
-      "date": "2026-10-06",
-      "count": 43,
-      "level": 2
-    },
-    {
-      "date": "2026-10-07",
-      "count": 17,
-      "level": 1
-    },
-    {
-      "date": "2026-10-08",
-      "count": 23,
-      "level": 1
-    },
-    {
-      "date": "2026-10-09",
-      "count": 47,
-      "level": 2
-    },
-    {
-      "date": "2026-10-10",
-      "count": 7,
-      "level": 1
-    },
-    {
-      "date": "2026-10-11",
-      "count": 8,
-      "level": 1
-    },
-    {
-      "date": "2026-10-12",
-      "count": 19,
-      "level": 1
-    },
-    {
-      "date": "2026-10-13",
-      "count": 16,
-      "level": 1
-    },
-    {
-      "date": "2026-10-14",
-      "count": 19,
-      "level": 1
-    },
-    {
-      "date": "2026-10-15",
-      "count": 39,
-      "level": 2
-    },
-    {
-      "date": "2026-10-16",
       "count": 2,
       "level": 1
     },
     {
-      "date": "2026-10-17",
-      "count": 5,
-      "level": 1
-    },
-    {
-      "date": "2026-10-18",
-      "count": 4,
-      "level": 1
-    },
-    {
-      "date": "2026-10-19",
-      "count": 12,
-      "level": 1
-    },
-    {
-      "date": "2026-10-20",
-      "count": 11,
-      "level": 1
-    },
-    {
-      "date": "2026-10-21",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2026-10-22",
-      "count": 9,
-      "level": 1
-    },
-    {
-      "date": "2026-10-23",
-      "count": 18,
-      "level": 1
-    },
-    {
-      "date": "2026-10-24",
-      "count": 10,
-      "level": 1
-    },
-    {
-      "date": "2026-10-25",
-      "count": 15,
-      "level": 1
-    },
-    {
-      "date": "2026-10-26",
-      "count": 12,
-      "level": 1
-    },
-    {
-      "date": "2026-10-27",
-      "count": 12,
-      "level": 1
-    },
-    {
-      "date": "2026-10-28",
-      "count": 32,
-      "level": 2
-    },
-    {
-      "date": "2026-10-29",
-      "count": 18,
-      "level": 1
-    },
-    {
-      "date": "2026-10-30",
-      "count": 13,
-      "level": 1
-    },
-    {
-      "date": "2026-10-31",
-      "count": 10,
-      "level": 1
-    },
-    {
-      "date": "2026-11-01",
-      "count": 11,
-      "level": 1
-    },
-    {
-      "date": "2026-11-02",
-      "count": 38,
-      "level": 2
-    },
-    {
-      "date": "2026-11-03",
-      "count": 49,
-      "level": 2
-    },
-    {
-      "date": "2026-11-04",
-      "count": 26,
-      "level": 2
-    },
-    {
-      "date": "2026-11-05",
-      "count": 27,
-      "level": 2
-    },
-    {
-      "date": "2026-11-06",
-      "count": 37,
-      "level": 2
-    },
-    {
-      "date": "2026-11-07",
-      "count": 5,
-      "level": 1
-    },
-    {
-      "date": "2026-11-08",
-      "count": 15,
-      "level": 1
-    },
-    {
-      "date": "2026-11-09",
-      "count": 21,
-      "level": 1
-    },
-    {
-      "date": "2026-11-10",
-      "count": 18,
-      "level": 1
-    },
-    {
-      "date": "2026-11-11",
-      "count": 10,
-      "level": 1
-    },
-    {
-      "date": "2026-11-12",
-      "count": 5,
-      "level": 1
-    },
-    {
-      "date": "2026-11-13",
-      "count": 7,
-      "level": 1
-    },
-    {
-      "date": "2026-11-14",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2026-11-15",
-      "count": 14,
-      "level": 1
-    },
-    {
-      "date": "2026-11-16",
-      "count": 9,
-      "level": 1
-    },
-    {
-      "date": "2026-11-17",
-      "count": 5,
-      "level": 1
-    },
-    {
-      "date": "2026-11-18",
+      "date": "2026-09-25",
       "count": 6,
       "level": 1
     },
     {
-      "date": "2026-11-19",
-      "count": 23,
-      "level": 1
-    },
-    {
-      "date": "2026-11-20",
+      "date": "2026-09-26",
       "count": 4,
       "level": 1
     },
     {
-      "date": "2026-11-21",
-      "count": 21,
-      "level": 1
-    },
-    {
-      "date": "2026-11-22",
-      "count": 14,
-      "level": 1
-    },
-    {
-      "date": "2026-11-23",
-      "count": 47,
-      "level": 2
-    },
-    {
-      "date": "2026-11-24",
-      "count": 28,
-      "level": 2
-    },
-    {
-      "date": "2026-11-25",
-      "count": 20,
-      "level": 1
-    },
-    {
-      "date": "2026-11-26",
-      "count": 17,
-      "level": 1
-    },
-    {
-      "date": "2026-11-27",
-      "count": 17,
-      "level": 1
-    },
-    {
-      "date": "2026-11-28",
-      "count": 17,
-      "level": 1
-    },
-    {
-      "date": "2026-11-29",
-      "count": 33,
-      "level": 2
-    },
-    {
-      "date": "2026-11-30",
-      "count": 20,
-      "level": 1
-    },
-    {
-      "date": "2026-12-01",
-      "count": 21,
-      "level": 1
-    },
-    {
-      "date": "2026-12-02",
-      "count": 13,
-      "level": 1
-    },
-    {
-      "date": "2026-12-03",
-      "count": 18,
-      "level": 1
-    },
-    {
-      "date": "2026-12-04",
-      "count": 16,
-      "level": 1
-    },
-    {
-      "date": "2026-12-05",
-      "count": 5,
-      "level": 1
-    },
-    {
-      "date": "2026-12-06",
-      "count": 24,
-      "level": 1
-    },
-    {
-      "date": "2026-12-07",
-      "count": 23,
-      "level": 1
-    },
-    {
-      "date": "2026-12-08",
-      "count": 28,
-      "level": 2
-    },
-    {
-      "date": "2026-12-09",
-      "count": 33,
-      "level": 2
-    },
-    {
-      "date": "2026-12-10",
-      "count": 51,
-      "level": 3
-    },
-    {
-      "date": "2026-12-11",
-      "count": 39,
-      "level": 2
-    },
-    {
-      "date": "2026-12-12",
-      "count": 8,
-      "level": 1
-    },
-    {
-      "date": "2026-12-13",
-      "count": 18,
-      "level": 1
-    },
-    {
-      "date": "2026-12-14",
-      "count": 17,
-      "level": 1
-    },
-    {
-      "date": "2026-12-15",
-      "count": 13,
-      "level": 1
-    },
-    {
-      "date": "2026-12-16",
-      "count": 9,
-      "level": 1
-    },
-    {
-      "date": "2026-12-17",
-      "count": 16,
-      "level": 1
-    },
-    {
-      "date": "2026-12-18",
-      "count": 17,
-      "level": 1
-    },
-    {
-      "date": "2026-12-19",
-      "count": 4,
-      "level": 1
-    },
-    {
-      "date": "2026-12-20",
+      "date": "2026-09-27",
       "count": 0,
       "level": 0
     },
     {
-      "date": "2026-12-21",
-      "count": 29,
-      "level": 2
-    },
-    {
-      "date": "2026-12-22",
-      "count": 42,
-      "level": 2
-    },
-    {
-      "date": "2026-12-23",
-      "count": 25,
+      "date": "2026-09-28",
+      "count": 18,
       "level": 1
+    },
+    {
+      "date": "2026-09-29",
+      "count": 9,
+      "level": 1
+    },
+    {
+      "date": "2026-09-30",
+      "count": 23,
+      "level": 1
+    },
+    {
+      "date": "2026-10-01",
+      "count": 10,
+      "level": 1
+    },
+    {
+      "date": "2026-10-02",
+      "count": 9,
+      "level": 1
+    },
+    {
+      "date": "2026-10-03",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-10-04",
+      "count": 7,
+      "level": 1
+    },
+    {
+      "date": "2026-10-05",
+      "count": 3,
+      "level": 1
+    },
+    {
+      "date": "2026-10-06",
+      "count": 28,
+      "level": 2
+    },
+    {
+      "date": "2026-10-07",
+      "count": 12,
+      "level": 1
+    },
+    {
+      "date": "2026-10-08",
+      "count": 11,
+      "level": 1
+    },
+    {
+      "date": "2026-10-09",
+      "count": 22,
+      "level": 1
+    },
+    {
+      "date": "2026-10-10",
+      "count": 0,
+      "level": 0
     }
   ],
   "packages": [
     {
       "owner": "doka-labs",
       "id": "Doka.Caching.MySql",
-      "version": "11.0.2",
-      "total_downloads": 5903,
+      "version": "10.4.4",
+      "total_downloads": 1561,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.Caching.MySql/"
     },
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.MySql",
-      "version": "11.0.2",
-      "total_downloads": 17667,
+      "version": "10.4.4",
+      "total_downloads": 3668,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.MySql/"
     },
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.MySql.NetTopologySuite",
-      "version": "11.0.2",
-      "total_downloads": 6328,
+      "version": "10.4.4",
+      "total_downloads": 2330,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.MySql.NetTopologySuite/"
     },
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.NestedSet",
-      "version": "11.0.0",
-      "total_downloads": 3618,
+      "version": "10.0.0",
+      "total_downloads": 0,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet/"
     },
     {
       "owner": "doka-labs",
-      "id": "Doka.EntityFrameworkCore.NestedSet.MySql",
-      "version": "11.0.0",
-      "total_downloads": 2444,
-      "updated_at": null,
-      "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet.MySql/"
-    },
-    {
-      "owner": "doka-labs",
-      "id": "Doka.EntityFrameworkCore.NestedSet.Postgres",
-      "version": "11.0.0",
-      "total_downloads": 1230,
-      "updated_at": null,
-      "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet.Postgres/"
-    },
-    {
-      "owner": "doka-labs",
-      "id": "Doka.EntityFrameworkCore.NestedSet.SqlServer",
-      "version": "11.0.0",
-      "total_downloads": 1200,
-      "updated_at": null,
-      "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet.SqlServer/"
-    },
-    {
-      "owner": "doka-labs",
-      "id": "Doka.EntityFrameworkCore.NestedSet.Sqlite",
-      "version": "11.0.0",
-      "total_downloads": 1192,
-      "updated_at": null,
-      "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.NestedSet.Sqlite/"
-    },
-    {
-      "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.SafeMigrations",
-      "version": "11.1.0",
-      "total_downloads": 10253,
+      "version": "10.4.9",
+      "total_downloads": 2364,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.SafeMigrations/"
     },
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.SafeMigrations.MySql",
-      "version": "11.1.0",
-      "total_downloads": 9161,
+      "version": "10.4.9",
+      "total_downloads": 1997,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.SafeMigrations.MySql/"
     },
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.SafeMigrations.PostgreSql",
-      "version": "11.1.0",
-      "total_downloads": 7702,
+      "version": "10.4.9",
+      "total_downloads": 1680,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.SafeMigrations.PostgreSql/"
     },
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.SafeMigrations.SqlServer",
-      "version": "11.1.0",
-      "total_downloads": 4732,
+      "version": "10.4.9",
+      "total_downloads": 0,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.SafeMigrations.SqlServer/"
     },
     {
       "owner": "doka-labs",
       "id": "Doka.EntityFrameworkCore.SafeMigrations.Sqlite",
-      "version": "11.1.0",
-      "total_downloads": 5201,
+      "version": "10.4.9",
+      "total_downloads": 180,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.EntityFrameworkCore.SafeMigrations.Sqlite/"
     },
     {
       "owner": "doka-labs",
       "id": "Doka.NestedSet",
-      "version": "11.0.0",
-      "total_downloads": 3287,
+      "version": "10.0.0",
+      "total_downloads": 0,
       "updated_at": null,
       "url": "https://www.nuget.org/packages/Doka.NestedSet/"
     }

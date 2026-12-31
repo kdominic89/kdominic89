@@ -2,32 +2,32 @@
   "assets": {
     "aarch64-apple-darwin": {
       "name": "sourcefield-aarch64-apple-darwin.zip",
-      "sha256": "f78e6f4306e19ad8fd0b01430ec531161fbd32252c63b36e5176b21635e7a7e7"
+      "sha256": "9cb8e1cff9de2ff8651c7f210e640127169df7284d733ac3131b4b83d1e033dd"
     },
     "aarch64-unknown-linux-gnu": {
       "name": "sourcefield-aarch64-unknown-linux-gnu.zip",
-      "sha256": "ca8be934186ff286de57dd2aca4534a03e1caeacc9b7039adf332a286964c311"
+      "sha256": "66b6182e888c02695a43f98a8cb8163647964936cb12162631bf5bb8d7ccd7ae"
     },
     "browser": {
       "name": "sourcefield-browser.zip",
-      "sha256": "14adfb5addfe91967d87f5e7dc1bb0a2a6bc58573a769a143375678780aa90af"
+      "sha256": "1ee4a5494b76059fbcb12c546959d27be78379f3c19bd49b7e0f535e73e5f9cd"
     },
     "x86_64-apple-darwin": {
       "name": "sourcefield-x86_64-apple-darwin.zip",
-      "sha256": "f0b23347b648f94b1f69520818fdd20fc2025769c9e3e7856348c391625acf20"
+      "sha256": "fdee3a41f554d1a5364520010bf98e93b8646abdf3f3a1717206d84eded7668a"
     },
     "x86_64-pc-windows-msvc": {
       "name": "sourcefield-x86_64-pc-windows-msvc.zip",
-      "sha256": "f9febdf55c9053d9923e6e4ad2947c74874b03d6a562344075e51555b28765fd"
+      "sha256": "a9786fcad2def14e67d900765d2f620684baf8abfc4967ce44df7d90df8e206c"
     },
     "x86_64-unknown-linux-gnu": {
       "name": "sourcefield-x86_64-unknown-linux-gnu.zip",
-      "sha256": "f8bcdeee312abe7811bc99bb70126673cf6f7bbf766a4fb3dd99c41079d396a8"
+      "sha256": "05f65da8bb67cdf0aca15e1940a5c19f67a7ec29e96d82cac40965b6caa1468c"
     }
   },
-  "release": "v0.2.0",
+  "release": "v0.3.0",
   "repository": "kdominic89/sourcefield",
   "schema_version": 1,
-  "source_commit": "d37833bdb0d7b23127aed065c83fbe8e8c345ee5",
+  "source_commit": "c51beca58960549e3f05001dcc6afe998d1780bf",
   "workflow": ".github/workflows/release.yml"
 }
