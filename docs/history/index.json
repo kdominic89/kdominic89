@@ -3,6 +3,13 @@
   "timeline": "timeline.json",
   "states": [
     {
+      "hash": "E501D16D98E4473C",
+      "generated_at": "2027-01-02T10:19:33.736487414Z",
+      "file": "e501d16d98e4473c.json",
+      "node_count": 116,
+      "edge_count": 328
+    },
+    {
       "hash": "69CCB55C7D2A12E1",
       "generated_at": "2027-01-01T11:00:37.576429355Z",
       "file": "69ccb55c7d2a12e1.json",
@@ -615,13 +622,6 @@
       "hash": "6B44262E71CD1E13",
       "generated_at": "2026-10-05T10:25:55.051111012+00:00",
       "file": "6b44262e71cd1e13.json",
-      "node_count": 56,
-      "edge_count": 80
-    },
-    {
-      "hash": "46E00D6566E2612C",
-      "generated_at": "2026-10-04T09:48:00.622946133+00:00",
-      "file": "46e00d6566e2612c.json",
       "node_count": 56,
       "edge_count": 80
     },

@@ -143,7 +143,7 @@
     }
   ],
   "mode": "live",
-  "fetched_at": "2027-01-01T11:00:26.470976106Z",
+  "fetched_at": "2027-01-02T10:19:24.848001506Z",
   "user": {
     "login": "kdominic89",
     "display_name": "Dominic",
@@ -173,7 +173,7 @@
       "forks": 0,
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-31T21:34:23Z"
+      "pushed_at": "2027-01-01T11:10:14Z"
     },
     {
       "owner": "doka-labs",
@@ -422,7 +422,7 @@
       "forks": 0,
       "archived": false,
       "fork": false,
-      "pushed_at": "2026-12-31T21:50:50Z"
+      "pushed_at": "2027-01-01T11:00:54Z"
     },
     {
       "owner": "kdominic89",
@@ -516,11 +516,6 @@
     "reviews": 24,
     "restricted": 3684,
     "days": [
-      {
-        "date": "2026-01-02",
-        "count": 0,
-        "level": 0
-      },
       {
         "date": "2026-01-03",
         "count": 0,
@@ -2338,6 +2333,11 @@
       },
       {
         "date": "2027-01-01",
+        "count": 0,
+        "level": 0
+      },
+      {
+        "date": "2027-01-02",
         "count": 0,
         "level": 0
       }
